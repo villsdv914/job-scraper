@@ -1,0 +1,56 @@
+[
+  {
+    "name": "Upstox",
+    "source": "smartrecruiters",
+    "slug": "upstox",
+    "verified": true,
+    "note": "discovered: 1 roles, 1 in India, e.g. \"demat account opening\"",
+    "status": "rejected",
+    "reason": "slug guess has only 1 role (sample \"demat account opening\")"
+  },
+  {
+    "name": "Navi",
+    "source": "ashby",
+    "slug": "navi",
+    "verified": true,
+    "note": "discovered: 5 roles, 0 in India, e.g. \"Founding Software Engineer\"",
+    "status": "rejected",
+    "reason": "slug guess has 5 roles, 0 in India (sample \"Founding Software Engineer\")"
+  },
+  {
+    "name": "Porter",
+    "source": "lever",
+    "slug": "porter",
+    "verified": true,
+    "note": "discovered: 2 roles, 0 in India, e.g. \"Nurse Practitioner (Sandusky, OH)\"",
+    "status": "rejected",
+    "reason": "slug guess has 2 roles, 0 in India (sample \"Nurse Practitioner (Sandusky, OH)\")"
+  },
+  {
+    "name": "Cars24",
+    "source": "smartrecruiters",
+    "slug": "cars24",
+    "verified": true,
+    "note": "discovered: 1 roles, 1 in India, e.g. \"Retail Associate\"",
+    "status": "rejected",
+    "reason": "slug guess has only 1 role (sample \"Retail Associate\")"
+  },
+  {
+    "name": "Whatfix",
+    "source": "smartrecruiters",
+    "slug": "whatfix",
+    "verified": true,
+    "note": "discovered: 1 roles, 1 in India, e.g. \"test\"",
+    "status": "rejected",
+    "reason": "slug guess has only 1 role (sample \"test\")"
+  },
+  {
+    "name": "SAS",
+    "source": "greenhouse",
+    "slug": "sas",
+    "verified": true,
+    "note": "discovered: 3 roles, 0 in India, e.g. \"Commercial Security Technician III \"",
+    "status": "rejected",
+    "reason": "company_name mismatch: board says \"Superior Alarm Systems\""
+  }
+]

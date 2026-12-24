@@ -1,0 +1,144 @@
+# One company per line: Name  or  Name | https://careers-page-url
+# Add the careers page link where you have it; discovery reads the page and finds the job board behind it.
+SAP Labs | https://jobs.sap.com/en/jobs/?location=Mumbai
+IBM | https://www.ibm.com/careers/search
+AMD | https://www.amd.com/en/corporate/careers.html
+Atlassian | https://www.atlassian.com/company/careers/all-jobs
+Uber | https://jobs.uber.com/en/jobs/?countries=India&page=1&pagesize=10
+Tesco Technology | https://www.tesco.com/careers/en-IN
+Flipkart | https://www.flipkartcareers.com/jobslist
+Myntra | https://careers.myntra.com/jobs/fashion/
+Zerodha | https://careers.zerodha.com/
+Upstox | https://upstox.com/careers/
+Navi | https://navi.com/careers
+Cashfree Payments | https://www.cashfree.com/careers/
+Pine Labs | https://www.pinelabs.com/careers/open-jobs
+BillDesk | https://www.billdesk.com/web/job_description/jd%3DBD11
+Juspay | https://juspay.io/careers
+BharatPe
+Angel One | https://www.angelone.in/careers
+CoinDCX | https://coindcx.com/opportunities
+CoinSwitch | https://recruiterflow.com/CoinSwitch/jobs
+Policybazaar | https://www.policybazaar.com/careers/
+ACKO | https://careers.kula.ai/acko?jobs=true
+Digit Insurance | https://www.godigit.com/careers
+Blinkit | https://blinkit.com/careers/jobs
+Zepto | https://www.zepto.com/s/careers
+BigBasket | https://www.bigbasket.com/fp/web/careers/
+Jio Platforms | https://careers.jio.com/
+Dream11 | https://dream11.hire.trakstar.com/
+Games24x7 | https://www.games24x7.com/life
+MakeMyTrip | https://careers.makemytrip.com/jobs
+Goibibo | https://careers.makemytrip.com/jobs
+Cleartrip | https://careers.cleartrip.com/
+OYO
+Ola
+Rapido | https://rapido.bike/careers.html
+Porter | https://oms.porter.in/careers?click_id=Cj0KCQjwoZbBBhDCARIsAOqMEZVMR_U_u87gk5mkHcaOyAsZ75MrO367G6dgMOn0NGnBtcJ_8FbBTIMaAhHnEALw_wcB
+Delhivery | https://www.delhivery.com/careers
+Shiprocket | https://careers.shiprocket.in/?rel=srfleadform
+Urban Company | https://careers.urbancompany.com/
+CarDekho | https://careers.cardekho.com/
+Cars24 | https://www.cars24.com/careers/
+Spinny | https://www.spinny.com/careers/
+Nykaa | https://careers.nykaa.com/
+Lenskart | https://www.lenskart.com/careers-at-lenskart
+FirstCry | https://www.firstcry.com/careers
+IndiaMART | https://careers.indiamart.com/
+Info Edge | https://careers.infoedge.com/infoedge/
+Zoho | https://www.zoho.com/careers/
+Chargebee | https://www.chargebee.com/company/careers/join-us/
+Icertis | https://www.icertis.com/company/careers
+Whatfix | https://whatfix.com/careers
+MoEngage | https://www.moengage.com/careers/
+CleverTap | https://careers.kula.ai/clevertap
+LeadSquared | https://www.leadsquared.com/careers/
+Perfios | https://perfios.ai/careers//
+Kissflow | https://careers.kissflow.com/
+Tally Solutions | https://tallysolutions.com/careers/opportunities/
+Keka | https://keka.freshteam.com/jobs
+Wingify | https://wingify.com/company/careers/
+Capillary Technologies | https://www.capillarytech.com/careers
+RateGain | https://rategain-talent.freshteam.com/jobs/search
+Yellow.ai | https://yellow.ai/career/
+Gupshup | https://www.gupshup.ai/careers
+Haptik | https://www.haptik.ai/careers
+Krutrim
+Fractal Analytics | https://careers.smartrecruiters.com/FractalAnalytics?oga=true
+Confluent | https://jobs.ashbyhq.com/confluent
+Nutanix | https://careers.nutanix.com/en/jobs/?country=India
+Cohesity | https://www.cohesity.com/careers/open-positions/?gh_jid=a1eab1667f1e1000fc420893db460000&type=wd
+Juniper Networks | https://careers.hpe.com/juniper
+Ericsson | https://jobs.ericsson.com/careers/search
+GitHub | https://www.github.careers/experienced-professionals/jobs
+Dynatrace | https://www.dynatrace.com/careers/jobs/
+Splunk | https://www.splunk.com/en_us/pdfs/legal/recruiting-privacy-notice/splunk-recruiting-and-community-interaction-privacy-notice.pdf#page=1
+BMC Software | https://www.bmc.com/careers/careers.html?cid=social
+Palo Alto Networks | https://jobs.paloaltonetworks.com/en/india
+Fortinet | https://www.fortinet.com/corporate/careers
+CyberArk | https://www.cyberark.com/careers/all-job-openings/job-post/?job_id=744000126708989
+Rapid7 | https://careers.rapid7.com/careers-home
+Quick Heal | https://www.quickheal.com/jobs-careers-at-quick-heal
+Check Point | https://www.checkpoint.com/careers/
+UKG | https://apply.ukg.com/careers
+ADP | https://jobs.adp.com/en/locations/apac/india/
+Paychex | https://careers.paychex.com/careers/jobs
+SAP Fioneer | https://www.sapfioneer.com/careers/
+Temenos | https://www.temenos.com/about-us/careers/
+Envestnet | https://careers.envestnet.com/pages/india
+Bloomberg | https://www.bloomberg.com/company/careers/
+MSCI | https://careers.msci.com/job-search
+LSEG | https://www.lseg.com/en/careers
+Moody's | https://careers.moodys.com/en/search-jobs
+Avalara | https://careers.avalara.com/india/jobs
+Dassault Systèmes | https://www.3ds.com/careers/jobs
+Siemens Digital Industries Software | https://jobs.sw.siemens.com/locations/ind/jobs/?vs=28
+Ansys | https://ansys.synopsys.com/en-in/careers
+MathWorks | https://in.mathworks.com/company/jobs/opportunities/search/
+Cadence | https://www.cadence.com/en_US/home/company/life-at-cadence/careers.html
+Synopsys | https://careers.synopsys.com/India
+Arm | https://careers.arm.com/
+MediaTek | https://careers.mediatek.com/en/jobs
+Lam Research | https://careers.lamresearch.com/careers?hl=en
+Schneider Electric | https://careers.se.com/india?lang=en-US
+ABB | https://careers.abb/global/en/r-d-careers-india
+Siemens Healthineers | https://careers.siemens-healthineers.com/global/en/home
+Optum | https://www.optum.in/about/careers.html
+Oracle Health | https://careers.oracle.com/en/sites/jobsearch/jobs?hl=en-IN
+Travelport | https://www.travelport.com/careers
+Warner Bros. Discovery | https://careers.wbd.com/global/en
+Electronic Arts | https://www.ea.com/careers
+OpenText | https://careers.opentext.com/us/en/India
+Pegasystems | https://www.pega.com/about/careers/job-listings
+Informatica | https://www.salesforce.com/company/careers/jobs/?bc=OTH&location=India
+Teradata | https://careers.teradata.com/jobs
+SAS | https://www.sas.com/en_in/careers.html
+Qlik | https://careerhub.qlik.com/careers
+Sprinklr | https://www.sprinklr.com/careers/
+Cvent | https://careers.cvent.com/jobs
+Cornerstone OnDemand | https://www.cornerstoneondemand.com/careers/
+Blue Yonder | https://careers.blueyonder.com/us/en/home
+Manhattan Associates | https://www.manh.com/en-in/about-us/careers
+GEP | https://www.gep.com/careers
+FarEye | https://fareye.com/about/careers
+Yubi | https://www.go-yubi.com/careers/
+Ather Energy | https://careers.atherenergy.com/jobs
+Hasura | https://hasura.io/careers/
+Appsmith | https://www.appsmith.com/careers
+ScyllaDB | https://www.comeet.com/jobs/scylladb/E4.006
+Exotel | https://exotel.com/about-us/careers/
+WebEngage | https://webengage.sensehq.com/careers
+Netcore Cloud | https://netcore.ai/careers/
+Amagi | https://www.amagi.com/careers
+LambdaTest | https://www.testmuai.com/career/jobdetails/?id=LT-0009
+Testsigma | https://testsigma.com/careers/
+Facilio | https://facilio.com/careers/
+Rocketlane | https://careers.kula.ai/rocketlane
+Scrut Automation | https://www.scrut.io/company/careers
+Securonix | https://www.securonix.com/company/careers/
+Seclore | https://www.seclore.com/about/careers/
+Zycus | https://www.zycus.com/company/careers/india-careers
+Ramco Systems | https://www.ramco.com/careers/open-positions
+Newgen Software | https://newgensoft.com/company/careers/
+Intellect Design Arena | https://intellectdesign.com/careers/
+Nucleus Software | https://www.nucleussoftware.com/careers/

@@ -1,0 +1,51 @@
+name: Discover job boards
+
+on:
+  schedule:
+    # Every 6 hours at :23 UTC (offset from jobwatch's :17)
+    - cron: "23 */6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: repo-state
+  cancel-in-progress: false
+
+jobs:
+  discover:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-go@v5
+        with:
+          go-version-file: go.mod
+      - name: Build jobwatch
+        run: go build -o /tmp/jobwatch .
+      - name: Find candidate job boards from discover.txt in batches
+        run: |
+          total=$(grep -cvE '^[[:space:]]*(#|$)' discover.txt || true)
+          echo "Total companies in discover.txt: $total"
+          batch=40
+          offset=0
+          while [ "$offset" -lt "$total" ]; do
+            echo "=== Batch offset=$offset limit=$batch (of $total) ==="
+            /tmp/jobwatch discover -offset "$offset" -limit "$batch" -workers 24 -timeout 20 -retries 3
+            offset=$((offset + batch))
+          done
+      - name: Verify candidates and promote valid boards to companies.json
+        run: /tmp/jobwatch verify
+      - name: Test
+        run: go test ./...
+      - name: Save results
+        run: |
+          git config user.name "jobwatch-bot"
+          git config user.email "jobwatch-bot@users.noreply.github.com"
+          git add state/discovered.json discover.txt companies.json
+          if ! git diff --cached --quiet; then
+            git commit -m "Discover and verify job boards"
+            git pull --rebase origin main
+            git push
+          fi
