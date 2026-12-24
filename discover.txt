@@ -48,7 +48,6 @@ IndiaMART | https://careers.indiamart.com/
 Info Edge | https://careers.infoedge.com/infoedge/jobslist
 Zoho | https://career.zohorecruit.com/careers
 Chargebee | https://www.chargebee.com/company/careers/join-us/
-Icertis | https://www.icertis.com/company/careers
 Whatfix | https://whatfix.com/careers
 MoEngage | https://www.moengage.com/careers/
 CleverTap | https://careers.kula.ai/clevertap
@@ -68,15 +67,10 @@ Fractal Analytics | https://careers.smartrecruiters.com/FractalAnalytics?oga=tru
 Confluent | https://jobs.ashbyhq.com/confluent
 Nutanix | https://careers.nutanix.com/en/jobs/?country=India
 Cohesity | https://www.cohesity.com/careers/open-positions/
-Juniper Networks | https://careers.hpe.com/juniper
 Ericsson | https://jobs.ericsson.com/careers/search
 GitHub
 Dynatrace | https://www.dynatrace.com/careers/jobs/
-Splunk | https://careers.cisco.com/global/en/search-results?keywords=Splunk
 BMC Software | https://www.bmc.com/careers/careers.html?cid=social
-Palo Alto Networks | https://jobs.paloaltonetworks.com/en/india
-Fortinet | https://www.fortinet.com/corporate/careers
-CyberArk | https://jobs.paloaltonetworks.com/en/search_jobs/CyberArk
 Rapid7 | https://careers.rapid7.com/careers-home
 Quick Heal | https://www.quickheal.com/jobs-careers-at-quick-heal
 Check Point | https://www.checkpoint.com/careers/
@@ -84,13 +78,10 @@ UKG | https://apply.ukg.com/careers
 ADP | https://jobs.adp.com/en/locations/apac/india/
 Paychex
 SAP Fioneer | https://www.sapfioneer.com/careers/
-Temenos | https://www.temenos.com/about-us/careers/
 Envestnet | https://careers.envestnet.com/pages/india
 Bloomberg | https://bloomberg.avature.net/careers/SearchJobs/?1845=%5B162477%2C162478%2C162575%5D&1845_format=3996&1686=%5B57029%5D&1686_format=2312&2562=%5B219290%5D&2562_format=6594&listFilterMode=1&jobRecordsPerPage=12&
 MSCI  | https://careers.msci.com/job-categories/technology
-LSEG | https://www.lseg.com/en/careers
 Moody's | https://careers.moodys.com/en/search-jobs
-Avalara | https://careers.avalara.com/india/jobs
 Dassault Systèmes | https://www.3ds.com/careers/jobs
 Siemens Digital Industries Software | https://jobs.sw.siemens.com/locations/ind/jobs/?vs=28
 Ansys | https://ansys.synopsys.com/en-in/careers
@@ -114,11 +105,9 @@ Informatica | https://www.salesforce.com/company/careers/jobs/?bc=OTH&location=I
 Teradata | https://careers.teradata.com/jobs
 SAS | https://www.sas.com/en_in/careers.html
 Qlik | https://careerhub.qlik.com/careers
-Sprinklr | https://www.sprinklr.com/careers/
 Cvent
 Cornerstone OnDemand | https://www.cornerstoneondemand.com/careers/
 Blue Yonder | https://careers.blueyonder.com/us/en/home
-Manhattan Associates | https://www.manh.com/en-in/about-us/careers
 GEP | https://geppeoplecentral.darwinbox.com/ms/candidatev2/main/careers/allJobs
 FarEye | https://fareye.com/about/careers
 Yubi | https://www.go-yubi.com/careers/

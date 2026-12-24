@@ -1,1242 +1,1339 @@
 [
- {
-  "name": "Together AI",
-  "source": "greenhouse",
-  "slug": "togetherai",
-  "verified": true
- },
- {
-  "name": "Endor Labs",
-  "source": "greenhouse",
-  "slug": "endorlabs",
-  "verified": true
- },
- {
-  "name": "Couchbase",
-  "source": "greenhouse",
-  "slug": "couchbaseinc",
-  "verified": true
- },
- {
-  "name": "Ping Identity",
-  "source": "greenhouse",
-  "slug": "pingidentity",
-  "verified": true
- },
- {
-  "name": "Smartsheet",
-  "source": "greenhouse",
-  "slug": "smartsheet",
-  "verified": true
- },
- {
-  "name": "Razorpay",
-  "source": "greenhouse",
-  "slug": "razorpaysoftwareprivatelimited",
-  "verified": true
- },
- {
-  "name": "SigNoz",
-  "source": "ashby",
-  "slug": "signoz",
-  "verified": true
- },
- {
-  "name": "Sarvam AI",
-  "source": "ashby",
-  "slug": "sarvam",
-  "verified": true
- },
- {
-  "name": "Kong",
-  "source": "ashby",
-  "slug": "kong",
-  "verified": true
- },
- {
-  "name": "Ema",
-  "source": "ashby",
-  "slug": "ema",
-  "verified": true
- },
- {
-  "name": "Plane",
-  "source": "ashby",
-  "slug": "plane",
-  "verified": true,
-  "note": "likely makeplane; check"
- },
- {
-  "name": "Zapier",
-  "source": "ashby",
-  "slug": "zapier",
-  "verified": true
- },
- {
-  "name": "JumpCloud",
-  "source": "lever",
-  "slug": "jumpcloud",
-  "verified": true
- },
- {
-  "name": "Level AI",
-  "source": "lever",
-  "slug": "levelai",
-  "verified": true
- },
- {
-  "name": "Amazon",
-  "source": "amazon",
-  "verified": true
- },
- {
-  "name": "Airbnb",
-  "source": "greenhouse",
-  "slug": "airbnb",
-  "verified": true
- },
- {
-  "name": "Stripe",
-  "source": "greenhouse",
-  "slug": "stripe",
-  "verified": true
- },
- {
-  "name": "Agoda",
-  "source": "greenhouse",
-  "slug": "agoda",
-  "verified": true
- },
- {
-  "name": "Groww",
-  "source": "greenhouse",
-  "slug": "groww",
-  "verified": true
- },
- {
-  "name": "Druva",
-  "source": "greenhouse",
-  "slug": "druva",
-  "verified": true
- },
- {
-  "name": "Glance",
-  "source": "greenhouse",
-  "slug": "glance",
-  "verified": true
- },
- {
-  "name": "InMobi",
-  "source": "greenhouse",
-  "slug": "inmobi",
-  "verified": true
- },
- {
-  "name": "PhonePe",
-  "source": "smartrecruiters",
-  "slug": "PHONEPELIMITED",
-  "verified": true,
-  "note": "updated from registry (was greenhouse/phonepe)"
- },
- {
-  "name": "Meesho",
-  "source": "lever",
-  "slug": "meesho",
-  "verified": true
- },
- {
-  "name": "Paytm",
-  "source": "lever",
-  "slug": "paytm",
-  "verified": true
- },
- {
-  "name": "CRED",
-  "source": "lever",
-  "slug": "cred",
-  "verified": true
- },
- {
-  "name": "Zeta",
-  "source": "lever",
-  "slug": "zeta",
-  "verified": true
- },
- {
-  "name": "Innovaccer",
-  "source": "workable",
-  "slug": "innovaccer-analytics",
-  "verified": true,
-  "note": "updated slug from innovaccer.ai/careers/jobs (was innovaccer)"
- },
- {
-  "name": "Databricks",
-  "source": "greenhouse",
-  "slug": "databricks",
-  "verified": true
- },
- {
-  "name": "MongoDB",
-  "source": "greenhouse",
-  "slug": "mongodb",
-  "verified": true
- },
- {
-  "name": "Elastic",
-  "source": "greenhouse",
-  "slug": "elastic",
-  "verified": true
- },
- {
-  "name": "Cockroach Labs",
-  "source": "greenhouse",
-  "slug": "cockroachlabs",
-  "verified": true
- },
- {
-  "name": "Pure Storage",
-  "source": "greenhouse",
-  "slug": "purestorage",
-  "verified": true
- },
- {
-  "name": "Rubrik",
-  "source": "greenhouse",
-  "slug": "rubrik",
-  "verified": true
- },
- {
-  "name": "Cloudflare",
-  "source": "greenhouse",
-  "slug": "cloudflare",
-  "verified": true
- },
- {
-  "name": "DigitalOcean",
-  "source": "greenhouse",
-  "slug": "digitalocean98",
-  "verified": true
- },
- {
-  "name": "Canonical",
-  "source": "greenhouse",
-  "slug": "canonical",
-  "verified": true
- },
- {
-  "name": "GitLab",
-  "source": "greenhouse",
-  "slug": "gitlab",
-  "verified": true
- },
- {
-  "name": "Harness",
-  "source": "greenhouse",
-  "slug": "harnessinc",
-  "verified": true
- },
- {
-  "name": "JFrog",
-  "source": "greenhouse",
-  "slug": "jfrog",
-  "verified": true
- },
- {
-  "name": "Datadog",
-  "source": "greenhouse",
-  "slug": "datadog",
-  "verified": true
- },
- {
-  "name": "New Relic",
-  "source": "greenhouse",
-  "slug": "newrelic",
-  "verified": true
- },
- {
-  "name": "Sumo Logic",
-  "source": "greenhouse",
-  "slug": "sumologic",
-  "verified": true
- },
- {
-  "name": "Grafana Labs",
-  "source": "greenhouse",
-  "slug": "grafanalabs",
-  "verified": true
- },
- {
-  "name": "Zscaler",
-  "source": "greenhouse",
-  "slug": "zscaler",
-  "verified": true
- },
- {
-  "name": "SentinelOne",
-  "source": "greenhouse",
-  "slug": "sentinellabs",
-  "verified": true
- },
- {
-  "name": "Okta",
-  "source": "greenhouse",
-  "slug": "okta",
-  "verified": true
- },
- {
-  "name": "Twilio",
-  "source": "greenhouse",
-  "slug": "twilio",
-  "verified": true
- },
- {
-  "name": "Observe.AI",
-  "source": "greenhouse",
-  "slug": "observeai",
-  "verified": true
- },
- {
-  "name": "Snyk",
-  "source": "ashby",
-  "slug": "snyk",
-  "verified": true
- },
- {
-  "name": "Mindtickle",
-  "source": "lever",
-  "slug": "mindtickle",
-  "verified": true
- },
- {
-  "name": "Celonis",
-  "source": "greenhouse",
-  "slug": "celonis",
-  "verified": true
- },
- {
-  "name": "Fivetran",
-  "source": "greenhouse",
-  "slug": "fivetran",
-  "verified": true
- },
- {
-  "name": "SingleStore",
-  "source": "greenhouse",
-  "slug": "singlestore",
-  "verified": true
- },
- {
-  "name": "Yugabyte",
-  "source": "greenhouse",
-  "slug": "yugabyte",
-  "verified": true
- },
- {
-  "name": "CloudSEK",
-  "source": "greenhouse",
-  "slug": "cloudsek",
-  "verified": true
- },
- {
-  "name": "Gainsight",
-  "source": "ashby",
-  "slug": "gainsight",
-  "verified": true
- },
- {
-  "name": "Tekion",
-  "source": "ashby",
-  "slug": "tekion",
-  "verified": true
- },
- {
-  "name": "Airbyte",
-  "source": "ashby",
-  "slug": "airbyte",
-  "verified": true
- },
- {
-  "name": "Atlan",
-  "source": "ashby",
-  "slug": "atlan",
-  "verified": true
- },
- {
-  "name": "Hevo Data",
-  "source": "lever",
-  "slug": "hevodata",
-  "verified": true
- },
- {
-  "name": "Acceldata",
-  "source": "lever",
-  "slug": "acceldata",
-  "verified": true
- },
- {
-  "name": "Sprinto",
-  "source": "lever",
-  "slug": "Sprinto",
-  "verified": true
- },
- {
-  "name": "Safe Security",
-  "source": "lever",
-  "slug": "safe",
-  "verified": true
- },
- {
-  "name": "BrowserStack",
-  "source": "workday",
-  "host": "browserstack.wd3.myworkdayjobs.com",
-  "tenant": "browserstack",
-  "site": "External",
-  "verified": true
- },
- {
-  "name": "Postman",
-  "source": "workday",
-  "host": "postman.wd108.myworkdayjobs.com",
-  "tenant": "postman",
-  "site": "careers",
-  "verified": true
- },
- {
-  "name": "Mastercard",
-  "source": "workday",
-  "host": "mastercard.wd1.myworkdayjobs.com",
-  "tenant": "mastercard",
-  "site": "CorporateCareers",
-  "verified": true
- },
- {
-  "name": "Hewlett Packard Enterprise",
-  "source": "workday",
-  "host": "hpe.wd5.myworkdayjobs.com",
-  "tenant": "hpe",
-  "site": "acjobsite",
-  "verified": true,
-  "note": "updated site from registry (was Jobsathpe)"
- },
- {
-  "name": "NVIDIA",
-  "source": "workday",
-  "host": "nvidia.wd5.myworkdayjobs.com",
-  "tenant": "nvidia",
-  "site": "NVIDIAExternalCareerSite",
-  "verified": true
- },
- {
-  "name": "PayPal",
-  "source": "workday",
-  "host": "paypal.wd1.myworkdayjobs.com",
-  "tenant": "paypal",
-  "site": "jobs",
-  "verified": true
- },
- {
-  "name": "Visa",
-  "source": "workday",
-  "host": "visa.wd5.myworkdayjobs.com",
-  "tenant": "visa",
-  "site": "Visa",
-  "verified": true
- },
- {
-  "name": "Uniphore",
-  "source": "workday",
-  "host": "uniphore.wd503.myworkdayjobs.com",
-  "tenant": "uniphore",
-  "site": "Uniphore",
-  "verified": true
- },
- {
-  "name": "ThoughtSpot",
-  "source": "rippling",
-  "slug": "thoughtspot",
-  "verified": true,
-  "note": "uses Rippling ATS (via thoughtspot.com/careers)"
- },
- {
-  "name": "o9 Solutions",
-  "source": "workday",
-  "host": "o9solutions.wd5.myworkdayjobs.com",
-  "tenant": "o9solutions",
-  "site": "o9SolutionsExternal",
-  "verified": true
- },
- {
-  "name": "Broadridge",
-  "source": "workday",
-  "host": "broadridge.wd5.myworkdayjobs.com",
-  "tenant": "broadridge",
-  "site": "Careers",
-  "verified": true
- },
- {
-  "name": "Adobe",
-  "source": "workday",
-  "host": "adobe.wd5.myworkdayjobs.com",
-  "tenant": "adobe",
-  "site": "external_experienced",
-  "verified": true
- },
- {
-  "name": "Salesforce",
-  "source": "workday",
-  "host": "salesforce.wd12.myworkdayjobs.com",
-  "tenant": "salesforce",
-  "site": "External_Career_Site",
-  "verified": true
- },
- {
-  "name": "Intel",
-  "source": "workday",
-  "host": "intel.wd1.myworkdayjobs.com",
-  "tenant": "intel",
-  "site": "External",
-  "verified": true
- },
- {
-  "name": "Cisco",
-  "source": "workday",
-  "host": "cisco.wd5.myworkdayjobs.com",
-  "tenant": "cisco",
-  "site": "Cisco_Careers",
-  "verified": true
- },
- {
-  "name": "Broadcom",
-  "source": "workday",
-  "host": "broadcom.wd1.myworkdayjobs.com",
-  "tenant": "broadcom",
-  "site": "External_Career",
-  "verified": true
- },
- {
-  "name": "Dell Technologies",
-  "source": "oracle",
-  "host": "enterpriseplatform.dell.com",
-  "site": "careers",
-  "verified": true,
-  "note": "updated from registry (was workday)"
- },
- {
-  "name": "Walmart Global Tech",
-  "source": "workday",
-  "host": "walmart.wd504.myworkdayjobs.com",
-  "tenant": "walmart",
-  "site": "WalmartExternal",
-  "verified": true,
-  "note": "updated host from registry (was wd5)"
- },
- {
-  "name": "Target",
-  "source": "workday",
-  "host": "target.wd5.myworkdayjobs.com",
-  "tenant": "target",
-  "site": "targetcareers",
-  "verified": true
- },
- {
-  "name": "Workday",
-  "source": "workday",
-  "host": "workday.wd5.myworkdayjobs.com",
-  "tenant": "workday",
-  "site": "Workday",
-  "verified": true
- },
- {
-  "name": "Autodesk",
-  "source": "workday",
-  "host": "autodesk.wd1.myworkdayjobs.com",
-  "tenant": "autodesk",
-  "site": "Ext",
-  "verified": true
- },
- {
-  "name": "CrowdStrike",
-  "source": "workday",
-  "host": "crowdstrike.wd5.myworkdayjobs.com",
-  "tenant": "crowdstrike",
-  "site": "crowdstrikecareers",
-  "verified": true
- },
- {
-  "name": "Red Hat",
-  "source": "workday",
-  "host": "redhat.wd5.myworkdayjobs.com",
-  "tenant": "redhat",
-  "site": "Jobs",
-  "verified": true,
-  "note": "updated casing from registry (was jobs)"
- },
- {
-  "name": "Nasdaq",
-  "source": "greenhouse",
-  "slug": "nasdaq",
-  "verified": true,
-  "note": "updated from registry (was workday)"
- },
- {
-  "name": "Thomson Reuters",
-  "source": "workday",
-  "host": "thomsonreuters.wd5.myworkdayjobs.com",
-  "tenant": "thomsonreuters",
-  "site": "External_Career_Site",
-  "verified": true
- },
- {
-  "name": "S&P Global",
-  "source": "workday",
-  "host": "spgi.wd5.myworkdayjobs.com",
-  "tenant": "spgi",
-  "site": "SPGI_Careers",
-  "verified": true
- },
- {
-  "name": "Equifax",
-  "source": "workday",
-  "host": "equifax.wd5.myworkdayjobs.com",
-  "tenant": "equifax",
-  "site": "External",
-  "verified": true
- },
- {
-  "name": "TransUnion",
-  "source": "workday",
-  "host": "transunion.wd5.myworkdayjobs.com",
-  "tenant": "transunion",
-  "site": "TransUnion",
-  "verified": true
- },
- {
-  "name": "FIS",
-  "source": "workday",
-  "host": "fis.wd5.myworkdayjobs.com",
-  "tenant": "fis",
-  "site": "searchjobs",
-  "verified": true,
-  "note": "updated casing from registry (was SearchJobs)"
- },
- {
-  "name": "Zoom",
-  "source": "workday",
-  "host": "zoom.wd5.myworkdayjobs.com",
-  "tenant": "zoom",
-  "site": "Zoom",
-  "verified": true
- },
- {
-  "name": "Genesys",
-  "source": "workday",
-  "host": "genesys.wd1.myworkdayjobs.com",
-  "tenant": "genesys",
-  "site": "Genesys",
-  "verified": true
- },
- {
-  "name": "Ciena",
-  "source": "workday",
-  "host": "ciena.wd5.myworkdayjobs.com",
-  "tenant": "ciena",
-  "site": "Careers",
-  "verified": true
- },
- {
-  "name": "ServiceNow",
-  "source": "smartrecruiters",
-  "slug": "servicenow",
-  "note": "updated casing from registry (was ServiceNow)"
- },
- {
-  "name": "Freshworks",
-  "source": "smartrecruiters",
-  "slug": "Freshworks",
-  "verified": true,
-  "note": "confirmed live JSON in registry (limit=1)"
- },
- {
-  "name": "Bosch",
-  "source": "smartrecruiters",
-  "slug": "RobertBosch",
-  "verified": true,
-  "note": "updated from registry (was BoschGroup)"
- },
- {
-  "name": "Ubisoft",
-  "source": "smartrecruiters",
-  "slug": "Ubisoft2",
-  "verified": true,
-  "note": "confirmed live JSON in registry (limit=1); global board"
- },
- {
-  "name": "Qualcomm",
-  "source": "workday",
-  "host": "qualcomm.wd12.myworkdayjobs.com",
-  "tenant": "qualcomm",
-  "site": "External",
-  "note": "updated from registry (was eightfold)"
- },
- {
-  "name": "Oracle",
-  "source": "oracle",
-  "host": "eeho.fa.us2.oraclecloud.com",
-  "site": "CX_45001",
-  "verified": true
- },
- {
-  "name": "Microsoft",
-  "source": "greenhouse",
-  "slug": "microsoftcorporation",
-  "verified": true,
-  "note": "registry: Microsoft AI board only (not full corporate)"
- },
- {
-  "name": "Veeam",
-  "source": "greenhouse",
-  "slug": "veeamsoftware",
-  "verified": true
- },
- {
-  "name": "NICE",
-  "source": "greenhouse",
-  "slug": "nice",
-  "verified": true
- },
- {
-  "name": "Appian",
-  "source": "greenhouse",
-  "slug": "appian",
-  "verified": true
- },
- {
-  "name": "Zenoti",
-  "source": "greenhouse",
-  "slug": "zenoti",
-  "verified": true
- },
- {
-  "name": "Sigmoid",
-  "source": "greenhouse",
-  "slug": "Sigmoid",
-  "verified": true
- },
- {
-  "name": "Zynga",
-  "source": "greenhouse",
-  "slug": "zyngacareers",
-  "verified": true
- },
- {
-  "name": "Ivalua",
-  "source": "greenhouse",
-  "slug": "ivalua",
-  "verified": true
- },
- {
-  "name": "E2open",
-  "source": "greenhouse",
-  "slug": "e2openllc",
-  "verified": true,
-  "note": "registry: general interest posting only; check"
- },
- {
-  "name": "Redis",
-  "source": "ashby",
-  "slug": "redis",
-  "verified": true
- },
- {
-  "name": "Sophos",
-  "source": "ashby",
-  "slug": "sophos",
-  "verified": true
- },
- {
-  "name": "UiPath",
-  "source": "ashby",
-  "slug": "uipath",
-  "verified": true
- },
- {
-  "name": "Intuit",
-  "source": "smartrecruiters",
-  "slug": "intuit2",
-  "verified": true,
-  "note": "registry: sample was tax-support; verify eng coverage"
- },
- {
-  "name": "LinkedIn",
-  "source": "smartrecruiters",
-  "slug": "LinkedIn3",
-  "verified": true
- },
- {
-  "name": "Booking.com",
-  "source": "smartrecruiters",
-  "slug": "Bookingcom1",
-  "note": "registry: may be legacy; verify"
- },
- {
-  "name": "Zomato",
-  "source": "smartrecruiters",
-  "slug": "Zomato1",
-  "verified": true,
-  "note": "registry: may be legacy; verify"
- },
- {
-  "name": "ixigo",
-  "source": "smartrecruiters",
-  "slug": "Ixigo",
-  "verified": true
- },
- {
-  "name": "NoBroker",
-  "source": "smartrecruiters",
-  "slug": "nobroker",
-  "verified": true
- },
- {
-  "name": "NetApp",
-  "source": "smartrecruiters",
-  "slug": "netapp2",
-  "note": "registry: may be legacy; verify"
- },
- {
-  "name": "Arista Networks",
-  "source": "smartrecruiters",
-  "slug": "AristaNetworks",
-  "verified": true
- },
- {
-  "name": "Experian",
-  "source": "smartrecruiters",
-  "slug": "Experian",
-  "verified": true
- },
- {
-  "name": "Western Digital",
-  "source": "smartrecruiters",
-  "slug": "WesternDigital",
-  "verified": true
- },
- {
-  "name": "Seagate",
-  "source": "smartrecruiters",
-  "slug": "SeagateTechnology1",
-  "note": "registry: may be legacy; verify"
- },
- {
-  "name": "MicroStrategy",
-  "source": "smartrecruiters",
-  "slug": "MicroStrategy1",
-  "verified": true
- },
- {
-  "name": "Automation Anywhere",
-  "source": "smartrecruiters",
-  "slug": "AutomationAnywhere1",
-  "note": "registry: may be legacy; verify"
- },
- {
-  "name": "Locus",
-  "source": "smartrecruiters",
-  "slug": "locussh1",
-  "verified": true
- },
- {
-  "name": "Shipsy",
-  "source": "smartrecruiters",
-  "slug": "Shipsy",
-  "verified": true
- },
- {
-  "name": "Sonar",
-  "source": "lever",
-  "slug": "sonarsource",
-  "verified": true,
-  "note": "registry: access error; verify"
- },
- {
-  "name": "Spotify",
-  "source": "lever",
-  "slug": "spotify",
-  "note": "registry: access error; verify"
- },
- {
-  "name": "Tyk",
-  "source": "workable",
-  "slug": "tyk-technologies",
-  "verified": true,
-  "note": "uses Workable v3 API"
- },
- {
-  "name": "IBS Software",
-  "source": "oracle",
-  "host": "fa-etbm-saasfaprod1.fa.ocs.oraclecloud.com",
-  "site": "CX_1",
-  "verified": true,
-  "note": "from registry ATS evidence URL; verify"
- },
- {
-  "name": "Samsung R&D",
-  "source": "workday",
-  "host": "sec.wd3.myworkdayjobs.com",
-  "tenant": "sec",
-  "site": "Samsung_Careers",
-  "verified": true,
-  "note": "from registry ATS evidence URL; verify"
- },
- {
-  "name": "Expedia",
-  "source": "workday",
-  "host": "expedia.wd108.myworkdayjobs.com",
-  "tenant": "expedia",
-  "site": "search",
-  "verified": true,
-  "note": "from registry ATS evidence URL; verify"
- },
- {
-  "name": "F5",
-  "source": "workday",
-  "host": "ffive.wd5.myworkdayjobs.com",
-  "tenant": "ffive",
-  "site": "f5jobs",
-  "verified": true,
-  "note": "from registry ATS evidence URL; verify"
- },
- {
-  "name": "SUSE",
-  "source": "workday",
-  "host": "suse.wd3.myworkdayjobs.com",
-  "tenant": "suse",
-  "site": "jobsatsuse",
-  "verified": true,
-  "note": "from registry ATS evidence URL; verify"
- },
- {
-  "name": "Trend Micro",
-  "source": "workday",
-  "host": "trendmicro.wd3.myworkdayjobs.com",
-  "tenant": "trendmicro",
-  "site": "External",
-  "verified": true,
-  "note": "from registry ATS evidence URL; verify"
- },
- {
-  "name": "McAfee",
-  "source": "workday",
-  "host": "mcafee.wd1.myworkdayjobs.com",
-  "tenant": "mcafee",
-  "site": "External",
-  "note": "from registry ATS evidence URL; verify"
- },
- {
-  "name": "RingCentral",
-  "source": "workday",
-  "host": "ringcentral.wd1.myworkdayjobs.com",
-  "tenant": "ringcentral",
-  "site": "ringcentral_careers",
-  "verified": true,
-  "note": "from registry ATS evidence URL; verify"
- },
- {
-  "name": "Zendesk",
-  "source": "workday",
-  "host": "zendesk.wd1.myworkdayjobs.com",
-  "tenant": "zendesk",
-  "site": "zendesk",
-  "verified": true,
-  "note": "from registry ATS evidence URL; verify"
- },
- {
-  "name": "Fiserv",
-  "source": "workday",
-  "host": "fiserv.wd5.myworkdayjobs.com",
-  "tenant": "fiserv",
-  "site": "EXT",
-  "verified": true,
-  "note": "from registry ATS evidence URL; verify"
- },
- {
-  "name": "Finastra",
-  "source": "workday",
-  "host": "finastra.wd3.myworkdayjobs.com",
-  "tenant": "finastra",
-  "site": "FINC",
-  "verified": true,
-  "note": "from registry ATS evidence URL; verify"
- },
- {
-  "name": "SS&C Technologies",
-  "source": "workday",
-  "host": "ssctech.wd1.myworkdayjobs.com",
-  "tenant": "ssctech",
-  "site": "ssctechnologies",
-  "verified": true,
-  "note": "from registry ATS evidence URL; verify"
- },
- {
-  "name": "Clearwater Analytics",
-  "source": "workday",
-  "host": "clearwateranalytics.wd1.myworkdayjobs.com",
-  "tenant": "clearwateranalytics",
-  "site": "Clearwater_Analytics_Careers",
-  "verified": true,
-  "note": "from registry ATS evidence URL; verify"
- },
- {
-  "name": "Morningstar",
-  "source": "workday",
-  "host": "morningstar.wd5.myworkdayjobs.com",
-  "tenant": "morningstar",
-  "site": "morningstar",
-  "verified": true,
-  "note": "from registry ATS evidence URL; verify"
- },
- {
-  "name": "FactSet",
-  "source": "workday",
-  "host": "factset.wd108.myworkdayjobs.com",
-  "tenant": "factset",
-  "site": "FactSetCareers",
-  "verified": true,
-  "note": "from registry ATS evidence URL; verify"
- },
- {
-  "name": "Wolters Kluwer",
-  "source": "workday",
-  "host": "wk.wd3.myworkdayjobs.com",
-  "tenant": "wk",
-  "site": "external",
-  "verified": true,
-  "note": "from registry ATS evidence URL; verify"
- },
- {
-  "name": "Bentley Systems",
-  "source": "workday",
-  "host": "bentleysystems.wd5.myworkdayjobs.com",
-  "tenant": "bentleysystems",
-  "site": "bentley",
-  "verified": true,
-  "note": "from registry ATS evidence URL; verify"
- },
- {
-  "name": "PTC",
-  "source": "workday",
-  "host": "ptc.wd1.myworkdayjobs.com",
-  "tenant": "ptc",
-  "site": "ptc",
-  "verified": true,
-  "note": "from registry ATS evidence URL; verify"
- },
- {
-  "name": "Micron",
-  "source": "workday",
-  "host": "micron.wd1.myworkdayjobs.com",
-  "tenant": "micron",
-  "site": "External",
-  "verified": true,
-  "note": "from registry ATS evidence URL; verify"
- },
- {
-  "name": "Marvell",
-  "source": "workday",
-  "host": "marvell.wd1.myworkdayjobs.com",
-  "tenant": "marvell",
-  "site": "marvellcareers",
-  "verified": true,
-  "note": "from registry ATS evidence URL; verify"
- },
- {
-  "name": "KLA",
-  "source": "workday",
-  "host": "kla.wd1.myworkdayjobs.com",
-  "tenant": "kla",
-  "site": "Search",
-  "verified": true,
-  "note": "from registry ATS evidence URL; verify"
- },
- {
-  "name": "Applied Materials",
-  "source": "workday",
-  "host": "amat.wd1.myworkdayjobs.com",
-  "tenant": "amat",
-  "site": "External",
-  "verified": true,
-  "note": "from registry ATS evidence URL; verify"
- },
- {
-  "name": "Philips",
-  "source": "workday",
-  "host": "philips.wd3.myworkdayjobs.com",
-  "tenant": "philips",
-  "site": "jobs-and-careers",
-  "verified": true,
-  "note": "from registry ATS evidence URL; verify"
- },
- {
-  "name": "GE HealthCare",
-  "source": "workday",
-  "host": "gehc.wd5.myworkdayjobs.com",
-  "tenant": "gehc",
-  "site": "GEHC_ExternalSite",
-  "verified": true,
-  "note": "from registry ATS evidence URL; verify"
- },
- {
-  "name": "Medtronic",
-  "source": "workday",
-  "host": "medtronic.wd1.myworkdayjobs.com",
-  "tenant": "medtronic",
-  "site": "medtroniccareers",
-  "verified": true,
-  "note": "from registry ATS evidence URL; verify"
- },
- {
-  "name": "Roche",
-  "source": "workday",
-  "host": "roche.wd3.myworkdayjobs.com",
-  "tenant": "roche",
-  "site": "roche-ext",
-  "verified": true,
-  "note": "from registry ATS evidence URL; verify"
- },
- {
-  "name": "athenahealth",
-  "source": "workday",
-  "host": "athenahealth.wd1.myworkdayjobs.com",
-  "tenant": "athenahealth",
-  "site": "External",
-  "verified": true,
-  "note": "from registry ATS evidence URL; verify"
- },
- {
-  "name": "Sabre",
-  "source": "workday",
-  "host": "sabre.wd1.myworkdayjobs.com",
-  "tenant": "sabre",
-  "site": "sabrejobs",
-  "verified": true,
-  "note": "from registry ATS evidence URL; verify"
- },
- {
-  "name": "Amadeus",
-  "source": "workday",
-  "host": "amadeus.wd502.myworkdayjobs.com",
-  "tenant": "amadeus",
-  "site": "jobs",
-  "verified": true,
-  "note": "from registry ATS evidence URL; verify"
- },
- {
-  "name": "Disney",
-  "source": "workday",
-  "host": "disney.wd5.myworkdayjobs.com",
-  "tenant": "disney",
-  "site": "disneycareer",
-  "verified": true,
-  "note": "from registry ATS evidence URL; verify"
- },
- {
-  "name": "Unity",
-  "source": "workday",
-  "host": "unitytech.wd1.myworkdayjobs.com",
-  "tenant": "unitytech",
-  "site": "Unity",
-  "verified": true,
-  "note": "from registry ATS evidence URL; verify"
- },
- {
-  "name": "Rippling",
-  "source": "rippling",
-  "slug": "rippling",
-  "verified": true
- },
- {
-  "name": "Netflix",
-  "source": "eightfold",
-  "host": "explore.jobs.netflix.net",
-  "domain": "netflix.com",
-  "verified": true,
-  "note": "eightfold verified: 9 India roles (0 SWE today), 158 global SWE roles"
- },
- {
-  "name": "Swiggy",
-  "source": "smartrecruiters",
-  "slug": "swiggy",
-  "verified": true
- },
- {
-  "name": "HighRadius",
-  "source": "greenhouse",
-  "slug": "highradius",
-  "verified": true
- },
- {
-  "name": "Snowflake",
-  "source": "ashby",
-  "slug": "snowflake",
-  "verified": true
- },
- {
-  "name": "Five9",
-  "source": "greenhouse",
-  "slug": "five9",
-  "verified": true
- },
- {
-  "name": "Roku",
-  "source": "greenhouse",
-  "slug": "roku",
-  "verified": true
- },
- {
-  "name": "Coupa",
-  "source": "lever",
-  "slug": "coupa",
-  "verified": true
- },
- {
-  "name": "Netradyne",
-  "source": "greenhouse",
-  "slug": "netradyne",
-  "verified": true
- },
- {
-  "name": "Akamai",
-  "source": "oracle",
-  "host": "fa-extu-saasfaprod1.fa.ocs.oraclecloud.com",
-  "site": "CX_1",
-  "verified": true
- },
- {
-  "name": "American Express",
-  "source": "oracle",
-  "host": "egug.fa.us2.oraclecloud.com",
-  "site": "CX_1",
-  "verified": true
- },
- {
-  "name": "Nokia",
-  "source": "oracle",
-  "host": "fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com",
-  "site": "CX_1",
-  "verified": true
- },
- {
-  "name": "Texas Instruments",
-  "source": "oracle",
-  "host": "edbz.fa.us2.oraclecloud.com",
-  "site": "CX",
-  "verified": true
- },
- {
-  "name": "Honeywell",
-  "source": "oracle",
-  "host": "ibqbjb.fa.ocs.oraclecloud.com",
-  "site": "Honeywell",
-  "verified": true
- }
+  {
+    "name": "Together AI",
+    "source": "greenhouse",
+    "slug": "togetherai",
+    "verified": true
+  },
+  {
+    "name": "Endor Labs",
+    "source": "greenhouse",
+    "slug": "endorlabs",
+    "verified": true
+  },
+  {
+    "name": "Couchbase",
+    "source": "greenhouse",
+    "slug": "couchbaseinc",
+    "verified": true
+  },
+  {
+    "name": "Ping Identity",
+    "source": "greenhouse",
+    "slug": "pingidentity",
+    "verified": true
+  },
+  {
+    "name": "Smartsheet",
+    "source": "greenhouse",
+    "slug": "smartsheet",
+    "verified": true
+  },
+  {
+    "name": "Razorpay",
+    "source": "greenhouse",
+    "slug": "razorpaysoftwareprivatelimited",
+    "verified": true
+  },
+  {
+    "name": "SigNoz",
+    "source": "ashby",
+    "slug": "signoz",
+    "verified": true
+  },
+  {
+    "name": "Sarvam AI",
+    "source": "ashby",
+    "slug": "sarvam",
+    "verified": true
+  },
+  {
+    "name": "Kong",
+    "source": "ashby",
+    "slug": "kong",
+    "verified": true
+  },
+  {
+    "name": "Ema",
+    "source": "ashby",
+    "slug": "ema",
+    "verified": true
+  },
+  {
+    "name": "Plane",
+    "source": "ashby",
+    "slug": "plane",
+    "verified": true,
+    "note": "likely makeplane; check"
+  },
+  {
+    "name": "Zapier",
+    "source": "ashby",
+    "slug": "zapier",
+    "verified": true
+  },
+  {
+    "name": "JumpCloud",
+    "source": "lever",
+    "slug": "jumpcloud",
+    "verified": true
+  },
+  {
+    "name": "Level AI",
+    "source": "lever",
+    "slug": "levelai",
+    "verified": true
+  },
+  {
+    "name": "Amazon",
+    "source": "amazon",
+    "verified": true
+  },
+  {
+    "name": "Airbnb",
+    "source": "greenhouse",
+    "slug": "airbnb",
+    "verified": true
+  },
+  {
+    "name": "Stripe",
+    "source": "greenhouse",
+    "slug": "stripe",
+    "verified": true
+  },
+  {
+    "name": "Agoda",
+    "source": "greenhouse",
+    "slug": "agoda",
+    "verified": true
+  },
+  {
+    "name": "Groww",
+    "source": "greenhouse",
+    "slug": "groww",
+    "verified": true
+  },
+  {
+    "name": "Druva",
+    "source": "greenhouse",
+    "slug": "druva",
+    "verified": true
+  },
+  {
+    "name": "Glance",
+    "source": "greenhouse",
+    "slug": "glance",
+    "verified": true
+  },
+  {
+    "name": "InMobi",
+    "source": "greenhouse",
+    "slug": "inmobi",
+    "verified": true
+  },
+  {
+    "name": "PhonePe",
+    "source": "smartrecruiters",
+    "slug": "PHONEPELIMITED",
+    "verified": true,
+    "note": "updated from registry (was greenhouse/phonepe)"
+  },
+  {
+    "name": "Meesho",
+    "source": "lever",
+    "slug": "meesho",
+    "verified": true
+  },
+  {
+    "name": "Paytm",
+    "source": "lever",
+    "slug": "paytm",
+    "verified": true
+  },
+  {
+    "name": "CRED",
+    "source": "lever",
+    "slug": "cred",
+    "verified": true
+  },
+  {
+    "name": "Zeta",
+    "source": "lever",
+    "slug": "zeta",
+    "verified": true
+  },
+  {
+    "name": "Innovaccer",
+    "source": "workable",
+    "slug": "innovaccer-analytics",
+    "verified": true,
+    "note": "updated slug from innovaccer.ai/careers/jobs (was innovaccer)"
+  },
+  {
+    "name": "Databricks",
+    "source": "greenhouse",
+    "slug": "databricks",
+    "verified": true
+  },
+  {
+    "name": "MongoDB",
+    "source": "greenhouse",
+    "slug": "mongodb",
+    "verified": true
+  },
+  {
+    "name": "Elastic",
+    "source": "greenhouse",
+    "slug": "elastic",
+    "verified": true
+  },
+  {
+    "name": "Cockroach Labs",
+    "source": "greenhouse",
+    "slug": "cockroachlabs",
+    "verified": true
+  },
+  {
+    "name": "Pure Storage",
+    "source": "greenhouse",
+    "slug": "purestorage",
+    "verified": true
+  },
+  {
+    "name": "Rubrik",
+    "source": "greenhouse",
+    "slug": "rubrik",
+    "verified": true
+  },
+  {
+    "name": "Cloudflare",
+    "source": "greenhouse",
+    "slug": "cloudflare",
+    "verified": true
+  },
+  {
+    "name": "DigitalOcean",
+    "source": "greenhouse",
+    "slug": "digitalocean98",
+    "verified": true
+  },
+  {
+    "name": "Canonical",
+    "source": "greenhouse",
+    "slug": "canonical",
+    "verified": true
+  },
+  {
+    "name": "GitLab",
+    "source": "greenhouse",
+    "slug": "gitlab",
+    "verified": true
+  },
+  {
+    "name": "Harness",
+    "source": "greenhouse",
+    "slug": "harnessinc",
+    "verified": true
+  },
+  {
+    "name": "JFrog",
+    "source": "greenhouse",
+    "slug": "jfrog",
+    "verified": true
+  },
+  {
+    "name": "Datadog",
+    "source": "greenhouse",
+    "slug": "datadog",
+    "verified": true
+  },
+  {
+    "name": "New Relic",
+    "source": "greenhouse",
+    "slug": "newrelic",
+    "verified": true
+  },
+  {
+    "name": "Sumo Logic",
+    "source": "greenhouse",
+    "slug": "sumologic",
+    "verified": true
+  },
+  {
+    "name": "Grafana Labs",
+    "source": "greenhouse",
+    "slug": "grafanalabs",
+    "verified": true
+  },
+  {
+    "name": "Zscaler",
+    "source": "greenhouse",
+    "slug": "zscaler",
+    "verified": true
+  },
+  {
+    "name": "SentinelOne",
+    "source": "greenhouse",
+    "slug": "sentinellabs",
+    "verified": true
+  },
+  {
+    "name": "Okta",
+    "source": "greenhouse",
+    "slug": "okta",
+    "verified": true
+  },
+  {
+    "name": "Twilio",
+    "source": "greenhouse",
+    "slug": "twilio",
+    "verified": true
+  },
+  {
+    "name": "Observe.AI",
+    "source": "greenhouse",
+    "slug": "observeai",
+    "verified": true
+  },
+  {
+    "name": "Snyk",
+    "source": "ashby",
+    "slug": "snyk",
+    "verified": true
+  },
+  {
+    "name": "Mindtickle",
+    "source": "lever",
+    "slug": "mindtickle",
+    "verified": true
+  },
+  {
+    "name": "Celonis",
+    "source": "greenhouse",
+    "slug": "celonis",
+    "verified": true
+  },
+  {
+    "name": "Fivetran",
+    "source": "greenhouse",
+    "slug": "fivetran",
+    "verified": true
+  },
+  {
+    "name": "SingleStore",
+    "source": "greenhouse",
+    "slug": "singlestore",
+    "verified": true
+  },
+  {
+    "name": "Yugabyte",
+    "source": "greenhouse",
+    "slug": "yugabyte",
+    "verified": true
+  },
+  {
+    "name": "CloudSEK",
+    "source": "greenhouse",
+    "slug": "cloudsek",
+    "verified": true
+  },
+  {
+    "name": "Gainsight",
+    "source": "ashby",
+    "slug": "gainsight",
+    "verified": true
+  },
+  {
+    "name": "Tekion",
+    "source": "ashby",
+    "slug": "tekion",
+    "verified": true
+  },
+  {
+    "name": "Airbyte",
+    "source": "ashby",
+    "slug": "airbyte",
+    "verified": true
+  },
+  {
+    "name": "Atlan",
+    "source": "ashby",
+    "slug": "atlan",
+    "verified": true
+  },
+  {
+    "name": "Hevo Data",
+    "source": "lever",
+    "slug": "hevodata",
+    "verified": true
+  },
+  {
+    "name": "Acceldata",
+    "source": "lever",
+    "slug": "acceldata",
+    "verified": true
+  },
+  {
+    "name": "Sprinto",
+    "source": "lever",
+    "slug": "Sprinto",
+    "verified": true
+  },
+  {
+    "name": "Safe Security",
+    "source": "lever",
+    "slug": "safe",
+    "verified": true
+  },
+  {
+    "name": "BrowserStack",
+    "source": "workday",
+    "host": "browserstack.wd3.myworkdayjobs.com",
+    "tenant": "browserstack",
+    "site": "External",
+    "verified": true
+  },
+  {
+    "name": "Postman",
+    "source": "workday",
+    "host": "postman.wd108.myworkdayjobs.com",
+    "tenant": "postman",
+    "site": "careers",
+    "verified": true
+  },
+  {
+    "name": "Mastercard",
+    "source": "workday",
+    "host": "mastercard.wd1.myworkdayjobs.com",
+    "tenant": "mastercard",
+    "site": "CorporateCareers",
+    "verified": true
+  },
+  {
+    "name": "Hewlett Packard Enterprise",
+    "source": "workday",
+    "host": "hpe.wd5.myworkdayjobs.com",
+    "tenant": "hpe",
+    "site": "acjobsite",
+    "verified": true,
+    "note": "updated site from registry (was Jobsathpe)"
+  },
+  {
+    "name": "NVIDIA",
+    "source": "workday",
+    "host": "nvidia.wd5.myworkdayjobs.com",
+    "tenant": "nvidia",
+    "site": "NVIDIAExternalCareerSite",
+    "verified": true
+  },
+  {
+    "name": "PayPal",
+    "source": "workday",
+    "host": "paypal.wd1.myworkdayjobs.com",
+    "tenant": "paypal",
+    "site": "jobs",
+    "verified": true
+  },
+  {
+    "name": "Visa",
+    "source": "workday",
+    "host": "visa.wd5.myworkdayjobs.com",
+    "tenant": "visa",
+    "site": "Visa",
+    "verified": true
+  },
+  {
+    "name": "Uniphore",
+    "source": "workday",
+    "host": "uniphore.wd503.myworkdayjobs.com",
+    "tenant": "uniphore",
+    "site": "Uniphore",
+    "verified": true
+  },
+  {
+    "name": "ThoughtSpot",
+    "source": "rippling",
+    "slug": "thoughtspot",
+    "verified": true,
+    "note": "uses Rippling ATS (via thoughtspot.com/careers)"
+  },
+  {
+    "name": "o9 Solutions",
+    "source": "workday",
+    "host": "o9solutions.wd5.myworkdayjobs.com",
+    "tenant": "o9solutions",
+    "site": "o9SolutionsExternal",
+    "verified": true
+  },
+  {
+    "name": "Broadridge",
+    "source": "workday",
+    "host": "broadridge.wd5.myworkdayjobs.com",
+    "tenant": "broadridge",
+    "site": "Careers",
+    "verified": true
+  },
+  {
+    "name": "Adobe",
+    "source": "workday",
+    "host": "adobe.wd5.myworkdayjobs.com",
+    "tenant": "adobe",
+    "site": "external_experienced",
+    "verified": true
+  },
+  {
+    "name": "Salesforce",
+    "source": "workday",
+    "host": "salesforce.wd12.myworkdayjobs.com",
+    "tenant": "salesforce",
+    "site": "External_Career_Site",
+    "verified": true
+  },
+  {
+    "name": "Intel",
+    "source": "workday",
+    "host": "intel.wd1.myworkdayjobs.com",
+    "tenant": "intel",
+    "site": "External",
+    "verified": true
+  },
+  {
+    "name": "Cisco",
+    "source": "workday",
+    "host": "cisco.wd5.myworkdayjobs.com",
+    "tenant": "cisco",
+    "site": "Cisco_Careers",
+    "verified": true
+  },
+  {
+    "name": "Broadcom",
+    "source": "workday",
+    "host": "broadcom.wd1.myworkdayjobs.com",
+    "tenant": "broadcom",
+    "site": "External_Career",
+    "verified": true
+  },
+  {
+    "name": "Dell Technologies",
+    "source": "oracle",
+    "host": "enterpriseplatform.dell.com",
+    "site": "careers",
+    "verified": true,
+    "note": "updated from registry (was workday)"
+  },
+  {
+    "name": "Walmart Global Tech",
+    "source": "workday",
+    "host": "walmart.wd504.myworkdayjobs.com",
+    "tenant": "walmart",
+    "site": "WalmartExternal",
+    "verified": true,
+    "note": "updated host from registry (was wd5)"
+  },
+  {
+    "name": "Target",
+    "source": "workday",
+    "host": "target.wd5.myworkdayjobs.com",
+    "tenant": "target",
+    "site": "targetcareers",
+    "verified": true
+  },
+  {
+    "name": "Workday",
+    "source": "workday",
+    "host": "workday.wd5.myworkdayjobs.com",
+    "tenant": "workday",
+    "site": "Workday",
+    "verified": true
+  },
+  {
+    "name": "Autodesk",
+    "source": "workday",
+    "host": "autodesk.wd1.myworkdayjobs.com",
+    "tenant": "autodesk",
+    "site": "Ext",
+    "verified": true
+  },
+  {
+    "name": "CrowdStrike",
+    "source": "workday",
+    "host": "crowdstrike.wd5.myworkdayjobs.com",
+    "tenant": "crowdstrike",
+    "site": "crowdstrikecareers",
+    "verified": true
+  },
+  {
+    "name": "Red Hat",
+    "source": "workday",
+    "host": "redhat.wd5.myworkdayjobs.com",
+    "tenant": "redhat",
+    "site": "Jobs",
+    "verified": true,
+    "note": "updated casing from registry (was jobs)"
+  },
+  {
+    "name": "Nasdaq",
+    "source": "greenhouse",
+    "slug": "nasdaq",
+    "verified": true,
+    "note": "updated from registry (was workday)"
+  },
+  {
+    "name": "Thomson Reuters",
+    "source": "workday",
+    "host": "thomsonreuters.wd5.myworkdayjobs.com",
+    "tenant": "thomsonreuters",
+    "site": "External_Career_Site",
+    "verified": true
+  },
+  {
+    "name": "S\u0026P Global",
+    "source": "workday",
+    "host": "spgi.wd5.myworkdayjobs.com",
+    "tenant": "spgi",
+    "site": "SPGI_Careers",
+    "verified": true
+  },
+  {
+    "name": "Equifax",
+    "source": "workday",
+    "host": "equifax.wd5.myworkdayjobs.com",
+    "tenant": "equifax",
+    "site": "External",
+    "verified": true
+  },
+  {
+    "name": "TransUnion",
+    "source": "workday",
+    "host": "transunion.wd5.myworkdayjobs.com",
+    "tenant": "transunion",
+    "site": "TransUnion",
+    "verified": true
+  },
+  {
+    "name": "FIS",
+    "source": "workday",
+    "host": "fis.wd5.myworkdayjobs.com",
+    "tenant": "fis",
+    "site": "searchjobs",
+    "verified": true,
+    "note": "updated casing from registry (was SearchJobs)"
+  },
+  {
+    "name": "Zoom",
+    "source": "workday",
+    "host": "zoom.wd5.myworkdayjobs.com",
+    "tenant": "zoom",
+    "site": "Zoom",
+    "verified": true
+  },
+  {
+    "name": "Genesys",
+    "source": "workday",
+    "host": "genesys.wd1.myworkdayjobs.com",
+    "tenant": "genesys",
+    "site": "Genesys",
+    "verified": true
+  },
+  {
+    "name": "Ciena",
+    "source": "workday",
+    "host": "ciena.wd5.myworkdayjobs.com",
+    "tenant": "ciena",
+    "site": "Careers",
+    "verified": true
+  },
+  {
+    "name": "ServiceNow",
+    "source": "smartrecruiters",
+    "slug": "servicenow",
+    "note": "updated casing from registry (was ServiceNow)"
+  },
+  {
+    "name": "Freshworks",
+    "source": "smartrecruiters",
+    "slug": "Freshworks",
+    "verified": true,
+    "note": "confirmed live JSON in registry (limit=1)"
+  },
+  {
+    "name": "Bosch",
+    "source": "smartrecruiters",
+    "slug": "RobertBosch",
+    "verified": true,
+    "note": "updated from registry (was BoschGroup)"
+  },
+  {
+    "name": "Ubisoft",
+    "source": "smartrecruiters",
+    "slug": "Ubisoft2",
+    "verified": true,
+    "note": "confirmed live JSON in registry (limit=1); global board"
+  },
+  {
+    "name": "Qualcomm",
+    "source": "workday",
+    "host": "qualcomm.wd12.myworkdayjobs.com",
+    "tenant": "qualcomm",
+    "site": "External",
+    "note": "updated from registry (was eightfold)"
+  },
+  {
+    "name": "Oracle",
+    "source": "oracle",
+    "host": "eeho.fa.us2.oraclecloud.com",
+    "site": "CX_45001",
+    "verified": true
+  },
+  {
+    "name": "Microsoft",
+    "source": "greenhouse",
+    "slug": "microsoftcorporation",
+    "verified": true,
+    "note": "registry: Microsoft AI board only (not full corporate)"
+  },
+  {
+    "name": "Veeam",
+    "source": "greenhouse",
+    "slug": "veeamsoftware",
+    "verified": true
+  },
+  {
+    "name": "NICE",
+    "source": "greenhouse",
+    "slug": "nice",
+    "verified": true
+  },
+  {
+    "name": "Appian",
+    "source": "greenhouse",
+    "slug": "appian",
+    "verified": true
+  },
+  {
+    "name": "Zenoti",
+    "source": "greenhouse",
+    "slug": "zenoti",
+    "verified": true
+  },
+  {
+    "name": "Sigmoid",
+    "source": "greenhouse",
+    "slug": "Sigmoid",
+    "verified": true
+  },
+  {
+    "name": "Zynga",
+    "source": "greenhouse",
+    "slug": "zyngacareers",
+    "verified": true
+  },
+  {
+    "name": "Ivalua",
+    "source": "greenhouse",
+    "slug": "ivalua",
+    "verified": true
+  },
+  {
+    "name": "E2open",
+    "source": "greenhouse",
+    "slug": "e2openllc",
+    "verified": true,
+    "note": "registry: general interest posting only; check"
+  },
+  {
+    "name": "Redis",
+    "source": "ashby",
+    "slug": "redis",
+    "verified": true
+  },
+  {
+    "name": "Sophos",
+    "source": "ashby",
+    "slug": "sophos",
+    "verified": true
+  },
+  {
+    "name": "UiPath",
+    "source": "ashby",
+    "slug": "uipath",
+    "verified": true
+  },
+  {
+    "name": "Intuit",
+    "source": "smartrecruiters",
+    "slug": "intuit2",
+    "verified": true,
+    "note": "registry: sample was tax-support; verify eng coverage"
+  },
+  {
+    "name": "LinkedIn",
+    "source": "smartrecruiters",
+    "slug": "LinkedIn3",
+    "verified": true
+  },
+  {
+    "name": "Booking.com",
+    "source": "smartrecruiters",
+    "slug": "Bookingcom1",
+    "note": "registry: may be legacy; verify"
+  },
+  {
+    "name": "Zomato",
+    "source": "smartrecruiters",
+    "slug": "Zomato1",
+    "verified": true,
+    "note": "registry: may be legacy; verify"
+  },
+  {
+    "name": "ixigo",
+    "source": "smartrecruiters",
+    "slug": "Ixigo",
+    "verified": true
+  },
+  {
+    "name": "NoBroker",
+    "source": "smartrecruiters",
+    "slug": "nobroker",
+    "verified": true
+  },
+  {
+    "name": "NetApp",
+    "source": "smartrecruiters",
+    "slug": "netapp2",
+    "note": "registry: may be legacy; verify"
+  },
+  {
+    "name": "Arista Networks",
+    "source": "smartrecruiters",
+    "slug": "AristaNetworks",
+    "verified": true
+  },
+  {
+    "name": "Experian",
+    "source": "smartrecruiters",
+    "slug": "Experian",
+    "verified": true
+  },
+  {
+    "name": "Western Digital",
+    "source": "smartrecruiters",
+    "slug": "WesternDigital",
+    "verified": true
+  },
+  {
+    "name": "Seagate",
+    "source": "smartrecruiters",
+    "slug": "SeagateTechnology1",
+    "note": "registry: may be legacy; verify"
+  },
+  {
+    "name": "MicroStrategy",
+    "source": "smartrecruiters",
+    "slug": "MicroStrategy1",
+    "verified": true
+  },
+  {
+    "name": "Automation Anywhere",
+    "source": "smartrecruiters",
+    "slug": "AutomationAnywhere1",
+    "note": "registry: may be legacy; verify"
+  },
+  {
+    "name": "Locus",
+    "source": "smartrecruiters",
+    "slug": "locussh1",
+    "verified": true
+  },
+  {
+    "name": "Shipsy",
+    "source": "smartrecruiters",
+    "slug": "Shipsy",
+    "verified": true
+  },
+  {
+    "name": "Sonar",
+    "source": "lever",
+    "slug": "sonarsource",
+    "verified": true,
+    "note": "registry: access error; verify"
+  },
+  {
+    "name": "Spotify",
+    "source": "lever",
+    "slug": "spotify",
+    "note": "registry: access error; verify"
+  },
+  {
+    "name": "Tyk",
+    "source": "workable",
+    "slug": "tyk-technologies",
+    "verified": true,
+    "note": "uses Workable v3 API"
+  },
+  {
+    "name": "IBS Software",
+    "source": "oracle",
+    "host": "fa-etbm-saasfaprod1.fa.ocs.oraclecloud.com",
+    "site": "CX_1",
+    "verified": true,
+    "note": "from registry ATS evidence URL; verify"
+  },
+  {
+    "name": "Samsung R\u0026D",
+    "source": "workday",
+    "host": "sec.wd3.myworkdayjobs.com",
+    "tenant": "sec",
+    "site": "Samsung_Careers",
+    "verified": true,
+    "note": "from registry ATS evidence URL; verify"
+  },
+  {
+    "name": "Expedia",
+    "source": "workday",
+    "host": "expedia.wd108.myworkdayjobs.com",
+    "tenant": "expedia",
+    "site": "search",
+    "verified": true,
+    "note": "from registry ATS evidence URL; verify"
+  },
+  {
+    "name": "F5",
+    "source": "workday",
+    "host": "ffive.wd5.myworkdayjobs.com",
+    "tenant": "ffive",
+    "site": "f5jobs",
+    "verified": true,
+    "note": "from registry ATS evidence URL; verify"
+  },
+  {
+    "name": "SUSE",
+    "source": "workday",
+    "host": "suse.wd3.myworkdayjobs.com",
+    "tenant": "suse",
+    "site": "jobsatsuse",
+    "verified": true,
+    "note": "from registry ATS evidence URL; verify"
+  },
+  {
+    "name": "Trend Micro",
+    "source": "workday",
+    "host": "trendmicro.wd3.myworkdayjobs.com",
+    "tenant": "trendmicro",
+    "site": "External",
+    "verified": true,
+    "note": "from registry ATS evidence URL; verify"
+  },
+  {
+    "name": "McAfee",
+    "source": "workday",
+    "host": "mcafee.wd1.myworkdayjobs.com",
+    "tenant": "mcafee",
+    "site": "External",
+    "note": "from registry ATS evidence URL; verify"
+  },
+  {
+    "name": "RingCentral",
+    "source": "workday",
+    "host": "ringcentral.wd1.myworkdayjobs.com",
+    "tenant": "ringcentral",
+    "site": "ringcentral_careers",
+    "verified": true,
+    "note": "from registry ATS evidence URL; verify"
+  },
+  {
+    "name": "Zendesk",
+    "source": "workday",
+    "host": "zendesk.wd1.myworkdayjobs.com",
+    "tenant": "zendesk",
+    "site": "zendesk",
+    "verified": true,
+    "note": "from registry ATS evidence URL; verify"
+  },
+  {
+    "name": "Fiserv",
+    "source": "workday",
+    "host": "fiserv.wd5.myworkdayjobs.com",
+    "tenant": "fiserv",
+    "site": "EXT",
+    "verified": true,
+    "note": "from registry ATS evidence URL; verify"
+  },
+  {
+    "name": "Finastra",
+    "source": "workday",
+    "host": "finastra.wd3.myworkdayjobs.com",
+    "tenant": "finastra",
+    "site": "FINC",
+    "verified": true,
+    "note": "from registry ATS evidence URL; verify"
+  },
+  {
+    "name": "SS\u0026C Technologies",
+    "source": "workday",
+    "host": "ssctech.wd1.myworkdayjobs.com",
+    "tenant": "ssctech",
+    "site": "ssctechnologies",
+    "verified": true,
+    "note": "from registry ATS evidence URL; verify"
+  },
+  {
+    "name": "Clearwater Analytics",
+    "source": "workday",
+    "host": "clearwateranalytics.wd1.myworkdayjobs.com",
+    "tenant": "clearwateranalytics",
+    "site": "Clearwater_Analytics_Careers",
+    "verified": true,
+    "note": "from registry ATS evidence URL; verify"
+  },
+  {
+    "name": "Morningstar",
+    "source": "workday",
+    "host": "morningstar.wd5.myworkdayjobs.com",
+    "tenant": "morningstar",
+    "site": "morningstar",
+    "verified": true,
+    "note": "from registry ATS evidence URL; verify"
+  },
+  {
+    "name": "FactSet",
+    "source": "workday",
+    "host": "factset.wd108.myworkdayjobs.com",
+    "tenant": "factset",
+    "site": "FactSetCareers",
+    "verified": true,
+    "note": "from registry ATS evidence URL; verify"
+  },
+  {
+    "name": "Wolters Kluwer",
+    "source": "workday",
+    "host": "wk.wd3.myworkdayjobs.com",
+    "tenant": "wk",
+    "site": "external",
+    "verified": true,
+    "note": "from registry ATS evidence URL; verify"
+  },
+  {
+    "name": "Bentley Systems",
+    "source": "workday",
+    "host": "bentleysystems.wd5.myworkdayjobs.com",
+    "tenant": "bentleysystems",
+    "site": "bentley",
+    "verified": true,
+    "note": "from registry ATS evidence URL; verify"
+  },
+  {
+    "name": "PTC",
+    "source": "workday",
+    "host": "ptc.wd1.myworkdayjobs.com",
+    "tenant": "ptc",
+    "site": "ptc",
+    "verified": true,
+    "note": "from registry ATS evidence URL; verify"
+  },
+  {
+    "name": "Micron",
+    "source": "workday",
+    "host": "micron.wd1.myworkdayjobs.com",
+    "tenant": "micron",
+    "site": "External",
+    "verified": true,
+    "note": "from registry ATS evidence URL; verify"
+  },
+  {
+    "name": "Marvell",
+    "source": "workday",
+    "host": "marvell.wd1.myworkdayjobs.com",
+    "tenant": "marvell",
+    "site": "marvellcareers",
+    "verified": true,
+    "note": "from registry ATS evidence URL; verify"
+  },
+  {
+    "name": "KLA",
+    "source": "workday",
+    "host": "kla.wd1.myworkdayjobs.com",
+    "tenant": "kla",
+    "site": "Search",
+    "verified": true,
+    "note": "from registry ATS evidence URL; verify"
+  },
+  {
+    "name": "Applied Materials",
+    "source": "workday",
+    "host": "amat.wd1.myworkdayjobs.com",
+    "tenant": "amat",
+    "site": "External",
+    "verified": true,
+    "note": "from registry ATS evidence URL; verify"
+  },
+  {
+    "name": "Philips",
+    "source": "workday",
+    "host": "philips.wd3.myworkdayjobs.com",
+    "tenant": "philips",
+    "site": "jobs-and-careers",
+    "verified": true,
+    "note": "from registry ATS evidence URL; verify"
+  },
+  {
+    "name": "GE HealthCare",
+    "source": "workday",
+    "host": "gehc.wd5.myworkdayjobs.com",
+    "tenant": "gehc",
+    "site": "GEHC_ExternalSite",
+    "verified": true,
+    "note": "from registry ATS evidence URL; verify"
+  },
+  {
+    "name": "Medtronic",
+    "source": "workday",
+    "host": "medtronic.wd1.myworkdayjobs.com",
+    "tenant": "medtronic",
+    "site": "medtroniccareers",
+    "verified": true,
+    "note": "from registry ATS evidence URL; verify"
+  },
+  {
+    "name": "Roche",
+    "source": "workday",
+    "host": "roche.wd3.myworkdayjobs.com",
+    "tenant": "roche",
+    "site": "roche-ext",
+    "verified": true,
+    "note": "from registry ATS evidence URL; verify"
+  },
+  {
+    "name": "athenahealth",
+    "source": "workday",
+    "host": "athenahealth.wd1.myworkdayjobs.com",
+    "tenant": "athenahealth",
+    "site": "External",
+    "verified": true,
+    "note": "from registry ATS evidence URL; verify"
+  },
+  {
+    "name": "Sabre",
+    "source": "workday",
+    "host": "sabre.wd1.myworkdayjobs.com",
+    "tenant": "sabre",
+    "site": "sabrejobs",
+    "verified": true,
+    "note": "from registry ATS evidence URL; verify"
+  },
+  {
+    "name": "Amadeus",
+    "source": "workday",
+    "host": "amadeus.wd502.myworkdayjobs.com",
+    "tenant": "amadeus",
+    "site": "jobs",
+    "verified": true,
+    "note": "from registry ATS evidence URL; verify"
+  },
+  {
+    "name": "Disney",
+    "source": "workday",
+    "host": "disney.wd5.myworkdayjobs.com",
+    "tenant": "disney",
+    "site": "disneycareer",
+    "verified": true,
+    "note": "from registry ATS evidence URL; verify"
+  },
+  {
+    "name": "Unity",
+    "source": "workday",
+    "host": "unitytech.wd1.myworkdayjobs.com",
+    "tenant": "unitytech",
+    "site": "Unity",
+    "verified": true,
+    "note": "from registry ATS evidence URL; verify"
+  },
+  {
+    "name": "Rippling",
+    "source": "rippling",
+    "slug": "rippling",
+    "verified": true
+  },
+  {
+    "name": "Netflix",
+    "source": "eightfold",
+    "host": "explore.jobs.netflix.net",
+    "domain": "netflix.com",
+    "verified": true,
+    "note": "eightfold verified: 9 India roles (0 SWE today), 158 global SWE roles"
+  },
+  {
+    "name": "Swiggy",
+    "source": "smartrecruiters",
+    "slug": "swiggy",
+    "verified": true
+  },
+  {
+    "name": "HighRadius",
+    "source": "greenhouse",
+    "slug": "highradius",
+    "verified": true
+  },
+  {
+    "name": "Snowflake",
+    "source": "ashby",
+    "slug": "snowflake",
+    "verified": true
+  },
+  {
+    "name": "Five9",
+    "source": "greenhouse",
+    "slug": "five9",
+    "verified": true
+  },
+  {
+    "name": "Roku",
+    "source": "greenhouse",
+    "slug": "roku",
+    "verified": true
+  },
+  {
+    "name": "Coupa",
+    "source": "lever",
+    "slug": "coupa",
+    "verified": true
+  },
+  {
+    "name": "Netradyne",
+    "source": "greenhouse",
+    "slug": "netradyne",
+    "verified": true
+  },
+  {
+    "name": "Akamai",
+    "source": "oracle",
+    "host": "fa-extu-saasfaprod1.fa.ocs.oraclecloud.com",
+    "site": "CX_1",
+    "verified": true
+  },
+  {
+    "name": "American Express",
+    "source": "oracle",
+    "host": "egug.fa.us2.oraclecloud.com",
+    "site": "CX_1",
+    "verified": true
+  },
+  {
+    "name": "Nokia",
+    "source": "oracle",
+    "host": "fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com",
+    "site": "CX_1",
+    "verified": true
+  },
+  {
+    "name": "Texas Instruments",
+    "source": "oracle",
+    "host": "edbz.fa.us2.oraclecloud.com",
+    "site": "CX",
+    "verified": true
+  },
+  {
+    "name": "Honeywell",
+    "source": "oracle",
+    "host": "ibqbjb.fa.ocs.oraclecloud.com",
+    "site": "Honeywell",
+    "verified": true
+  },
+  {
+    "name": "Icertis",
+    "source": "oracle",
+    "host": "iaaviz.fa.ocs.oraclecloud.com",
+    "site": "Jobs",
+    "verified": true,
+    "note": "page verified: 8 roles (0 India, 7 eng)"
+  },
+  {
+    "name": "Juniper Networks",
+    "source": "workday",
+    "host": "hpe.wd5.myworkdayjobs.com",
+    "tenant": "hpe",
+    "site": "Jobsathpe",
+    "verified": true,
+    "note": "page verified: 40 roles (14 India, 40 eng)"
+  },
+  {
+    "name": "Splunk",
+    "source": "workday",
+    "host": "cisco.wd5.myworkdayjobs.com",
+    "tenant": "cisco",
+    "site": "Cisco_Careers",
+    "verified": true,
+    "note": "page verified: 40 roles (0 India, 39 eng)"
+  },
+  {
+    "name": "Palo Alto Networks",
+    "source": "workday",
+    "host": "paloaltonetworks.wd5.myworkdayjobs.com",
+    "tenant": "paloaltonetworks",
+    "site": "panwexternalcareers",
+    "verified": true,
+    "note": "page verified: 40 roles (8 India, 34 eng)"
+  },
+  {
+    "name": "Fortinet",
+    "source": "oracle",
+    "host": "edel.fa.us2.oraclecloud.com",
+    "site": "CX_2001",
+    "verified": true,
+    "note": "page verified: 100 roles (0 India, 81 eng)"
+  },
+  {
+    "name": "CyberArk",
+    "source": "workday",
+    "host": "paloaltonetworks.wd5.myworkdayjobs.com",
+    "tenant": "paloaltonetworks",
+    "site": "panwexternalcareers",
+    "verified": true,
+    "note": "page verified: 40 roles (8 India, 34 eng)"
+  },
+  {
+    "name": "Temenos",
+    "source": "workday",
+    "host": "temenos.wd103.myworkdayjobs.com",
+    "tenant": "temenos",
+    "site": "Temenoscareers",
+    "verified": true,
+    "note": "page verified: 6 roles (2 India, 3 eng)"
+  },
+  {
+    "name": "LSEG",
+    "source": "workday",
+    "host": "lseg.wd3.myworkdayjobs.com",
+    "tenant": "lseg",
+    "site": "Careers",
+    "verified": true,
+    "note": "page verified: 40 roles (2 India, 35 eng)"
+  },
+  {
+    "name": "Avalara",
+    "source": "workday",
+    "host": "avalara.wd1.myworkdayjobs.com",
+    "tenant": "avalara",
+    "site": "avalara_careers",
+    "verified": true,
+    "note": "page verified: 9 roles (0 India, 1 eng)"
+  },
+  {
+    "name": "Sprinklr",
+    "source": "workday",
+    "host": "sprinklr.wd1.myworkdayjobs.com",
+    "tenant": "sprinklr",
+    "site": "careers",
+    "verified": true,
+    "note": "page verified: 24 roles (6 India, 14 eng)"
+  },
+  {
+    "name": "Manhattan Associates",
+    "source": "workday",
+    "host": "manh.wd5.myworkdayjobs.com",
+    "tenant": "manh",
+    "site": "External",
+    "verified": true,
+    "note": "page verified: 18 roles (2 India, 4 eng)"
+  }
 ]

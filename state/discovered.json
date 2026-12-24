@@ -19,12 +19,13 @@
   },
   {
     "name": "Porter",
-    "source": "lever",
+    "source": "greenhouse",
     "slug": "porter",
     "verified": true,
-    "note": "discovered: 2 roles, 0 in India, e.g. \"Nurse Practitioner (Sandusky, OH)\"",
+    "note": "discovered: 10 roles, 0 in India, e.g. \"Banquet Server\"",
+    "method": "slug",
     "status": "rejected",
-    "reason": "slug guess has 2 roles, 0 in India (sample \"Nurse Practitioner (Sandusky, OH)\")"
+    "reason": "slug guess has 10 roles, 0 in India (sample \"Banquet Server\")"
   },
   {
     "name": "Cars24",
@@ -52,5 +53,16 @@
     "note": "discovered: 3 roles, 0 in India, e.g. \"Commercial Security Technician III \"",
     "status": "rejected",
     "reason": "company_name mismatch: board says \"Superior Alarm Systems\""
+  },
+  {
+    "name": "Travelport",
+    "source": "oracle",
+    "host": "ejzg.fa.us6.oraclecloud.com",
+    "site": "CX_1",
+    "verified": true,
+    "note": "discovered: 1 roles, 0 in India, e.g. \"Senior Product Manager\"",
+    "method": "page",
+    "status": "rejected",
+    "reason": "page board has 1 roles but 0 India/remote/engineering roles"
   }
 ]
