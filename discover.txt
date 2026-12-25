@@ -1,9 +1,9 @@
 # One company per line: Name  or  Name | https://careers-page-url
 # Add the careers page link where you have it; discovery reads the page and finds the job board behind it.
-SAP Labs | https://jobs.sap.com/en/jobs/?location=Mumbai
-IBM | https://www.ibm.com/careers/search
+SAP Labs | https://jobs.sap.com/en/jobs/?team=Engineering&employment=Full-time&country=India&location=Bangalore&location=Bangalore+-+Campus&location=Bangalore+-+Devanahalli&location=Bengaluru&location=Gurgaon&location=Gurugram&location=Pune&experience=Mid-Senior+Level
+IBM | https://www.ibm.com/in-en/careers/search?field_keyword_08[0]=Software%20Engineering&field_keyword_05[0]=India
 AMD | https://www.amd.com/en/corporate/careers.html
-Atlassian | https://www.atlassian.com/company/careers/all-jobs
+Atlassian | https://www.atlassian.com/company/careers/all-jobs?team=Engineering&location=India
 Uber | https://jobs.uber.com/en/jobs/?countries=India&page=1&pagesize=10
 Tesco Technology | https://www.tesco.com/careers/en-IN/india
 Flipkart | https://www.flipkartcareers.com/jobslist
@@ -77,7 +77,7 @@ Check Point | https://www.checkpoint.com/careers/
 UKG | https://apply.ukg.com/careers
 ADP | https://jobs.adp.com/en/locations/apac/india/
 Paychex
-SAP Fioneer | https://www.sapfioneer.com/careers/
+SAP  | https://careers.sap.com/search/?createNewAlert=false&q=&locationsearch=&optionsFacetsDD_department=Software-Design+and+Development&optionsFacetsDD_customfield3=&optionsFacetsDD_country=IN
 Envestnet | https://careers.envestnet.com/pages/india
 Bloomberg | https://bloomberg.avature.net/careers/SearchJobs/?1845=%5B162477%2C162478%2C162575%5D&1845_format=3996&1686=%5B57029%5D&1686_format=2312&2562=%5B219290%5D&2562_format=6594&listFilterMode=1&jobRecordsPerPage=12&
 MSCI  | https://careers.msci.com/job-categories/technology
