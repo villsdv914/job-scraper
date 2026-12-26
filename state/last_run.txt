@@ -1,5 +1,9 @@
-Job watch: 0 new roles (Dec 26, 3:28 PM IST)
+Job watch: 0 new roles (Dec 27, 12:55 AM IST)
 
 No new matching roles this run.
 
-Checked 188 companies: 188 ok (18155 open roles read), 0 failed.
+Checked 188 companies: 186 ok (18062 open roles read), 2 failed.
+
+Failed sources (fix these entries in companies.json or run discover):
+- Innovaccer (workable): HTTP 429
+- Tyk (workable): HTTP 429
