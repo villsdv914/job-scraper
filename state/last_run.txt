@@ -1,9 +1,7 @@
-Job watch: 0 new roles (Dec 27, 12:55 AM IST)
+Job watch: 1 new roles (Dec 27, 3:46 PM IST)
 
-No new matching roles this run.
+== Pure Storage ==
+- Member of Technical Staff, Kernel | Bangalore, India | posted 2026-12-27
+  https://job-boards.greenhouse.io/purestorage/jobs/8210171
 
-Checked 188 companies: 186 ok (18062 open roles read), 2 failed.
-
-Failed sources (fix these entries in companies.json or run discover):
-- Innovaccer (workable): HTTP 429
-- Tyk (workable): HTTP 429
+Checked 188 companies: 188 ok (18145 open roles read), 0 failed.
