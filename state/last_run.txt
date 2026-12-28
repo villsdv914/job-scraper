@@ -1,5 +1,39 @@
-Job watch: 0 new roles (Dec 28, 1:17 AM IST)
+Job watch: 10 new roles (Dec 28, 4:59 PM IST)
 
-No new matching roles this run.
+== Couchbase ==
+-  Sr Software Engineer II | Bangalore, India | posted 2026-12-28
+  https://job-boards.greenhouse.io/couchbaseinc/jobs/4733833006
 
-Checked 188 companies: 188 ok (18135 open roles read), 0 failed.
+== JFrog ==
+- Backend Engineer (Java) | Bangalore | posted 2026-12-28
+  https://join.jfrog.com/job/?job=8512733&gh_jid=8512733
+- Software Engineer (Java/Go) | Bangalore | posted 2026-12-27
+  https://join.jfrog.com/job/?job=8512731&gh_jid=8512731
+
+== LSEG ==
+- Senior Software Engineer (Java Full Stack) | 2 Locations | posted Posted Today
+  https://lseg.wd3.myworkdayjobs.com/en-US/Careers/job/Bucharest-Romania/Senior-Software-Engineer--Java-Full-Stack-_R0125767-1
+- Senior Software Engineer (Java Full Stack) | 2 Locations | posted Posted Today
+  https://lseg.wd3.myworkdayjobs.com/en-US/Careers/job/Bucharest-Romania/Senior-Software-Engineer--Java-Full-Stack-_R0125764-1
+
+== New Relic ==
+- Senior Software Engineer - Networking | Bangalore, India | posted 2026-12-28
+  https://job-boards.greenhouse.io/newrelic/jobs/5414835008
+
+== PayPal ==
+- Senior Software Engineer | Bangalore, Karnataka, India | posted Posted Today
+  https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/Bangalore-Karnataka-India/Senior-Software-Engineer_R0138472
+
+== SS&C Technologies ==
+- Senior Software Engineer | Hyderabad, India | posted Posted Today
+  https://ssctech.wd1.myworkdayjobs.com/en-US/ssctechnologies/job/Hyderabad-India/Senior-Software-Engineer_R44049
+
+== UiPath ==
+- Senior Software Engineer  | Bangalore | posted 2026-12-28
+  https://jobs.ashbyhq.com/uipath/d92b3650-7d2b-44f2-927e-e288499ae95b
+
+== Visa ==
+- Sr. Software Engineer (3+ years, Golang, Event Driven) | IN - Bengaluru, India | posted Posted Today
+  https://visa.wd5.myworkdayjobs.com/en-US/Visa/job/IN---Bengaluru-India/Sr-Software-Engineer--3--years--Golang--Event-Driven-_REF091962W
+
+Checked 188 companies: 188 ok (18109 open roles read), 0 failed.
