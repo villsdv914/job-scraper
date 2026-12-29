@@ -1,39 +1,27 @@
-Job watch: 10 new roles (Dec 28, 4:59 PM IST)
+Job watch: 6 new roles (Dec 29, 5:42 AM IST)
 
-== Couchbase ==
--  Sr Software Engineer II | Bangalore, India | posted 2026-12-28
-  https://job-boards.greenhouse.io/couchbaseinc/jobs/4733833006
+== CrowdStrike ==
+- Sr. Software Engineer II, Sensor - Sensor Event Runtime (Hybrid) | 3 Locations | posted Posted Today
+  https://crowdstrike.wd5.myworkdayjobs.com/en-US/crowdstrikecareers/job/USA---Redmond-WA/Sr-Software-Engineer-II--Sensor---Sensor-Event-Runtime--Hybrid-_R29236
 
-== JFrog ==
-- Backend Engineer (Java) | Bangalore | posted 2026-12-28
-  https://join.jfrog.com/job/?job=8512733&gh_jid=8512733
-- Software Engineer (Java/Go) | Bangalore | posted 2026-12-27
-  https://join.jfrog.com/job/?job=8512731&gh_jid=8512731
+== NICE ==
+- Senior Software Engineer, CX (.Net, AWS) | India - Pune | posted 2026-12-28
+  https://boards.eu.greenhouse.io/nice/jobs/5089484101?gh_jid=5089484101
 
-== LSEG ==
-- Senior Software Engineer (Java Full Stack) | 2 Locations | posted Posted Today
-  https://lseg.wd3.myworkdayjobs.com/en-US/Careers/job/Bucharest-Romania/Senior-Software-Engineer--Java-Full-Stack-_R0125767-1
-- Senior Software Engineer (Java Full Stack) | 2 Locations | posted Posted Today
-  https://lseg.wd3.myworkdayjobs.com/en-US/Careers/job/Bucharest-Romania/Senior-Software-Engineer--Java-Full-Stack-_R0125764-1
-
-== New Relic ==
-- Senior Software Engineer - Networking | Bangalore, India | posted 2026-12-28
-  https://job-boards.greenhouse.io/newrelic/jobs/5414835008
+== NVIDIA ==
+- Senior Software Engineer, JAX | 6 Locations | posted Posted Today
+  https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Senior-Software-Engineer--JAX_JR2032518
 
 == PayPal ==
-- Senior Software Engineer | Bangalore, Karnataka, India | posted Posted Today
-  https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/Bangalore-Karnataka-India/Senior-Software-Engineer_R0138472
+- Sr Software Engineer | Chennai, Tamil Nadu, India | posted Posted Today
+  https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/Chennai-Tamil-Nadu-India/Sr-Software-Engineer_R0139729
 
-== SS&C Technologies ==
-- Senior Software Engineer | Hyderabad, India | posted Posted Today
-  https://ssctech.wd1.myworkdayjobs.com/en-US/ssctechnologies/job/Hyderabad-India/Senior-Software-Engineer_R44049
+== Salesforce ==
+- Sr. Staff Software Engineer, Client Backend - Slack | 3 Locations | posted Posted Today
+  https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/California---San-Francisco/Sr-Staff-Software-Engineer--Client-Backend---Slack_JR372278-1
 
-== UiPath ==
-- Senior Software Engineer  | Bangalore | posted 2026-12-28
-  https://jobs.ashbyhq.com/uipath/d92b3650-7d2b-44f2-927e-e288499ae95b
+== Workday ==
+- Sr AI Engineer - Evisort AI | 2 Locations | posted Posted Today
+  https://workday.wd5.myworkdayjobs.com/en-US/Workday/job/Canada-BC-Vancouver/Sr-AI-Engineer---Evisort-AI_JR-0111603
 
-== Visa ==
-- Sr. Software Engineer (3+ years, Golang, Event Driven) | IN - Bengaluru, India | posted Posted Today
-  https://visa.wd5.myworkdayjobs.com/en-US/Visa/job/IN---Bengaluru-India/Sr-Software-Engineer--3--years--Golang--Event-Driven-_REF091962W
-
-Checked 188 companies: 188 ok (18109 open roles read), 0 failed.
+Checked 188 companies: 188 ok (18140 open roles read), 0 failed.

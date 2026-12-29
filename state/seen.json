@@ -2,7 +2,7 @@
  "seen": {
   "Adobe|R173801": {
    "first": "2026-12-24",
-   "last": "2026-12-28",
+   "last": "2026-12-29",
    "title": "Lead Machine Learning Engineer - Incubation"
   },
   "Amazon|10617654": {
@@ -22,7 +22,7 @@
   },
   "Amazon|10635086": {
    "first": "2026-12-24",
-   "last": "2026-12-28",
+   "last": "2026-12-29",
    "title": "Sr. Software Dev Engineer"
   },
   "American Express|26018214": {
@@ -42,12 +42,12 @@
   },
   "Broadcom|R028283": {
    "first": "2026-12-24",
-   "last": "2026-12-28",
+   "last": "2026-12-29",
    "title": "Staff Software Engineer"
   },
   "Broadridge|JR1085742": {
    "first": "2026-12-24",
-   "last": "2026-12-28",
+   "last": "2026-12-29",
    "title": "Senior Software Engineer (Hybrid - Newark, NJ or NYC)"
   },
   "Cisco|2026953": {
@@ -57,22 +57,27 @@
   },
   "Clearwater Analytics|R12433": {
    "first": "2026-12-24",
-   "last": "2026-12-28",
+   "last": "2026-12-29",
    "title": "Staff Software Development Engineer"
   },
   "Couchbase|4733833006": {
    "first": "2026-12-28",
-   "last": "2026-12-28",
+   "last": "2026-12-29",
    "title": " Sr Software Engineer II"
+  },
+  "CrowdStrike|R29236": {
+   "first": "2026-12-29",
+   "last": "2026-12-29",
+   "title": "Sr. Software Engineer II, Sensor - Sensor Event Runtime (Hybrid)"
   },
   "CrowdStrike|R29461": {
    "first": "2026-12-24",
-   "last": "2026-12-28",
+   "last": "2026-12-29",
    "title": "Infrastructure Engineer, TechOps CICD (Hybrid, IND)"
   },
   "CrowdStrike|R30730": {
    "first": "2026-12-24",
-   "last": "2026-12-28",
+   "last": "2026-12-29",
    "title": "Software Engineer III, Cloud (Dublin, Hybrid)"
   },
   "CrowdStrike|R30956": {
@@ -82,27 +87,27 @@
   },
   "CrowdStrike|R31448": {
    "first": "2026-12-24",
-   "last": "2026-12-28",
+   "last": "2026-12-29",
    "title": "Sr. Principal Engineer, Agentic AI Platform (Remote)"
   },
   "CyberArk|JR-022174": {
    "first": "2026-12-24",
-   "last": "2026-12-28",
+   "last": "2026-12-29",
    "title": "Sr. Staff Engineer Software, Full Stack - NetSec - Bangalore"
   },
   "CyberArk|JR-025812": {
    "first": "2026-12-24",
-   "last": "2026-12-28",
+   "last": "2026-12-29",
    "title": "Sr. Staff Software Engineer (Prisma AIRS) - NetSec"
   },
   "CyberArk|JR-025841": {
    "first": "2026-12-24",
-   "last": "2026-12-28",
+   "last": "2026-12-29",
    "title": "Sr. Staff AI Engineer (Prisma AIRS) - NetSec"
   },
   "CyberArk|JR-025873": {
    "first": "2026-12-24",
-   "last": "2026-12-28",
+   "last": "2026-12-29",
    "title": "Principal Engineer Software, AI \u0026 Cloud Infra (Prisma SD WAN - NetSec)"
   },
   "Dell Technologies|301562": {
@@ -157,27 +162,27 @@
   },
   "Dell Technologies|304009": {
    "first": "2026-12-24",
-   "last": "2026-12-28",
+   "last": "2026-12-29",
    "title": "Software Senior Principal Engineer"
   },
   "Dell Technologies|304011": {
    "first": "2026-12-24",
-   "last": "2026-12-28",
+   "last": "2026-12-29",
    "title": "Software Senior Principal Engineer"
   },
   "Dell Technologies|304055": {
    "first": "2026-12-24",
-   "last": "2026-12-28",
+   "last": "2026-12-29",
    "title": "Software Principal Engineer"
   },
   "Dell Technologies|304056": {
    "first": "2026-12-24",
-   "last": "2026-12-28",
+   "last": "2026-12-29",
    "title": "Software Principal Engineer"
   },
   "Dell Technologies|304057": {
    "first": "2026-12-24",
-   "last": "2026-12-28",
+   "last": "2026-12-29",
    "title": "Software Senior Principal Engineer"
   },
   "Dell Technologies|304357": {
@@ -202,7 +207,7 @@
   },
   "F5|0": {
    "first": "2026-12-24",
-   "last": "2026-12-28",
+   "last": "2026-12-29",
    "title": "Software Engineer III"
   },
   "Fiserv|R-10399400": {
@@ -212,12 +217,12 @@
   },
   "Fiserv|R-10408866": {
    "first": "2026-12-24",
-   "last": "2026-12-28",
+   "last": "2026-12-29",
    "title": "Sr Associate, Software Development Engineering(UNIX / C / Pro*C / Python)"
   },
   "Fiserv|R-10408938": {
    "first": "2026-12-24",
-   "last": "2026-12-28",
+   "last": "2026-12-29",
    "title": "Principal Engineer – Full Stack \u0026 AI-Driven Engineering"
   },
   "Five9|6300095004": {
@@ -257,22 +262,22 @@
   },
   "GE HealthCare|R4051313": {
    "first": "2026-12-24",
-   "last": "2026-12-28",
+   "last": "2026-12-29",
    "title": "Staff Software Engineer"
   },
   "GE HealthCare|R4051314": {
    "first": "2026-12-24",
-   "last": "2026-12-28",
+   "last": "2026-12-29",
    "title": "Senior Software Engineer"
   },
   "Genesys|JR113361": {
    "first": "2026-12-24",
-   "last": "2026-12-28",
+   "last": "2026-12-29",
    "title": "Sr. Software Security Engineer"
   },
   "Genesys|JR113375": {
    "first": "2026-12-24",
-   "last": "2026-12-28",
+   "last": "2026-12-29",
    "title": "AI Platform Engineer (Operations/Governance)"
   },
   "GitLab|8977395002": {
@@ -282,7 +287,7 @@
   },
   "GitLab|8978037002": {
    "first": "2026-12-24",
-   "last": "2026-12-28",
+   "last": "2026-12-29",
    "title": "Staff Backend Engineer (Go), Async"
   },
   "GitLab|8982684002": {
@@ -312,22 +317,22 @@
   },
   "JFrog|8512731": {
    "first": "2026-12-28",
-   "last": "2026-12-28",
+   "last": "2026-12-29",
    "title": "Software Engineer (Java/Go)"
   },
   "JFrog|8512733": {
    "first": "2026-12-28",
-   "last": "2026-12-28",
+   "last": "2026-12-29",
    "title": "Backend Engineer (Java)"
   },
   "LSEG|R0125764": {
    "first": "2026-12-28",
-   "last": "2026-12-28",
+   "last": "2026-12-29",
    "title": "Senior Software Engineer (Java Full Stack)"
   },
   "LSEG|R0125767": {
    "first": "2026-12-28",
-   "last": "2026-12-28",
+   "last": "2026-12-29",
    "title": "Senior Software Engineer (Java Full Stack)"
   },
   "LinkedIn|744000167821334": {
@@ -342,12 +347,12 @@
   },
   "Manhattan Associates|17099": {
    "first": "2026-12-24",
-   "last": "2026-12-28",
+   "last": "2026-12-29",
    "title": "Senior Software Engineer - Java"
   },
   "Marvell|2603477": {
    "first": "2026-12-24",
-   "last": "2026-12-28",
+   "last": "2026-12-29",
    "title": "Hardware Board Design Senior Staff Engineer"
   },
   "Marvell|2605694": {
@@ -357,17 +362,17 @@
   },
   "Marvell|2605831": {
    "first": "2026-12-24",
-   "last": "2026-12-28",
+   "last": "2026-12-29",
    "title": "Signal Integrity Principal Engineer"
   },
   "Marvell|2605832": {
    "first": "2026-12-24",
-   "last": "2026-12-28",
+   "last": "2026-12-29",
    "title": "Package Layout Senior Principal Engineer"
   },
   "Mastercard|R-296878": {
    "first": "2026-12-24",
-   "last": "2026-12-28",
+   "last": "2026-12-29",
    "title": "Senior Principal, AI Platform Engineering"
   },
   "Medtronic|R83835": {
@@ -392,7 +397,7 @@
   },
   "Micron|JR120873": {
    "first": "2026-12-24",
-   "last": "2026-12-28",
+   "last": "2026-12-29",
    "title": "Senior Engineer, TD ESD Design"
   },
   "NICE|5058874101": {
@@ -400,19 +405,29 @@
    "last": "2026-12-24",
    "title": "Senior Software Engineer -  (SQL / PL-SQL and Unix)"
   },
+  "NICE|5089484101": {
+   "first": "2026-12-29",
+   "last": "2026-12-29",
+   "title": "Senior Software Engineer, CX (.Net, AWS)"
+  },
   "NVIDIA|JR2031872": {
    "first": "2026-12-24",
    "last": "2026-12-24",
    "title": "Senior Software Engineer, DOCA"
   },
+  "NVIDIA|JR2032518": {
+   "first": "2026-12-29",
+   "last": "2026-12-29",
+   "title": "Senior Software Engineer, JAX"
+  },
   "New Relic|5414835008": {
    "first": "2026-12-28",
-   "last": "2026-12-28",
+   "last": "2026-12-29",
    "title": "Senior Software Engineer - Networking"
   },
   "Nokia|39099": {
    "first": "2026-12-24",
-   "last": "2026-12-28",
+   "last": "2026-12-29",
    "title": "Senior Software Development Engineer"
   },
   "Okta|8505853": {
@@ -437,7 +452,7 @@
   },
   "Oracle|349631": {
    "first": "2026-12-24",
-   "last": "2026-12-28",
+   "last": "2026-12-29",
    "title": "Core Infrastructure Engineer 2"
   },
   "Oracle|352520": {
@@ -467,47 +482,47 @@
   },
   "PTC|JR112281": {
    "first": "2026-12-24",
-   "last": "2026-12-28",
+   "last": "2026-12-29",
    "title": "Senior Software Specialist"
   },
   "PTC|JR113379": {
    "first": "2026-12-24",
-   "last": "2026-12-28",
+   "last": "2026-12-29",
    "title": "Senior AI Platform Engineer"
   },
   "Palo Alto Networks|JR-022174": {
    "first": "2026-12-24",
-   "last": "2026-12-28",
+   "last": "2026-12-29",
    "title": "Sr. Staff Engineer Software, Full Stack - NetSec - Bangalore"
   },
   "Palo Alto Networks|JR-025812": {
    "first": "2026-12-24",
-   "last": "2026-12-28",
+   "last": "2026-12-29",
    "title": "Sr. Staff Software Engineer (Prisma AIRS) - NetSec"
   },
   "Palo Alto Networks|JR-025841": {
    "first": "2026-12-24",
-   "last": "2026-12-28",
+   "last": "2026-12-29",
    "title": "Sr. Staff AI Engineer (Prisma AIRS) - NetSec"
   },
   "Palo Alto Networks|JR-025873": {
    "first": "2026-12-24",
-   "last": "2026-12-28",
+   "last": "2026-12-29",
    "title": "Principal Engineer Software, AI \u0026 Cloud Infra (Prisma SD WAN - NetSec)"
   },
   "PayPal|R0134048": {
    "first": "2026-12-24",
-   "last": "2026-12-28",
+   "last": "2026-12-29",
    "title": "Staff Software Engineer - Cloud Networking/Routing"
   },
   "PayPal|R0136772": {
    "first": "2026-12-24",
-   "last": "2026-12-28",
+   "last": "2026-12-29",
    "title": "Sr Software Engineer - Cloud Networking/Routing"
   },
   "PayPal|R0137267": {
    "first": "2026-12-24",
-   "last": "2026-12-28",
+   "last": "2026-12-29",
    "title": "Senior Software Engineer-FullStack"
   },
   "PayPal|R0137549": {
@@ -517,12 +532,12 @@
   },
   "PayPal|R0138431": {
    "first": "2026-12-24",
-   "last": "2026-12-28",
+   "last": "2026-12-29",
    "title": "Sr Software Engineer"
   },
   "PayPal|R0138472": {
    "first": "2026-12-28",
-   "last": "2026-12-28",
+   "last": "2026-12-29",
    "title": "Senior Software Engineer"
   },
   "PayPal|R0138510": {
@@ -547,17 +562,17 @@
   },
   "PayPal|R0139717": {
    "first": "2026-12-24",
-   "last": "2026-12-28",
+   "last": "2026-12-29",
    "title": "Sr Software Engineer"
   },
   "PayPal|R0139719": {
    "first": "2026-12-24",
-   "last": "2026-12-28",
+   "last": "2026-12-29",
    "title": "Sr Software Engineer"
   },
   "PayPal|R0139724": {
    "first": "2026-12-24",
-   "last": "2026-12-28",
+   "last": "2026-12-29",
    "title": "Senior Staff Software Engineer"
   },
   "PayPal|R0139725": {
@@ -567,12 +582,17 @@
   },
   "PayPal|R0139726": {
    "first": "2026-12-24",
-   "last": "2026-12-28",
+   "last": "2026-12-29",
    "title": "Sr Software Engineer"
   },
   "PayPal|R0139727": {
    "first": "2026-12-24",
    "last": "2026-12-25",
+   "title": "Sr Software Engineer"
+  },
+  "PayPal|R0139729": {
+   "first": "2026-12-29",
+   "last": "2026-12-29",
    "title": "Sr Software Engineer"
   },
   "Philips|589409": {
@@ -592,7 +612,7 @@
   },
   "PhonePe|1000000000009154": {
    "first": "2026-12-24",
-   "last": "2026-12-28",
+   "last": "2026-12-29",
    "title": "Software Engineer - Backend (5-7) YOE, Core"
   },
   "Postman|JR1000195": {
@@ -602,12 +622,12 @@
   },
   "Pure Storage|8190456": {
    "first": "2026-12-24",
-   "last": "2026-12-28",
+   "last": "2026-12-29",
    "title": "Member of Technical Staff - Quality engineer "
   },
   "Pure Storage|8210171": {
    "first": "2026-12-27",
-   "last": "2026-12-28",
+   "last": "2026-12-29",
    "title": "Member of Technical Staff, Kernel"
   },
   "Pure Storage|8440467": {
@@ -627,27 +647,27 @@
   },
   "S\u0026P Global|332953": {
    "first": "2026-12-24",
-   "last": "2026-12-27",
+   "last": "2026-12-29",
    "title": "Senior Fullstack Python Developer (AWS, Devops, Terraform, Cloud deployment)"
   },
   "S\u0026P Global|332960": {
    "first": "2026-12-24",
-   "last": "2026-12-28",
+   "last": "2026-12-29",
    "title": "Lead AI ML Engineer (AI Frameworks, Orchestration)"
   },
   "S\u0026P Global|333340": {
    "first": "2026-12-24",
-   "last": "2026-12-28",
+   "last": "2026-12-29",
    "title": "Full Stack Senior Software Developer"
   },
   "SS\u0026C Technologies|R44049": {
    "first": "2026-12-28",
-   "last": "2026-12-28",
+   "last": "2026-12-29",
    "title": "Senior Software Engineer"
   },
   "Salesforce|JR363305": {
    "first": "2026-12-24",
-   "last": "2026-12-28",
+   "last": "2026-12-29",
    "title": "Staff Software Engineer, Data Infrastructure"
   },
   "Salesforce|JR365053": {
@@ -662,17 +682,22 @@
   },
   "Salesforce|JR369641": {
    "first": "2026-12-24",
-   "last": "2026-12-28",
+   "last": "2026-12-29",
    "title": "Senior Member of Technical Staff: Autonomous AI Security"
   },
   "Salesforce|JR369964": {
    "first": "2026-12-24",
-   "last": "2026-12-28",
+   "last": "2026-12-29",
    "title": "Senior Software Engineer - Management Plane Engineering"
+  },
+  "Salesforce|JR372278": {
+   "first": "2026-12-29",
+   "last": "2026-12-29",
+   "title": "Sr. Staff Software Engineer, Client Backend - Slack"
   },
   "Salesforce|JR373421": {
    "first": "2026-12-24",
-   "last": "2026-12-28",
+   "last": "2026-12-29",
    "title": "Lead AI Engineer - Agent Optimization \u0026 RL"
   },
   "Splunk|2026953": {
@@ -692,22 +717,22 @@
   },
   "Target|R0000483847": {
    "first": "2026-12-24",
-   "last": "2026-12-28",
+   "last": "2026-12-29",
    "title": "Principal Engineer - Target India"
   },
   "Thomson Reuters|Ann Arbor; Frisco; Eagan; New York": {
    "first": "2026-12-24",
-   "last": "2026-12-28",
+   "last": "2026-12-29",
    "title": "Senior Software Engineer - AI (Materia AI)"
   },
   "Thomson Reuters|Ann Arbor; Frisco; Toronto; Eagan; New York": {
    "first": "2026-12-24",
-   "last": "2026-12-28",
+   "last": "2026-12-29",
    "title": "Senior Software Engineer"
   },
   "Thomson Reuters|Bangalore": {
    "first": "2026-12-24",
-   "last": "2026-12-28",
+   "last": "2026-12-29",
    "title": "Senior Software Engineer - 5+ years NodeJS/GenAI"
   },
   "Thomson Reuters|Brooklyn; Ann Arbor; Frisco; Toronto; Eagan": {
@@ -717,7 +742,7 @@
   },
   "Thomson Reuters|Eagan; New York": {
    "first": "2026-12-24",
-   "last": "2026-12-28",
+   "last": "2026-12-29",
    "title": "Distinguished Engineer, Data \u0026 AI Platform"
   },
   "Thomson Reuters|Frisco": {
@@ -732,7 +757,7 @@
   },
   "Thomson Reuters|Frisco; Eagan; Ann Arbor": {
    "first": "2026-12-24",
-   "last": "2026-12-28",
+   "last": "2026-12-29",
    "title": "Staff Software Engineer"
   },
   "Thomson Reuters|Frisco; Toronto; Eagan": {
@@ -757,12 +782,12 @@
   },
   "Thomson Reuters|Toronto": {
    "first": "2026-12-24",
-   "last": "2026-12-28",
+   "last": "2026-12-29",
    "title": "Senior Software Engineer - AI (Materia AI)"
   },
   "Thomson Reuters|Toronto; Eagan": {
    "first": "2026-12-24",
-   "last": "2026-12-25",
+   "last": "2026-12-29",
    "title": "Senior Software Engineer AI"
   },
   "Thomson Reuters|Washington; Toronto; Eagan; New York": {
@@ -772,7 +797,7 @@
   },
   "Thomson Reuters|Zug": {
    "first": "2026-12-24",
-   "last": "2026-12-28",
+   "last": "2026-12-29",
    "title": "Senior Software Engineer, AI Dev Experience"
   },
   "UiPath|d92b3650-7d2b-44f2-927e-e288499ae95b": {
@@ -782,12 +807,12 @@
   },
   "Unity|JOBREQ-2615661": {
    "first": "2026-12-24",
-   "last": "2026-12-28",
+   "last": "2026-12-29",
    "title": "Senior Machine Learning Engineer, Advertiser Growth"
   },
   "Unity|JOBREQ-2616286": {
    "first": "2026-12-24",
-   "last": "2026-12-28",
+   "last": "2026-12-29",
    "title": "Senior Machine Learning Engineer, Vector Bidding Science"
   },
   "Veeam|5085159101": {
@@ -817,18 +842,23 @@
   },
   "Visa|REF091962W": {
    "first": "2026-12-28",
-   "last": "2026-12-28",
+   "last": "2026-12-29",
    "title": "Sr. Software Engineer (3+ years, Golang, Event Driven)"
   },
   "Western Digital|744000168678599": {
    "first": "2026-12-24",
-   "last": "2026-12-28",
+   "last": "2026-12-29",
    "title": "Principal Engineer, Data Analytics Engineering"
   },
   "Workday|JR-0110288": {
    "first": "2026-12-24",
    "last": "2026-12-24",
    "title": "Sr. Machine Learning Engineer"
+  },
+  "Workday|JR-0111603": {
+   "first": "2026-12-29",
+   "last": "2026-12-29",
+   "title": "Sr AI Engineer - Evisort AI"
   },
   "Zapier|b942f43e-6684-47f5-8caf-36af4cbfa7e8": {
    "first": "2026-12-24",
