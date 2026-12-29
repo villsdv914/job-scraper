@@ -215,6 +215,11 @@
    "last": "2026-12-24",
    "title": "Senior Golang Developer (Core Application)"
   },
+  "Fiserv|R-10406576": {
+   "first": "2026-12-29",
+   "last": "2026-12-29",
+   "title": "Senior Software Engineer"
+  },
   "Fiserv|R-10408866": {
    "first": "2026-12-24",
    "last": "2026-12-29",
@@ -369,6 +374,11 @@
    "first": "2026-12-24",
    "last": "2026-12-29",
    "title": "Package Layout Senior Principal Engineer"
+  },
+  "Marvell|2605865": {
+   "first": "2026-12-29",
+   "last": "2026-12-29",
+   "title": "Senior Staff Engineer, SoC Design \u0026 Implementation"
   },
   "Mastercard|R-296878": {
    "first": "2026-12-24",
@@ -525,6 +535,11 @@
    "last": "2026-12-29",
    "title": "Senior Software Engineer-FullStack"
   },
+  "PayPal|R0137278": {
+   "first": "2026-12-29",
+   "last": "2026-12-29",
+   "title": "Senior Software Engineer - Backend (Java))"
+  },
   "PayPal|R0137549": {
    "first": "2026-12-24",
    "last": "2026-12-24",
@@ -549,6 +564,16 @@
    "first": "2026-12-24",
    "last": "2026-12-25",
    "title": "Sr Software Engineer"
+  },
+  "PayPal|R0139037": {
+   "first": "2026-12-29",
+   "last": "2026-12-29",
+   "title": "Senior Software Engineer - Fullstack"
+  },
+  "PayPal|R0139044": {
+   "first": "2026-12-29",
+   "last": "2026-12-29",
+   "title": "Staff Software Engineer"
   },
   "PayPal|R0139397": {
    "first": "2026-12-24",
@@ -669,6 +694,11 @@
    "first": "2026-12-28",
    "last": "2026-12-29",
    "title": "Senior Software Engineer"
+  },
+  "Salesforce|JR338174": {
+   "first": "2026-12-29",
+   "last": "2026-12-29",
+   "title": "Software Engineering LMTS - Backend Distributed Systems"
   },
   "Salesforce|JR350272": {
    "first": "2026-12-29",
@@ -874,6 +904,11 @@
    "first": "2026-12-24",
    "last": "2026-12-25",
    "title": "Sr. Backend Engineer"
+  },
+  "athenahealth|R15676": {
+   "first": "2026-12-29",
+   "last": "2026-12-29",
+   "title": "Member of Technical Staff- Backend"
   }
  }
 }

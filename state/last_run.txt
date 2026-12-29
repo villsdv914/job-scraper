@@ -1,11 +1,27 @@
-Job watch: 2 new roles (Dec 29, 4:28 PM IST)
+Job watch: 7 new roles (Dec 30, 3:20 AM IST)
 
-== Razorpay ==
-- Senior Software Development Engineer | Bengaluru | posted 2026-12-29
-  https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4767141005
+== Fiserv ==
+- Senior Software Engineer | 2 Locations | posted Posted Today
+  https://fiserv.wd5.myworkdayjobs.com/en-US/EXT/job/Alpharetta-Georgia/Senior-Software-Engineer_R-10406576
+
+== Marvell ==
+- Senior Staff Engineer, SoC Design & Implementation | 3 Locations | posted Posted Today
+  https://marvell.wd1.myworkdayjobs.com/en-US/marvellcareers/job/Ottawa-Canada/Senior-Staff-Engineer--SoC-Design---Implementation_2605865
+
+== PayPal ==
+- Senior Software Engineer - Backend (Java)) | 2 Locations | posted Posted Today
+  https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/Chennai-Tamil-Nadu-India/Senior-Software-Engineer---Backend--Java--_R0137278
+- Senior Software Engineer - Fullstack | 2 Locations | posted Posted Today
+  https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/Bangalore-Karnataka-India/Senior-Software-Engineer---Fullstack_R0139037-1
+- Staff Software Engineer | 2 Locations | posted Posted Today
+  https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/San-Jose-California-United-States-of-America/Staff-Software-Engineer_R0139044-1
 
 == Salesforce ==
-- Software Engineering, MTS (Backend) | India - Hyderabad | posted Posted Today
-  https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Hyderabad/Software-Engineering--MTS--Backend---Infra-_JR350272
+- Software Engineering LMTS - Backend Distributed Systems | 2 Locations | posted Posted Today
+  https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Bangalore/Software-Engineering-LMTS_JR338174
 
-Checked 188 companies: 188 ok (18121 open roles read), 0 failed.
+== athenahealth ==
+- Member of Technical Staff- Backend | Bangalore - Whitefield India | posted Posted Today
+  https://athenahealth.wd1.myworkdayjobs.com/en-US/External/job/Bangalore---Whitefield-India/Member-of-Technical-Staff--Backend_R15676
+
+Checked 188 companies: 188 ok (17964 open roles read), 0 failed.
