@@ -1,27 +1,11 @@
-Job watch: 6 new roles (Dec 29, 5:42 AM IST)
+Job watch: 2 new roles (Dec 29, 4:28 PM IST)
 
-== CrowdStrike ==
-- Sr. Software Engineer II, Sensor - Sensor Event Runtime (Hybrid) | 3 Locations | posted Posted Today
-  https://crowdstrike.wd5.myworkdayjobs.com/en-US/crowdstrikecareers/job/USA---Redmond-WA/Sr-Software-Engineer-II--Sensor---Sensor-Event-Runtime--Hybrid-_R29236
-
-== NICE ==
-- Senior Software Engineer, CX (.Net, AWS) | India - Pune | posted 2026-12-28
-  https://boards.eu.greenhouse.io/nice/jobs/5089484101?gh_jid=5089484101
-
-== NVIDIA ==
-- Senior Software Engineer, JAX | 6 Locations | posted Posted Today
-  https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Senior-Software-Engineer--JAX_JR2032518
-
-== PayPal ==
-- Sr Software Engineer | Chennai, Tamil Nadu, India | posted Posted Today
-  https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/Chennai-Tamil-Nadu-India/Sr-Software-Engineer_R0139729
+== Razorpay ==
+- Senior Software Development Engineer | Bengaluru | posted 2026-12-29
+  https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4767141005
 
 == Salesforce ==
-- Sr. Staff Software Engineer, Client Backend - Slack | 3 Locations | posted Posted Today
-  https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/California---San-Francisco/Sr-Staff-Software-Engineer--Client-Backend---Slack_JR372278-1
+- Software Engineering, MTS (Backend) | India - Hyderabad | posted Posted Today
+  https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Hyderabad/Software-Engineering--MTS--Backend---Infra-_JR350272
 
-== Workday ==
-- Sr AI Engineer - Evisort AI | 2 Locations | posted Posted Today
-  https://workday.wd5.myworkdayjobs.com/en-US/Workday/job/Canada-BC-Vancouver/Sr-AI-Engineer---Evisort-AI_JR-0111603
-
-Checked 188 companies: 188 ok (18140 open roles read), 0 failed.
+Checked 188 companies: 188 ok (18121 open roles read), 0 failed.
