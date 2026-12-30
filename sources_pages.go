@@ -260,8 +260,8 @@ func (f *Fetcher) phenom(ctx context.Context, c Company, q string) ([]Job, error
 const radancyIndia = "1269750" // GeoNames id for India
 
 var (
-	radancyJobRe   = regexp.MustCompile(`<a[^>]*href="(/[^"]*job/[^"]+)"[^>]*data-job-id="(\d+)"[^>]*>\s*(?:<h2[^>]*>)?\s*([^<]+)<`)
-	radancyLocRe   = regexp.MustCompile(`class="(?:job-)?location"[^>]*>(?:\s*<img[^>]*>)*([^<]+)<`)
+	radancyJobRe   = regexp.MustCompile(`<a[^>]*href="(/[^"]*job/[^"]+)"[^>]*data-job-id="(\d+)"[^>]*>(?:\s*<(?:div|h2)[^>]*>)*\s*([^<\s][^<]*)<`)
+	radancyLocRe   = regexp.MustCompile(`class="(?:job-)?location(?: [^"]*)?"[^>]*>(?:\s*<img[^>]*>)*([^<]+)<`)
 	radancyDateRe  = regexp.MustCompile(`class="job-date-posted"[^>]*>([^<]+)<`)
 	radancyTotalRe = regexp.MustCompile(`data-total-job-results="(\d+)"`)
 )
@@ -383,11 +383,12 @@ func (f *Fetcher) ibm(ctx context.Context, c Company, q string) ([]Job, error) {
 // ---- Cards: any careers page that lists jobs as plain HTML links.
 // url is the search page, with {page} (from 1) or {offset} (jobs read so far);
 // link is a regexp matching a job link's href. Location is the first text after
-// the link that names India, so jobs elsewhere get an empty location.
+// the link that names India or a big Indian city; jobs elsewhere get an empty one.
 
 var (
 	anchorRe = regexp.MustCompile(`(?s)<a\s[^>]*?href="([^"]+)"[^>]*>(.*?)</a>`)
 	tagRe    = regexp.MustCompile(`(?s)<[^>]*>`)
+	indiaRe  = regexp.MustCompile(`(?i)\b(india|bengaluru|bangalore|hyderabad|pune|mumbai|chennai|gurgaon|gurugram|noida|delhi)\b`)
 )
 
 func (f *Fetcher) cards(ctx context.Context, c Company) ([]Job, error) {
@@ -427,7 +428,7 @@ func (f *Fetcher) cards(ctx context.Context, c Company) ([]Job, error) {
 			}
 			loc := ""
 			for _, s := range tagRe.Split(text[m[1]:end], -1) {
-				if s = cleanText(s); len(s) < 200 && matchTerm(s, "india") {
+				if s = cleanText(s); len(s) < 200 && indiaRe.MatchString(s) {
 					loc = s
 					break
 				}
@@ -440,4 +441,120 @@ func (f *Fetcher) cards(ctx context.Context, c Company) ([]Job, error) {
 		}
 	}
 	return jobs, nil
+}
+
+// ---- JSON: any public JSON job list, described by the entry's "json" fields.
+// url may use {page} (from 1) or {offset} (jobs read so far), as for cards.
+
+// JSONFields says where a job's fields are. Paths are dot-separated keys. A list
+// is searched item by item, including lists of {"name": key, "value": ...}.
+type JSONFields struct {
+	Items    string          `json:"items"`
+	ID       string          `json:"id"`
+	Title    string          `json:"title"`
+	Location string          `json:"location"` // comma-separated paths, joined
+	Posted   string          `json:"posted,omitempty"`
+	URL      string          `json:"url"`            // path to the job URL, or a URL containing {id}
+	Body     json.RawMessage `json:"body,omitempty"` // sent as a POST when set
+}
+
+func (f *Fetcher) jsonFeed(ctx context.Context, c Company) ([]Job, error) {
+	if c.JSON == nil {
+		return nil, fmt.Errorf("json: missing json fields")
+	}
+	p := *c.JSON
+	first := func(v any, path string) string {
+		if s := jsonText(v, path); len(s) > 0 {
+			return s[0]
+		}
+		return ""
+	}
+	var jobs []Job
+	seen := map[string]bool{}
+	for page := 1; page <= f.pages()*2; page++ {
+		u := strings.NewReplacer("{page}", strconv.Itoa(page), "{offset}", strconv.Itoa(len(jobs))).Replace(c.URL)
+		var r any
+		var err error
+		if len(p.Body) > 0 {
+			err = f.postJSON(ctx, u, p.Body, &r)
+		} else {
+			err = f.getJSON(ctx, u, &r)
+		}
+		if err != nil {
+			return jobs, err
+		}
+		items := jsonFind(r, p.Items)
+		if len(items) == 0 && page == 1 {
+			return nil, fmt.Errorf("json: no jobs at %q", p.Items)
+		}
+		added := 0
+		for _, it := range items {
+			id := first(it, p.ID)
+			if id == "" || seen[id] {
+				continue
+			}
+			seen[id] = true
+			added++
+			var locs []string
+			for _, path := range strings.Split(p.Location, ",") {
+				locs = append(locs, jsonText(it, path)...)
+			}
+			link := strings.ReplaceAll(p.URL, "{id}", id)
+			if link == p.URL {
+				link = first(it, p.URL)
+			}
+			posted := ""
+			if p.Posted != "" {
+				posted = strings.ReplaceAll(first(it, p.Posted), "/", "-")
+			}
+			jobs = append(jobs, Job{Company: c.Name, ID: id, Title: cleanText(first(it, p.Title)), Location: joinNonEmpty(", ", locs...),
+				URL: link, Posted: posted, Undated: posted == ""})
+		}
+		if added == 0 || u == c.URL {
+			break
+		}
+	}
+	return jobs, nil
+}
+
+// jsonFind returns the values at path, with lists flattened.
+func jsonFind(v any, path string) []any {
+	if l, ok := v.([]any); ok {
+		var out []any
+		for _, e := range l {
+			out = append(out, jsonFind(e, path)...)
+		}
+		return out
+	}
+	if path == "" {
+		if v == nil {
+			return nil
+		}
+		return []any{v}
+	}
+	m, ok := v.(map[string]any)
+	if !ok {
+		return nil
+	}
+	key, rest, _ := strings.Cut(path, ".")
+	if e, ok := m[key]; ok {
+		return jsonFind(e, rest)
+	}
+	if m["name"] == key {
+		return jsonFind(m["value"], rest)
+	}
+	return nil
+}
+
+func jsonText(v any, path string) []string {
+	var out []string
+	for _, e := range jsonFind(v, path) {
+		switch e := e.(type) {
+		case string:
+			out = append(out, e)
+		case float64:
+			out = append(out, strconv.FormatFloat(e, 'f', -1, 64))
+		}
+	}
+	return out
 }

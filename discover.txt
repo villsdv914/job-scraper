@@ -2,7 +2,6 @@
 # Add the careers page link where you have it; discovery reads the page and finds the job board behind it.
 SAP Labs | https://jobs.sap.com/en/jobs/?team=Engineering&employment=Full-time&country=India&location=Bangalore&location=Bangalore+-+Campus&location=Bangalore+-+Devanahalli&location=Bengaluru&location=Gurgaon&location=Gurugram&location=Pune&experience=Mid-Senior+Level
 AMD | https://www.amd.com/en/corporate/careers.html
-Atlassian | https://www.atlassian.com/company/careers/all-jobs?team=Engineering&location=India
 Flipkart | https://www.flipkartcareers.com/jobslist
 Myntra
 Zerodha | https://careers.zerodha.com/
@@ -30,7 +29,6 @@ Rapido | https://rapido.darwinbox.in/ms/candidate/careers
 Porter | https://porter.darwinbox.in/ms/candidate/careers
 Delhivery | https://www.delhivery.com/careers
 Shiprocket | https://careers.shiprocket.in/?rel=srfleadform
-Urban Company | https://careers.urbancompany.com/
 CarDekho | https://careers.cardekho.com/
 Cars24 | https://www.cars24.com/careers/
 Spinny | https://www.spinny.com/careers/
@@ -47,28 +45,20 @@ Perfios | https://perfios.ai/careers//
 Kissflow | https://careers.kissflow.com/
 Tally Solutions | https://tallysolutions.com/careers/opportunities/
 Capillary Technologies | https://www.capillarytech.com/careers
-Yellow.ai | https://yellow.ai/career/
 Gupshup | https://www.gupshup.ai/careers
 Haptik | https://www.haptik.ai/careers
 Krutrim
-Confluent | https://jobs.ashbyhq.com/confluent
 Nutanix | https://careers.nutanix.com/en/jobs/?country=India
 GitHub
-Dynatrace | https://www.dynatrace.com/careers/jobs/
-BMC Software | https://www.bmc.com/careers/careers.html?cid=social
 Rapid7 | https://careers.rapid7.com/careers-home
 Quick Heal | https://www.quickheal.com/jobs-careers-at-quick-heal
 Paychex
 Envestnet | https://careers.envestnet.com/pages/india
 Bloomberg | https://bloomberg.avature.net/careers/SearchJobs/?1845=%5B162477%2C162478%2C162575%5D&1845_format=3996&1686=%5B57029%5D&1686_format=2312&2562=%5B219290%5D&2562_format=6594&listFilterMode=1&jobRecordsPerPage=12&
-MSCI  | https://careers.msci.com/job-categories/technology
-Dassault Systèmes | https://www.3ds.com/careers/jobs
-Siemens Digital Industries Software | https://jobs.sw.siemens.com/locations/ind/jobs/?vs=28
 Ansys | https://ansys.synopsys.com/en-in/careers
 MathWorks | https://in.mathworks.com/company/jobs/opportunities/search/
 MediaTek
 Schneider Electric | https://www.se.com/in/en/about-us/careers/overview/
-Optum | https://www.optum.in/about/careers.html
 Oracle Health | https://careers.oracle.com/en/sites/jobsearch/jobs?hl=en-IN
 Pegasystems | https://www.pega.com/about/careers/job-listings
 Informatica | https://www.salesforce.com/company/careers/jobs/?bc=OTH&location=India
@@ -79,16 +69,12 @@ Cornerstone OnDemand | https://www.cornerstoneondemand.com/careers/
 GEP | https://geppeoplecentral.darwinbox.com/ms/candidatev2/main/careers/allJobs
 FarEye | https://fareye.com/about/careers
 Ather Energy | https://careers.atherenergy.com/jobs
-Hasura | https://jobs.gem.com/promptql
 Appsmith | https://www.appsmith.com/careers
-ScyllaDB | https://www.comeet.com/jobs/scylladb/E4.006
 Exotel | https://exotel.com/about-us/careers/
 Netcore Cloud | https://netcore.ai/careers/
-Amagi | https://www.amagi.com/careers
 LambdaTest | https://www.testmuai.com/career/
 Testsigma
 Facilio | https://facilio.com/careers/
-Securonix | https://www.securonix.com/company/careers/
 Seclore | https://www.seclore.com/about/careers/
 Zycus | https://www.zycus.com/company/careers/india-careers
 Ramco Systems | https://www.ramco.com/careers/open-positions

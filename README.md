@@ -20,6 +20,7 @@ Most career sites sit on a hiring system with a public JSON feed, so no browser 
 | radancy | `host`, `site` (numeric organization id from a job URL) |
 | ibm | none |
 | cards | `url` (search page with `{page}` or `{offset}`), `link` (regexp for job links); for sites that list jobs as plain HTML |
+| json | `url` (API address, may use `{page}` or `{offset}`), `json` (paths to `items`, `id`, `title`, `location`, `posted`, `url`; optional POST `body`); for any public JSON job list |
 
 Some of these give no posting date. Those jobs skip the age filter and are mailed
 the first time they're seen.
@@ -61,7 +62,9 @@ go run . discover
 
 `config.json` holds the title and location filters. Short words like `go`, `ai` and
 `sse` match only as whole words, so "go" doesn't match "Google". A location like
-"Remote - US" is dropped unless it also names an Indian city. Seen jobs live in
+"Remote - US" is dropped unless it also names an Indian city. Cities in
+`city_exclude` are dropped even when the location says "India", unless the role is
+also open in one of your `location_include` cities. Seen jobs live in
 `state/seen.json`, which the workflow commits back after each run; entries unseen
 for 90 days are dropped.
 

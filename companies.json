@@ -1620,5 +1620,197 @@
     "link": "^https://jobs\\.ea\\.com/en_US/[^?]*/JobDetail/",
     "verified": true,
     "note": "page verified: 2 roles (2 India, 0 eng)"
+  },
+  {
+    "name": "Atlassian",
+    "source": "cards",
+    "url": "https://www.atlassian.com/company/careers/all-jobs",
+    "link": "^/company/careers/details/\\d+",
+    "verified": true,
+    "note": "page verified: 201 roles (12 India, 81 eng)"
+  },
+  {
+    "name": "BMC Software",
+    "source": "cards",
+    "url": "https://jobs.bmc.com/Careers/WidgetOpenPositions",
+    "link": "/Careers/JobDetail/",
+    "verified": true,
+    "note": "page verified: 21 roles (5 India, 14 eng)"
+  },
+  {
+    "name": "Siemens Digital Industries Software",
+    "source": "json",
+    "url": "https://jobs.sw.siemens.com/api/v1/solr/search?location=ind\u0026q=engineer\u0026page={page}",
+    "json": {
+      "items": "jobs",
+      "id": "guid",
+      "title": "title_exact",
+      "location": "city_exact,country_exact",
+      "posted": "date_new",
+      "url": "https://jobs.sw.siemens.com/{id}/job/"
+    },
+    "verified": true,
+    "note": "page verified: 40 roles (40 India, 40 eng)"
+  },
+  {
+    "name": "Dassault Systèmes",
+    "source": "json",
+    "url": "https://www.3ds.com/apisearch/card_search_api?q=%23all%20card_content_lang%3Aen%20%20%20(card_content_type%3D%22career%22)%20india\u0026s=desc(card_content_start_datetime)\u0026b=0\u0026hf=100\u0026output_format=json",
+    "json": {
+      "items": "hits",
+      "id": "metas.card_id",
+      "title": "metas.content_title",
+      "location": "metas.content_info_2_value",
+      "posted": "metas.content_start_datetime",
+      "url": "metas.content_cta_1_url"
+    },
+    "verified": true,
+    "note": "page verified: 56 roles (53 India, 45 eng)"
+  },
+  {
+    "name": "Dynatrace",
+    "source": "json",
+    "url": "https://www.dynatrace.com/api/coveo/search/",
+    "json": {
+      "items": "results",
+      "id": "raw.job_id",
+      "title": "title",
+      "location": "raw.office_locations,raw.country",
+      "url": "uri",
+      "body": {
+        "q": null,
+        "numberOfResults": 1000,
+        "wildcards": true,
+        "fieldsToInclude": [
+          "office_locations",
+          "country",
+          "job_id"
+        ],
+        "facets": []
+      }
+    },
+    "verified": true,
+    "note": "page verified: 97 roles (10 India, 41 eng)"
+  },
+  {
+    "name": "Securonix",
+    "source": "json",
+    "url": "https://securonix.bamboohr.com/careers/list",
+    "json": {
+      "items": "result",
+      "id": "id",
+      "title": "jobOpeningName",
+      "location": "atsLocation.city,atsLocation.country,location.city,location.state",
+      "url": "https://securonix.bamboohr.com/careers/{id}"
+    },
+    "verified": true,
+    "note": "page verified: 36 roles (34 India, 24 eng)"
+  },
+  {
+    "name": "Urban Company",
+    "source": "json",
+    "url": "https://www.urbanclap.com/api/v2/platform-gateway/getAllJobs",
+    "json": {
+      "items": "jobs",
+      "id": "job_id",
+      "title": "job_title",
+      "location": "location",
+      "url": "apply_url",
+      "body": {}
+    },
+    "verified": true,
+    "note": "page verified: 11 roles (11 India, 0 eng)"
+  },
+  {
+    "name": "Optum",
+    "source": "radancy",
+    "host": "careers.unitedhealthgroup.com",
+    "site": "34088",
+    "verified": true,
+    "note": "page verified: 102 roles (102 India, 94 eng)"
+  },
+  {
+    "name": "Confluent",
+    "source": "ibm",
+    "query": "confluent",
+    "verified": true,
+    "note": "page verified: 10 roles (4 India, 9 eng)"
+  },
+  {
+    "name": "Hasura",
+    "source": "json",
+    "url": "https://api.gem.com/job_board/v0/promptql/job_posts/",
+    "json": {
+      "items": "",
+      "id": "id",
+      "title": "title",
+      "location": "location.name",
+      "posted": "first_published_at",
+      "url": "absolute_url"
+    },
+    "verified": true,
+    "note": "page verified: 5 roles (2 India, 2 eng)"
+  },
+  {
+    "name": "ScyllaDB",
+    "source": "json",
+    "url": "https://www.comeet.co/careers-api/2.0/company/E4.006/positions?token=4E6187E1D64224A0013984E60187E",
+    "json": {
+      "items": "",
+      "id": "uid",
+      "title": "name",
+      "location": "location.name",
+      "url": "url_comeet_hosted_page"
+    },
+    "verified": true,
+    "note": "page verified: 7 roles (0 India, 4 eng)"
+  },
+  {
+    "name": "MSCI",
+    "source": "json",
+    "url": "https://rvmob42dfh-dsn.algolia.net/1/indexes/*/queries?x-algolia-api-key=629e647c6a9a8b542fb1022001313a7e\u0026x-algolia-application-id=RVMOB42DFH",
+    "json": {
+      "items": "results.hits",
+      "id": "jd_url",
+      "title": "title",
+      "location": "location,country",
+      "url": "https://careers.msci.com{id}",
+      "body": {
+        "requests": [
+          {
+            "indexName": "production__mscicare2201__sort-rank",
+            "params": "hitsPerPage=500\u0026query="
+          }
+        ]
+      }
+    },
+    "verified": true,
+    "note": "page verified: 74 roles (17 India, 13 eng)"
+  },
+  {
+    "name": "Amagi",
+    "source": "json",
+    "url": "https://amagi.mynexthire.com/employer/careers/reqlist/get",
+    "json": {
+      "items": "reqDetailsBOList",
+      "id": "reqId",
+      "title": "reqTitle",
+      "location": "location",
+      "url": "https://www.amagi.com/careers/open-roles#req-{id}",
+      "body": {
+        "source": "careers",
+        "code": "",
+        "filterByBuId": -1
+      }
+    },
+    "verified": true,
+    "note": "page verified: 25 roles (19 India, 9 eng)"
+  },
+  {
+    "name": "Yellow.ai",
+    "source": "zohorecruit",
+    "host": "yellow.zohorecruit.in",
+    "verified": true,
+    "note": "page verified: 1 roles (1 India, 0 eng)"
   }
 ]

@@ -94,6 +94,12 @@
       "hyderabad",
       "chennai"
     ],
+    "city_exclude": [
+      "gurgaon",
+      "gurugram",
+      "noida",
+      "delhi"
+    ],
     "location_exclude": [
       "united states",
       "usa",

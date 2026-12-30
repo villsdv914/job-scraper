@@ -154,6 +154,8 @@ func (f *Fetcher) Fetch(ctx context.Context, c Company) ([]Job, error) {
 		return f.ibm(ctx, c, q)
 	case "cards":
 		return f.cards(ctx, c)
+	case "json":
+		return f.jsonFeed(ctx, c)
 	default:
 		return nil, fmt.Errorf("unsupported source %q", c.Source)
 	}

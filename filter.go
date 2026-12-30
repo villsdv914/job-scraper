@@ -86,7 +86,19 @@ func (f Filters) KeepAt(j Job, now time.Time) bool {
 	if anyMatch(loc, f.LocationExclude) && !anyMatch(loc, f.IndiaTerms) {
 		return false
 	}
+	if anyMatch(loc, f.CityExclude) && !f.namesWantedCity(loc) {
+		return false
+	}
 	return true
+}
+
+func (f Filters) namesWantedCity(loc string) bool {
+	for _, t := range f.LocationInclude {
+		if t != "india" && t != "ind" && matchTerm(loc, t) {
+			return true
+		}
+	}
+	return false
 }
 
 // isWithinMaxAge checks whether posted is within maxDays*24h of now.

@@ -151,6 +151,7 @@ func TestFilters(t *testing.T) {
 		{Title: "Senior Backend Engineer", Location: "Chennai"},
 		{Title: "Machine Learning Engineer, Inference", Location: "Remote; India"},
 		{Title: "Senior Backend Engineer", Location: "Remote, Poland; Remote, India"},
+		{Title: "Senior Backend Engineer", Location: "Noida, India; Bengaluru, India"}, // also open in a wanted city
 	}
 	drop := []Job{
 		{Title: "Senior Software Engineer", Location: "Remote - US"},
@@ -169,6 +170,8 @@ func TestFilters(t *testing.T) {
 		{Title: "Google Ads Specialist", Location: "Mumbai"}, // "go" must not match "google"
 		{Title: "Senior Software Engineer", Location: "London, United Kingdom"},
 		{Title: "Backend Intern", Location: "Pune"},
+		{Title: "Senior Backend Engineer", Location: "Noida, Uttar Pradesh, India"},
+		{Title: "Senior Backend Engineer", Location: "IND - Gurugram; New Delhi, India"},
 	}
 	for _, j := range keep {
 		if !f.Keep(j) {
@@ -281,6 +284,10 @@ func TestCompaniesFileValid(t *testing.T) {
 			if c.Host == "" || c.Domain == "" {
 				t.Errorf("%s: incomplete eightfold entry", c.Name)
 			}
+		case "json":
+			if c.URL == "" || c.JSON == nil {
+				t.Errorf("%s: incomplete json entry", c.Name)
+			}
 		case "zohorecruit":
 			if c.Host == "" {
 				t.Errorf("%s: missing host", c.Name)
@@ -317,8 +324,9 @@ func TestPageSources(t *testing.T) {
 		"/careers/api/jobs/default/active": `[{"id":7,"title":"Senior Engineer","publishedOn":"2026-12-24T08:08:14.387Z","jobLocations":[{"name":"HQ","city":"Pune","countryCode":"IN"}]}]`,
 		"/jobs/Careers":                    `<input type="hidden" value="[{&quot;id&quot;:&quot;8&quot;,&quot;Posting_Title&quot;:&quot;Backend Engineer&quot;,&quot;City&quot;:&quot;Chennai&quot;,&quot;Country&quot;:&quot;India&quot;}]" id="jobs">`,
 		"/widgets":                         `{"refineSearch":{"totalHits":1,"data":{"jobs":[{"jobSeqNo":"P9","title":"Staff Engineer","location":"Hyderabad, Telangana, IND","postedDate":"2026-12-21T00:00:00.000+0000"}]}}}`,
-		"/search-jobs/results": `{"results":"<ul data-total-job-results=\"2\"><a class=\"x\" href=\"/job/a/1/11\" data-job-id=\"11\">R&amp;D Engineer</a><span class=\"location\">Noida, India</span>` +
-			`<a href=\"/en/job/b/1/12\" data-job-id=\"12\"> <h2>Software Engineer</h2><span class=\"job-location\">Bengaluru, Karnataka</span><span class=\"job-date-posted\">12/23/2026</span></a></ul>"}`,
+		"/search-jobs/results": `{"results":"<ul data-total-job-results=\"3\"><a class=\"x\" href=\"/job/a/1/11\" data-job-id=\"11\">R&amp;D Engineer</a><span class=\"location\">Noida, India</span>` +
+			`<a href=\"/en/job/b/1/12\" data-job-id=\"12\"> <h2>Software Engineer</h2><span class=\"job-location\">Bengaluru, Karnataka</span><span class=\"job-date-posted\">12/23/2026</span></a>` +
+			`<a href=\"/job/c/1/13\" data-job-id=\"13\"> <div> <h2>Lead Engineer</h2><span class=\"job-location 1\">Hyderabad, Telangana</span></div></a></ul>"}`,
 	}
 	trakstar := `<div data-href="/jobs/fk1/"><h3 class="js-job-list-opening-name" title="Platform Engineer">x</h3><div class="js-job-list-opening-loc" title="Mumbai, India ">y</div></div>`
 	freshteam := `<a href="/jobs/Ab1/sse" class="heading" data-x=1> <div class="row"> <div class="job-title">Senior Engineer</div></div> <div class="location-info"> Hyderabad, Telangana <br/></div></a>
@@ -334,7 +342,8 @@ func TestPageSources(t *testing.T) {
 		{Company{Source: "phenom", Host: "p.com", Site: "us/en"}, "", []Job{{ID: "P9", Title: "Staff Engineer", Location: "Hyderabad, Telangana, IND, India", URL: "https://p.com/us/en/job/P9", Posted: "2026-12-21T00:00:00.000+0000"}}},
 		{Company{Source: "radancy", Host: "r.com", Site: "1"}, "", []Job{
 			{ID: "11", Title: "R&D Engineer", Location: "Noida, India", URL: "https://r.com/job/a/1/11", Undated: true},
-			{ID: "12", Title: "Software Engineer", Location: "Bengaluru, Karnataka, India", URL: "https://r.com/en/job/b/1/12", Posted: "2026-12-23"}}},
+			{ID: "12", Title: "Software Engineer", Location: "Bengaluru, Karnataka, India", URL: "https://r.com/en/job/b/1/12", Posted: "2026-12-23"},
+			{ID: "13", Title: "Lead Engineer", Location: "Hyderabad, Telangana, India", URL: "https://r.com/job/c/1/13", Undated: true}}},
 		{Company{Source: "trakstar", Slug: "t"}, trakstar, []Job{{ID: "fk1", Title: "Platform Engineer", Location: "Mumbai, India", URL: "https://t.hire.trakstar.com/jobs/fk1/", Undated: true}}},
 		{Company{Source: "freshteam", Slug: "f"}, freshteam, []Job{
 			{ID: "Ab1", Title: "Senior Engineer", Location: "Hyderabad, Telangana", URL: "https://f.freshteam.com/jobs/Ab1/sse", Undated: true},
@@ -386,6 +395,44 @@ func TestCardsAndIBM(t *testing.T) {
 	got, err = f.Fetch(context.Background(), Company{Source: "ibm"})
 	if err != nil || len(got) != 1 || got[0].ID != "42" || got[0].Location != "Pune, IN" || got[0].Posted != "2026-12-30" {
 		t.Errorf("ibm: err %v, got %+v", err, got)
+	}
+}
+
+func TestJSONFeed(t *testing.T) {
+	srv := httptest.NewServer(http.HandlerFunc(func(w http.ResponseWriter, r *http.Request) {
+		if r.Method == http.MethodPost {
+			b, _ := io.ReadAll(r.Body)
+			if string(b) != `{"n":5}` {
+				t.Errorf("body %s", b)
+			}
+			io.WriteString(w, `{"hits":[{"metas":[{"name":"id","value":"9"},{"name":"title","value":"SRE"},{"name":"loc","value":"India, MH, Pune"},{"name":"d","value":"2026/12/29 09:12:22"},{"name":"u","value":"https://d/9"}]}]}`)
+			return
+		}
+		if r.URL.Query().Get("p") == "1" {
+			io.WriteString(w, `{"data":{"jobs":[{"id":1897624373,"t":"Backend Engineer","where":[{"city":"Pune"},{"city":"Chennai"}],"country":"India"}]}}`)
+			return
+		}
+		io.WriteString(w, `{"data":{"jobs":[]}}`)
+	}))
+	defer srv.Close()
+	f := &Fetcher{Client: srv.Client(), NoRetry: true}
+	cases := []struct {
+		c    Company
+		want Job
+	}{
+		{Company{Source: "json", URL: srv.URL + "?p={page}", JSON: &JSONFields{Items: "data.jobs", ID: "id", Title: "t", Location: "where.city,country", URL: "https://j/{id}"}},
+			Job{ID: "1897624373", Title: "Backend Engineer", Location: "Pune, Chennai, India", URL: "https://j/1897624373", Undated: true}},
+		{Company{Source: "json", URL: srv.URL, JSON: &JSONFields{Items: "hits", ID: "metas.id", Title: "metas.title", Location: "metas.loc", Posted: "metas.d", URL: "metas.u", Body: json.RawMessage(`{"n":5}`)}},
+			Job{ID: "9", Title: "SRE", Location: "India, MH, Pune", URL: "https://d/9", Posted: "2026-12-29 09:12:22"}},
+	}
+	for _, tc := range cases {
+		got, err := f.Fetch(context.Background(), tc.c)
+		if err != nil || len(got) != 1 || got[0] != tc.want {
+			t.Errorf("err %v\n got %+v\nwant %+v", err, got, tc.want)
+		}
+	}
+	if _, err := f.Fetch(context.Background(), Company{Source: "json", URL: srv.URL + "?p=2", JSON: &JSONFields{Items: "nope"}}); err == nil {
+		t.Error("want error when the job list is missing")
 	}
 }
 
