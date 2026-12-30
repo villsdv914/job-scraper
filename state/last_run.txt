@@ -1,270 +1,124 @@
-Job watch: 122 new roles (Dec 30, 4:15 PM IST)
+Job watch: 48 new roles (Dec 31, 2:54 AM IST)
 
-== ABB ==
-- R&D Senior software engineer | Hyderabad, Telangana, India | posted Posted Today
-  https://abb.wd3.myworkdayjobs.com/en-US/External_Career_Page/job/Hyderabad-Telangana-India/R-D-Senior-software-engineer_JR00053294
+== Amagi ==
+- Machine Learning Engineer | Bangalore
+  https://www.amagi.com/careers/open-roles#req-508
+- Platform Engineer II | Bangalore
+  https://www.amagi.com/careers/open-roles#req-270
+- Software Development Engineer III | Bangalore
+  https://www.amagi.com/careers/open-roles#req-434
 
-== Arm ==
-- Principal Engineer | Bengaluru, India
-  https://careers.arm.com/job/bengaluru/principal-engineer/33099/103411193824
-- Principal Engineer - Modelling | Bengaluru, India
-  https://careers.arm.com/job/bengaluru/principal-engineer-modelling/33099/103993763776
-- Principal Engineer, SoC PnP Architect | Bengaluru, India
-  https://careers.arm.com/job/bengaluru/principal-engineer-soc-pnp-architect/33099/104589074304
-- Senior Engineer | Bengaluru, India
-  https://careers.arm.com/job/bengaluru/senior-engineer/33099/104672717856
-- Senior Engineer | Bengaluru, India
-  https://careers.arm.com/job/bengaluru/senior-engineer/33099/99522007376
-- Senior Engineer | Bengaluru, India
-  https://careers.arm.com/job/bengaluru/senior-engineer/33099/97771663312
-- Senior Engineer | Bengaluru, India
-  https://careers.arm.com/job/bengaluru/senior-engineer/33099/104468020960
-- Senior Engineer - Physical design | Bengaluru, India
-  https://careers.arm.com/job/bengaluru/senior-engineer-physical-design/33099/100024340160
-- Senior Engineer Physical Design - (DTCO) | Bengaluru, India
-  https://careers.arm.com/job/bengaluru/senior-engineer-physical-design-dtco/33099/103677592928
-- Senior Engineer- | Bengaluru, India
-  https://careers.arm.com/job/bengaluru/senior-engineer/33099/104026572912
-- Senior Engineer- Modelling | Multiple locations, India
-  https://careers.arm.com/job/bengaluru/senior-engineer-modelling/33099/100747323856
-- Senior Engineer- STA | Bengaluru, India
-  https://careers.arm.com/job/bengaluru/senior-engineer-sta/33099/100929942032
-- Senior Engineer- memory compiler flow development | Bengaluru, India
-  https://careers.arm.com/job/bengaluru/senior-engineer-memory-compiler-flow-development/33099/100795904976
-- Senior Software Engineer - Jira Workflows and Automation | Bengaluru, India
-  https://careers.arm.com/job/bengaluru/senior-software-engineer-jira-workflows-and-automation/33099/100168579712
-- Senior Software Engineer – Baseboard Management Controller | Bengaluru, India
-  https://careers.arm.com/job/bengaluru/senior-software-engineer-baseboard-management-controller/33099/77745238304
-- Senior/Staff Engineer | Bengaluru, India
-  https://careers.arm.com/job/bengaluru/senior-staff-engineer/33099/104628980240
-- Staff / Principal engineer -Multi-Die Advanced Tech PPA Methodology Automation | Bengaluru, India
-  https://careers.arm.com/job/bengaluru/staff-principal-engineer-multi-die-advanced-tech-ppa-methodology-automation/33099/100792380384
-- Staff Engineer | Bengaluru, India
-  https://careers.arm.com/job/bengaluru/staff-engineer/33099/97925934304
-- Staff Engineer | Bengaluru, India
-  https://careers.arm.com/job/bengaluru/staff-engineer/33099/94206086192
-- Staff Engineer | Bengaluru, India
-  https://careers.arm.com/job/bengaluru/staff-engineer/33099/97771659312
-- Staff Engineer | Bengaluru, India
-  https://careers.arm.com/job/bengaluru/staff-engineer/33099/104625757200
-- Staff Engineer - PNR methodology | Bengaluru, India
-  https://careers.arm.com/job/bengaluru/staff-engineer-pnr-methodology/33099/100747245584
-- Staff Engineer - Standard Cell Design | Bengaluru, India
-  https://careers.arm.com/job/bengaluru/staff-engineer-standard-cell-design/33099/104671184320
-- Staff Engineer- DFT | Bengaluru, India
-  https://careers.arm.com/job/bengaluru/staff-engineer-dft/33099/103459497472
-- Staff Software Engineer | Bengaluru, India
-  https://careers.arm.com/job/bengaluru/staff-software-engineer/33099/100980907456
-- Staff Software Engineer | Bengaluru, India
-  https://careers.arm.com/job/bengaluru/staff-software-engineer/33099/90747571072
-- Staff/Principal Engineer – Emulation/FPGA | Bengaluru, India
-  https://careers.arm.com/job/bengaluru/staff-principal-engineer-emulation-fpga/33099/103376705904
+== Atlassian ==
+- Principal Backend Software Engineer | Bengaluru or Remote
+  https://www.atlassian.com/company/careers/details/25577
+- Senior Machine Learning Engineer - Responsible AI | Bengaluru or Remote
+  https://www.atlassian.com/company/careers/details/27643
 
-== Ericsson ==
-- Principal Engineer I | Bangalore,Karnataka,India | posted 2026-12-23
-  https://jobs.ericsson.com/careers/job/563121777628826
-- Senior Engineer - Transmission | Noida,Uttar Pradesh,India; Gurgaon,Haryana,India | posted 2026-12-30
-  https://jobs.ericsson.com/careers/job/563121777559961
-- Senior Engineer- IP | Noida,Uttar Pradesh,India | posted 2026-12-29
-  https://jobs.ericsson.com/careers/job/563121775247653
-- Senior Engineer- Transmission | Noida,Uttar Pradesh,India | posted 2026-12-29
-  https://jobs.ericsson.com/careers/job/563121775279878
-- Senior Engineer-Fixedline VIDEO | Noida,Uttar Pradesh,India | posted 2026-12-29
-  https://jobs.ericsson.com/careers/job/563121777916534
-- Senior Engineer/Specialist-Fixedline | Noida,Uttar Pradesh,India | posted 2026-12-29
-  https://jobs.ericsson.com/careers/job/563121777764235
-- Senior Software Architect - Backend | Bangalore,Karnataka,India | posted 2026-12-30
-  https://jobs.ericsson.com/careers/job/563121777654062
-- Senior Software Architect - IAM | Noida,Uttar Pradesh,India | posted 2026-12-29
-  https://jobs.ericsson.com/careers/job/563121777620732
-- Senior Software Developer - Backend | Bangalore,Karnataka,India | posted 2026-12-30
-  https://jobs.ericsson.com/careers/job/563121777629769
-- Senior Software Engineer | Bangalore,Karnataka,India | posted 2026-12-23
-  https://jobs.ericsson.com/careers/job/563121777163218
-- Senior Software Engineer - C | Bangalore,Karnataka,India | posted 2026-12-23
-  https://jobs.ericsson.com/careers/job/563121777445305
-- Senior Software Engineer - Python | Bangalore,Karnataka,India | posted 2026-12-23
-  https://jobs.ericsson.com/careers/job/563121777582668
+== BMC Software ==
+- Lead AI Engineer - 3 open roles | Pune, India
+  https://jobs.bmc.com/Careers/JobDetail/Lead-AI-Engineer-India/47804
 
-== IBM ==
-- Senior Software Developer, Z Security | Bangalore, IN | posted 2026-12-23
-  https://careers.ibm.com/careers/JobDetail?jobId=144273
-- Senior Software Developer, Z Security | Bangalore, IN | posted 2026-12-23
-  https://careers.ibm.com/careers/JobDetail?jobId=144270
+== Dassault Systèmes ==
+- AI/ML Engineer | India, MH, Pune | posted 2026-12-24
+  https://www.3ds.com/careers/jobs/ai-ml-engineer-551530
+- Backend Engineer - C#.NET | India, MH, Pune | posted 2026-12-24
+  https://www.3ds.com/careers/jobs/backend-engineer-c-net-551241
+- Java-Spring Boot-Full Stack Cloud & AI Senior Engineer | India, MH, Pune | posted 2026-12-24
+  https://www.3ds.com/careers/jobs/java-spring-boot-full-stack-cloud-ai-senior-engineer-551301
+- Senior AI Engineer | India, MH, Pune | posted 2026-12-28
+  https://www.3ds.com/careers/jobs/senior-ai-engineer-551239
+- Senior Cloud Platform Engineer | India, MH, Pune | posted 2026-12-23
+  https://www.3ds.com/careers/jobs/senior-cloud-platform-engineer-551246
+- Senior Python Engineer | India, MH, Pune | posted 2026-12-29
+  https://www.3ds.com/careers/jobs/senior-python-engineer-551234
+- Senior Software Engineer – Cloud Automation & Data Engineering | India, MH, Pune | posted 2026-12-28
+  https://www.3ds.com/careers/jobs/senior-software-engineer-cloud-automation-data-engineering-551245
 
-== LSEG ==
-- AI Engineer | IND-BLR-Divyasree Technopolis | posted Posted 7 Days Ago
-  https://lseg.wd3.myworkdayjobs.com/en-US/Careers/job/IND-BLR-Divyasree-Technopolis/AI-Engineer_R0125212-1
+== Dell Technologies ==
+- Software Principal Engineer | Bengaluru, Karnataka, India | posted 2026-12-30
+  https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/careers/job/301736
+- Software Principal Engineer | Chennai, Tamil Nadu, India | posted 2026-12-30
+  https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/careers/job/301739
 
-== Synopsys ==
-- Applications Engineering, Sr Staff Engineer | Bengaluru, India
-  https://careers.synopsys.com/job/bengaluru/applications-engineering-sr-staff-engineer/44408/104997777792
-- Applications Engineering, Sr Staff Engineer | Bengaluru, India
-  https://careers.synopsys.com/job/bengaluru/applications-engineering-sr-staff-engineer/44408/104997777808
-- Applications Engineering, Sr Staff Engineer (Physical Design) | Bengaluru, India
-  https://careers.synopsys.com/job/bengaluru/applications-engineering-sr-staff-engineer-physical-design/44408/101403651056
-- Applications Engineering, Sr Staff Engineer (STA, Primetime) | Bengaluru, India
-  https://careers.synopsys.com/job/bengaluru/applications-engineering-sr-staff-engineer-sta-primetime/44408/101344394848
-- Applications Engineering, Sr Staff Engineer STA PrimeTime | Bengaluru, India
-  https://careers.synopsys.com/job/bengaluru/applications-engineering-sr-staff-engineer-sta-primetime/44408/104956741760
-- Applications Engineering, Staff Engineer Primetime | Bengaluru, India
-  https://careers.synopsys.com/job/bengaluru/applications-engineering-staff-engineer-primetime/44408/103676080512
-- Applications Engineering, Staff Engineer STA Expert | Bengaluru, India
-  https://careers.synopsys.com/job/bengaluru/applications-engineering-staff-engineer-sta-expert/44408/103142961168
-- Applications Engineering, Staff Engineer STA PrimeTime | Bengaluru, India
-  https://careers.synopsys.com/job/bengaluru/applications-engineering-staff-engineer-sta-primetime/44408/103414356720
-- Applications Engineering, Staff Engineering STA Primetime | Bengaluru, India
-  https://careers.synopsys.com/job/bengaluru/applications-engineering-staff-engineering-sta-primetime/44408/103676080544
-- Automotive Functional Safety Staff Engineer - Digital DesignWare IP | Bengaluru, India
-  https://careers.synopsys.com/job/bengaluru/automotive-functional-safety-staff-engineer-digital-designware-ip/44408/100672041248
-- LPDDR IP Design Staff Engineer | Bengaluru, India
-  https://careers.synopsys.com/job/bengaluru/lpddr-ip-design-staff-engineer/44408/105201525312
-- LPDDR IP Design Staff Engineer | Bengaluru, India
-  https://careers.synopsys.com/job/bengaluru/lpddr-ip-design-staff-engineer/44408/93763201616
-- LPDDR IP Design Staff Engineer | Bengaluru, India
-  https://careers.synopsys.com/job/bengaluru/lpddr-ip-design-staff-engineer/44408/94561854112
-- Project Engineering Management, Sr Staff Engineer | Noida, India
-  https://careers.synopsys.com/job/noida/project-engineering-management-sr-staff-engineer/44408/104627498128
-- R&D Engineer, Staff Engineer | Bengaluru, India
-  https://careers.synopsys.com/job/bengaluru/r-and-d-engineer-staff-engineer/44408/101731559136
-- R&D Engineering, Principal Engineer | Bengaluru, India
-  https://careers.synopsys.com/job/bengaluru/r-and-d-engineering-principal-engineer/44408/102857902288
-- R&D Engineering, Sr Staff Engineer | Hyderabad, India
-  https://careers.synopsys.com/job/hyderabad/r-and-d-engineering-sr-staff-engineer/44408/99497627248
-- R&D Engineering, Staff Engineer | Noida, India
-  https://careers.synopsys.com/job/noida/r-and-d-engineering-staff-engineer/44408/104970110912
-- R&D Engineering, Staff Engineer | Noida, India
-  https://careers.synopsys.com/job/noida/r-and-d-engineering-staff-engineer/44408/99353319136
-- R&D Engineering, Staff Engineer | Bengaluru, India
-  https://careers.synopsys.com/job/bengaluru/r-and-d-engineering-staff-engineer/44408/104874473520
-- R&D Engineering, Staff Engineer | Bengaluru, India
-  https://careers.synopsys.com/job/bengaluru/r-and-d-engineering-staff-engineer/44408/100768195936
-- R&D Engineering, Staff Engineer | Noida, India
-  https://careers.synopsys.com/job/noida/r-and-d-engineering-staff-engineer/44408/101703888528
-- RTL Design, Staff Engineer | Bengaluru, India
-  https://careers.synopsys.com/job/bengaluru/rtl-design-staff-engineer/44408/102771667664
-- SOC Engineering Principal Engineer | Bengaluru, India
-  https://careers.synopsys.com/job/bengaluru/soc-engineering-principal-engineer/44408/104030897568
-- SOC Engineering, Principal Engineer (STA) | Bengaluru, India
-  https://careers.synopsys.com/job/bengaluru/soc-engineering-principal-engineer-sta/44408/104416589744
-- SOC Engineering, Sr Staff Engineer (STA) | Hyderabad, India
-  https://careers.synopsys.com/job/hyderabad/soc-engineering-sr-staff-engineer-sta/44408/103982863600
-- SOC Engineering, Staff Engineer | Bengaluru, India
-  https://careers.synopsys.com/job/bengaluru/soc-engineering-staff-engineer/44408/104168066256
-- Senior Engineer - DFT | Hyderabad, India
-  https://careers.synopsys.com/job/hyderabad/senior-engineer-dft/44408/103769022720
-- Senior Engineer, Memory Design | Noida, India
-  https://careers.synopsys.com/job/noida/senior-engineer-memory-design/44408/104641514208
-- Senior Staff Engineer (RTL, ZeBu Emulation, SoC Integration) | Bengaluru, India
-  https://careers.synopsys.com/job/bengaluru/senior-staff-engineer-rtl-zebu-emulation-soc-integration/44408/104586207312
-- Sr Software Engineer, EDA R&D | Noida, India
-  https://careers.synopsys.com/job/noida/sr-software-engineer-eda-r-and-d/44408/104962214448
-- Sr Staff Engineer - Physical Design & Signoff (Synthesis to GDS2) | Bengaluru, India
-  https://careers.synopsys.com/job/bengaluru/sr-staff-engineer-physical-design-and-signoff-synthesis-to-gds2/44408/104068139904
-- Sr Staff Engineer – Static Timing Analysis (STA) | Noida, India
-  https://careers.synopsys.com/job/noida/sr-staff-engineer-static-timing-analysis-sta/44408/103769022656
-- Sr Staff Engineer, Physical Design Solutions | Bengaluru, India
-  https://careers.synopsys.com/job/bengaluru/sr-staff-engineer-physical-design-solutions/44408/103762997472
-- Staff Engineer - Memory Design | Hyderabad, India
-  https://careers.synopsys.com/job/hyderabad/staff-engineer-memory-design/44408/99353319200
-- Staff Engineer - Physical Design | Hyderabad, India
-  https://careers.synopsys.com/job/hyderabad/staff-engineer-physical-design/44408/103769022640
-- Staff Engineer, Embedded Memory Design | Noida, India
-  https://careers.synopsys.com/job/noida/staff-engineer-embedded-memory-design/44408/103386829232
-- Staff Engineer, Hardware Emulation Transactors | Noida, India
-  https://careers.synopsys.com/job/noida/staff-engineer-hardware-emulation-transactors/44408/105162268480
-- Staff Engineer, Physical Design | Bengaluru, India
-  https://careers.synopsys.com/job/bengaluru/staff-engineer-physical-design/44408/101953613072
-- Staff Engineer, SRAM Memory | Hyderabad, India
-  https://careers.synopsys.com/job/hyderabad/staff-engineer-sram-memory/44408/101661090880
-- Staff Engineer, Signal and Power Integrity | Bengaluru, India
-  https://careers.synopsys.com/job/bengaluru/staff-engineer-signal-and-power-integrity/44408/100721402208
-- Staff Engineer, Signal and Power Integrity HFSS | Bengaluru, India
-  https://careers.synopsys.com/job/bengaluru/staff-engineer-signal-and-power-integrity-hfss/44408/104956741728
-- Staff/ Sr. Staff Engineer – CAD & Backend Design Methodology | Bengaluru, India
-  https://careers.synopsys.com/job/bengaluru/staff-sr-staff-engineer-cad-and-backend-design-methodology/44408/104288540496
+== Dynatrace ==
+- Sr Collaboration & AI Platform Engineer (Slack) | Bengaluru, India
+  https://www.dynatrace.com/careers/jobs/1460783900/
 
-== Tekion ==
-- Lead Software Engineer - Backend | Chennai Regional Office | posted 2026-12-30
-  https://jobs.ashbyhq.com/Tekion/fc8b32fd-7fa6-4a41-a7b8-85bcae2624bd
+== MSCI ==
+- AI Engineer | Pune, India
+  https://careers.msci.com/job/technology/pune/ai-engineer/2026-5929
+
+== Optum ==
+- AI /ML Engineer | Hyderabad, Telangana, India
+  https://careers.unitedhealthgroup.com/job/hyderabad/ai-ml-engineer/34088/104451018768
+- AI or ML Engineer | Bengaluru, Karnataka, India
+  https://careers.unitedhealthgroup.com/job/bengaluru/ai-or-ml-engineer/34088/102446557264
+- AI/ML Engineer | Hyderabad, Telangana, India
+  https://careers.unitedhealthgroup.com/job/hyderabad/ai-ml-engineer/34088/98871265168
+- AI/ML Engineer | Hyderabad, Telangana, India
+  https://careers.unitedhealthgroup.com/job/hyderabad/ai-ml-engineer/34088/104617377712
+- Lead AI/ ML Engineer | Hyderabad, Telangana, India
+  https://careers.unitedhealthgroup.com/job/hyderabad/lead-ai-ml-engineer/34088/104320815376
+- Lead AI/ML Engineer | Bengaluru, Karnataka, India
+  https://careers.unitedhealthgroup.com/job/bengaluru/lead-ai-ml-engineer/34088/104906142528
+- Lead AI/ML Engineer | Hyderabad, Telangana, India
+  https://careers.unitedhealthgroup.com/job/hyderabad/lead-ai-ml-engineer/34088/103492333280
+- Lead AI/ML Engineer | Hyderabad, Telangana, India
+  https://careers.unitedhealthgroup.com/job/hyderabad/lead-ai-ml-engineer/34088/100049159344
+- Lead AI/ML Engineer | Bengaluru, Karnataka, India
+  https://careers.unitedhealthgroup.com/job/bengaluru/lead-ai-ml-engineer/34088/102865870784
+- Lead AI/ML Engineer - Databricks , Java | Bengaluru, Karnataka, India
+  https://careers.unitedhealthgroup.com/job/bengaluru/lead-ai-ml-engineer-databricks-java/34088/104107939168
+- Principal AI or ML Engineer | Hyderabad, Telangana, India
+  https://careers.unitedhealthgroup.com/job/hyderabad/principal-ai-or-ml-engineer/34088/102829678576
+- Senior AI/ML Engineer | Bengaluru, Karnataka, India
+  https://careers.unitedhealthgroup.com/job/bengaluru/senior-ai-ml-engineer/34088/104145366480
+- Senior AI/ML Engineer | Hyderabad, Telangana, India
+  https://careers.unitedhealthgroup.com/job/hyderabad/senior-ai-ml-engineer/34088/101895870576
+- Senior Software Engineer | Hyderabad, Telangana, India
+  https://careers.unitedhealthgroup.com/job/hyderabad/senior-software-engineer/34088/103359671664
+- Senior Software Engineer I | Hyderabad, Telangana, India
+  https://careers.unitedhealthgroup.com/job/hyderabad/senior-software-engineer-i/34088/105232306064
+- Senior Software Engineer I | Pune, Maharashtra, India
+  https://careers.unitedhealthgroup.com/job/pune/senior-software-engineer-i/34088/104068425520
+- Senior Software Engineer I (AI - Agent creation, Github, AIDLC, Java, Spark, Azure) | Hyderabad, Telangana, India
+  https://careers.unitedhealthgroup.com/job/hyderabad/senior-software-engineer-i-ai-agent-creation-github-aidlc-java-spark-azure/34088/104906142400
+- Senior Software Engineer I (AI Github, AIDLC, Java, Spark, Azure) | Hyderabad, Telangana, India
+  https://careers.unitedhealthgroup.com/job/hyderabad/senior-software-engineer-i-ai-github-aidlc-java-spark-azure/34088/104906142688
+- Senior Software Engineer II | Bengaluru, Karnataka, India
+  https://careers.unitedhealthgroup.com/job/bengaluru/senior-software-engineer-ii/34088/102267105104
+- Senior Software Engineering Lead | Hyderabad, Telangana, India
+  https://careers.unitedhealthgroup.com/job/hyderabad/senior-software-engineering-lead/34088/101419214560
+- Senior Software Engineering Lead | Hyderabad, Telangana, India
+  https://careers.unitedhealthgroup.com/job/hyderabad/senior-software-engineering-lead/34088/104113459936
+- Senior Software Engineering Lead - OIC, HCM , APIs | Hyderabad, Telangana, India
+  https://careers.unitedhealthgroup.com/job/hyderabad/senior-software-engineering-lead-oic-hcm-apis/34088/101333215808
+- Software Engineering Lead - React, Python, Cloud, Gen AI | Bengaluru, Karnataka, India
+  https://careers.unitedhealthgroup.com/job/bengaluru/software-engineering-lead-react-python-cloud-gen-ai/34088/102139055952
+- Software Engineering Lead - Springboot, Python, Kubernetes, Docker, Mongo DB | Hyderabad, Telangana, India
+  https://careers.unitedhealthgroup.com/job/hyderabad/software-engineering-lead-springboot-python-kubernetes-docker-mongo-db/34088/102009151632
+
+== Securonix ==
+- Full-Stack Engineer (Python & ReactJS) | Bangalore, Karnataka
+  https://securonix.bamboohr.com/careers/1949
+- Senior Software Engineer - Back-End & Agentic AI | Bangalore, Karnataka
+  https://securonix.bamboohr.com/careers/1948
+- Senior Software Engineer - ReactJS | Pune, Maharashtra
+  https://securonix.bamboohr.com/careers/1969
+- Senior Staff Software Engineer | Bangalore, Karnataka
+  https://securonix.bamboohr.com/careers/1902
+- Staff Software Engineer (Back-End & Agentic AI) | Bangalore, Karnataka
+  https://securonix.bamboohr.com/careers/1973
 
 == Tesco Technology ==
 - Software Development Engineer III | Tesco India
-  https://careers.tesco.com/en_GB/careers/JobDetail/Software-Development-Engineer-III/221851
-- Software Development Engineer III | Tesco India
-  https://careers.tesco.com/en_GB/careers/JobDetail/Software-Development-Engineer-III/208109
-- Software Development Engineer III | Tesco India
-  https://careers.tesco.com/en_GB/careers/JobDetail/Software-Development-Engineer-III/220537
-- Software Development Engineer III | Tesco India
-  https://careers.tesco.com/en_GB/careers/JobDetail/Software-Development-Engineer-III/188284
-- Software Development Engineer III | Tesco India
-  https://careers.tesco.com/en_GB/careers/JobDetail/Software-Development-Engineer-III/223683
-- Software Development Engineer III | Tesco India
-  https://careers.tesco.com/en_GB/careers/JobDetail/Software-Development-Engineer-III/222010
-- Software Development Engineer III | Tesco India
-  https://careers.tesco.com/en_GB/careers/JobDetail/Software-Development-Engineer-III/222358
+  https://careers.tesco.com/en_GB/careers/JobDetail/Software-Development-Engineer-III/202966
 
-== UKG ==
-- Software Engineer III- Eng | Pune City,India | posted 2026-12-29
-  https://apply.ukg.com/careers/job/893399093479
-- Software Engineer III- Eng | Pune City,India | posted 2026-12-29
-  https://apply.ukg.com/careers/job/893399093285
-- Software Engineer III- Eng- .Net | Pune City,India | posted 2026-12-30
-  https://apply.ukg.com/careers/job/893397093760
-- Sr. Staff Software Engineer- Java+AI | Pune City,India | posted 2026-12-29
-  https://apply.ukg.com/careers/job/893399094413
-- Staff Software Engineer- Eng | Noida,UP,India | posted 2026-12-25
-  https://apply.ukg.com/careers/job/893399314103
-- Staff Software Engineer- Eng | Noida,UP,India | posted 2026-12-29
-  https://apply.ukg.com/careers/job/893399035460
-- Staff Software Engineer- Eng - JAVA & AI - Product Engineering | Noida,UP,India | posted 2026-12-23
-  https://apply.ukg.com/careers/job/893398258881
+== Visa ==
+- SW Engineer (Python, Kafka, GenAI; Exp: 6 months-24 months only) | IN - Bengaluru, India | posted Posted Today
+  https://visa.wd5.myworkdayjobs.com/en-US/Visa/job/IN---Bengaluru-India/SW-Engineer--Python--Kafka--GenAI--Exp--6-months-24-months-only-_REF091418W-1
 
-== Yubi ==
-- Data Scientist -2 (LLM/GenAI) | Bangalore, India
-  https://go-yubi.zohorecruit.in/jobs/Careers/66789000027405339
-- Lead Engineer | Bangalore, India
-  https://go-yubi.zohorecruit.in/jobs/Careers/66789000018375291
-- Lead Engineer | Chennai, India
-  https://go-yubi.zohorecruit.in/jobs/Careers/66789000025344192
-- Lead Engineer | Bangalore South, India
-  https://go-yubi.zohorecruit.in/jobs/Careers/66789000029077708
-- Lead Engineer | Mumbai, India
-  https://go-yubi.zohorecruit.in/jobs/Careers/66789000030630643
-- Lead Engineer | Chennai, India
-  https://go-yubi.zohorecruit.in/jobs/Careers/66789000021885235
-- Lead Engineer | Bangalore South, India
-  https://go-yubi.zohorecruit.in/jobs/Careers/66789000021885302
-- Lead Engineer | Ahmadabad City, India
-  https://go-yubi.zohorecruit.in/jobs/Careers/66789000019405414
-- Lead Engineer | Chennai, India
-  https://go-yubi.zohorecruit.in/jobs/Careers/66789000033830797
-- Lead Engineer ( Agentic AI) | Bangalore, India
-  https://go-yubi.zohorecruit.in/jobs/Careers/66789000019876001
-- Lead Engineer - Agentic AI | Ahmadabad City, India
-  https://go-yubi.zohorecruit.in/jobs/Careers/66789000026385417
-- ML Engineer | Chennai, India
-  https://go-yubi.zohorecruit.in/jobs/Careers/66789000016612888
-- Principal Engineer (Agentic AI) | Bangalore South, India
-  https://go-yubi.zohorecruit.in/jobs/Careers/66789000036244845
-- Senior Software Engineer | Chennai, India
-  https://go-yubi.zohorecruit.in/jobs/Careers/66789000030527206
-- Senior Software Engineer | Chennai, India
-  https://go-yubi.zohorecruit.in/jobs/Careers/66789000033833990
-- Senior Software Engineer | Mumbai, India
-  https://go-yubi.zohorecruit.in/jobs/Careers/66789000027209692
-- Senior Software Engineer | Bangalore, India
-  https://go-yubi.zohorecruit.in/jobs/Careers/66789000018343764
-- Senior Software Engineer (Agentic AI) | Bangalore, India
-  https://go-yubi.zohorecruit.in/jobs/Careers/66789000034958778
-- Senior Software Engineer (Backend) | Chennai, India
-  https://go-yubi.zohorecruit.in/jobs/Careers/66789000018694586
-- Senior Software Engineer (Backend) | Mumbai, India
-  https://go-yubi.zohorecruit.in/jobs/Careers/66789000018694551
-- Sr. Engineer - Backend | Chennai City Corporation, India
-  https://go-yubi.zohorecruit.in/jobs/Careers/66789000020065172
-
-Checked 225 companies: 223 ok (20296 open roles read), 2 failed.
+Checked 239 companies: 237 ok (20902 open roles read), 2 failed.
 
 Failed sources (fix these entries in companies.json or run discover):
 - ADP (cards): HTTP 403 from jobs.adp.com
