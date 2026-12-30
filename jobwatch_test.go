@@ -58,7 +58,14 @@ func fakeServer(t *testing.T) *httptest.Server {
 		io.WriteString(w, `{"hits":1,"jobs":[{"id_icims":"123","title":"SDE III, Platform","city":"Bengaluru","country_code":"IND","job_path":"/en/jobs/123","posted_date":"December 20, 2026"}]}`)
 	})
 	mux.HandleFunc("/api/apply/v2/jobs", func(w http.ResponseWriter, r *http.Request) {
+		if r.URL.Query().Get("domain") == "new.com" {
+			http.Error(w, `{"message": "Not authorized for PCSX"}`, http.StatusForbidden)
+			return
+		}
 		io.WriteString(w, `{"count":1,"positions":[{"id":99,"name":"Staff Engineer, ML Platform","location":"Hyderabad, India","canonicalPositionUrl":"https://e/99","t_create":1766000000}]}`)
+	})
+	mux.HandleFunc("/api/pcsx/search", func(w http.ResponseWriter, r *http.Request) {
+		io.WriteString(w, `{"data":{"count":1,"positions":[{"id":98,"name":"Senior Software Engineer","locations":["Noida,UP,India"],"postedTs":1766000000,"positionUrl":"/careers/job/98"}]}}`)
 	})
 	mux.HandleFunc("/hcmRestApi/resources/latest/recruitingCEJobRequisitions", func(w http.ResponseWriter, r *http.Request) {
 		if !strings.Contains(r.URL.RawQuery, "siteNumber%3DCX_1") {
@@ -99,6 +106,7 @@ func TestSources(t *testing.T) {
 		{Company{Name: "D", Source: "workday", Host: "acme.wd5.myworkdayjobs.com", Tenant: "acme", Site: "External"}, 2, "Senior Software Engineer - Golang", "acme.wd5.myworkdayjobs.com/en-US/External/job/Bangalore/SSE_R1"},
 		{Company{Name: "Amazon", Source: "amazon"}, 1, "SDE III, Platform", "amazon.jobs/en/jobs/123"},
 		{Company{Name: "Q", Source: "eightfold", Host: "careers.x.com", Domain: "x.com"}, 1, "Staff Engineer, ML Platform", "https://e/99"},
+		{Company{Name: "Q2", Source: "eightfold", Host: "careers.new.com", Domain: "new.com"}, 1, "Senior Software Engineer", "https://careers.new.com/careers/job/98"},
 		{Company{Name: "O", Source: "oracle", Host: "x.oraclecloud.com", Site: "CX_1"}, 1, "Principal Engineer, OCI", "/sites/CX_1/job/77"},
 	}
 	for _, tc := range cases {
@@ -135,13 +143,25 @@ func TestFilters(t *testing.T) {
 	keep := []Job{
 		{Title: "Senior Software Engineer, Go", Location: "Bengaluru, India"},
 		{Title: "Staff Engineer - Platform", Location: "Remote - India"},
-		{Title: "AI Infra Engineer", Location: "Remote"},
-		{Title: "Software Engineer (Golang)", Location: "3 Locations"},
+		{Title: "AI Infra Engineer", Location: "Anywhere"},
 		{Title: "SDE III, Backend", Location: "Hyderabad"},
+		{Title: "Senior Backend Engineer", Location: "Pune"},
+		{Title: "Senior Backend Engineer", Location: "Mumbai"},
+		{Title: "Senior Backend Engineer", Location: "Chennai"},
 		{Title: "Machine Learning Engineer, Inference", Location: "Remote; India"},
+		{Title: "Senior Backend Engineer", Location: "Remote, Poland; Remote, India"},
 	}
 	drop := []Job{
 		{Title: "Senior Software Engineer", Location: "Remote - US"},
+		{Title: "Senior Software Engineer", Location: "Remote, Poland"},
+		{Title: "Senior Software Engineer", Location: "Remote, United Kingdom"},
+		{Title: "Senior Software Engineer", Location: "Ireland - Remote"},
+		{Title: "Senior Software Engineer", Location: "Remote"},
+		{Title: "Senior Software Engineer", Location: "Anywhere - US"},
+		{Title: "Senior Software Engineer", Location: "2 Locations"},
+		{Title: "Senior Software Engineer", Location: ""},
+		{Title: "Senior Software Engineer", Location: "APAC - Singapore"},
+		{Title: "Senior Software Engineer", Location: "Indianapolis, Indiana"}, // "ind" must not match "Indiana"
 		{Title: "Engineering Manager, Backend", Location: "Bengaluru"},
 		{Title: "Account Executive", Location: "Mumbai"},
 		{Title: "Senior Android Engineer", Location: "Bengaluru"},

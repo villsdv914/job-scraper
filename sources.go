@@ -462,6 +462,10 @@ func (f *Fetcher) eightfold(ctx context.Context, c Company, q string) ([]Job, er
 		v.Set("num", strconv.Itoa(limit))
 		u := f.base("eightfold", "https://"+c.Host) + "/api/apply/v2/jobs?" + v.Encode()
 		if err := f.getJSON(ctx, u, &r); err != nil {
+			// Sites moved to Eightfold's newer API answer 403 here.
+			if page == 0 && strings.HasPrefix(err.Error(), "HTTP 403") {
+				return f.eightfoldPCSX(ctx, c, q)
+			}
 			return jobs, err
 		}
 		for _, j := range r.Positions {
@@ -476,6 +480,44 @@ func (f *Fetcher) eightfold(ctx context.Context, c Company, q string) ([]Job, er
 			jobs = append(jobs, Job{Company: c.Name, ID: strconv.FormatInt(j.ID, 10), Title: j.Name, Location: loc, URL: link, Posted: secDate(j.TCreate)})
 		}
 		if len(r.Positions) < limit || (page+1)*limit >= r.Count {
+			break
+		}
+	}
+	return jobs, nil
+}
+
+// ---- Eightfold, newer API: https://{host}/api/pcsx/search?domain=X&location=India
+
+func (f *Fetcher) eightfoldPCSX(ctx context.Context, c Company, q string) ([]Job, error) {
+	var jobs []Job
+	const limit = 10 // fixed by the API
+	for page := 0; page < f.pages()*2; page++ {
+		var r struct {
+			Data struct {
+				Count     int `json:"count"`
+				Positions []struct {
+					ID          int64    `json:"id"`
+					Name        string   `json:"name"`
+					Locations   []string `json:"locations"`
+					PostedTs    int64    `json:"postedTs"`
+					PositionURL string   `json:"positionUrl"`
+				} `json:"positions"`
+			} `json:"data"`
+		}
+		v := url.Values{}
+		v.Set("domain", c.Domain)
+		v.Set("location", "India")
+		v.Set("query", q)
+		v.Set("start", strconv.Itoa(page*limit))
+		u := f.base("eightfold", "https://"+c.Host) + "/api/pcsx/search?" + v.Encode()
+		if err := f.getJSON(ctx, u, &r); err != nil {
+			return jobs, err
+		}
+		for _, j := range r.Data.Positions {
+			jobs = append(jobs, Job{Company: c.Name, ID: strconv.FormatInt(j.ID, 10), Title: j.Name, Location: strings.Join(j.Locations, "; "),
+				URL: "https://" + c.Host + j.PositionURL, Posted: secDate(j.PostedTs)})
+		}
+		if len(r.Data.Positions) < limit || (page+1)*limit >= r.Data.Count {
 			break
 		}
 	}

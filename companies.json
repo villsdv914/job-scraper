@@ -1335,5 +1335,107 @@
     "site": "External",
     "verified": true,
     "note": "page verified: 18 roles (2 India, 4 eng)"
+  },
+  {
+    "name": "Travelport",
+    "source": "oracle",
+    "host": "ejzg.fa.us6.oraclecloud.com",
+    "site": "CX_1",
+    "verified": true,
+    "note": "page verified: 2 roles (0 India, 1 eng)"
+  },
+  {
+    "name": "Uber",
+    "source": "oracle",
+    "host": "iaziqy.fa.ocs.oraclecloud.com",
+    "site": "UberCareers",
+    "verified": true,
+    "note": "page verified: 100 roles (11 India, 92 eng)"
+  },
+  {
+    "name": "Cadence",
+    "source": "workday",
+    "host": "cadence.wd1.myworkdayjobs.com",
+    "tenant": "cadence",
+    "site": "External_Careers",
+    "verified": true,
+    "note": "page verified: 40 roles (5 India, 40 eng)"
+  },
+  {
+    "name": "ABB",
+    "source": "workday",
+    "host": "abb.wd3.myworkdayjobs.com",
+    "tenant": "abb",
+    "site": "External_Career_Page",
+    "verified": true,
+    "note": "page verified: 40 roles (3 India, 31 eng)"
+  },
+  {
+    "name": "Blue Yonder",
+    "source": "workday",
+    "host": "jda.wd5.myworkdayjobs.com",
+    "tenant": "jda",
+    "site": "JDA_Careers",
+    "verified": true,
+    "note": "page verified: 40 roles (26 India, 39 eng)"
+  },
+  {
+    "name": "Warner Bros. Discovery",
+    "source": "workday",
+    "host": "warnerbros.wd5.myworkdayjobs.com",
+    "tenant": "warnerbros",
+    "site": "global",
+    "verified": true,
+    "note": "page verified: 21 roles (0 India, 11 eng)"
+  },
+  {
+    "name": "Fractal Analytics",
+    "source": "workday",
+    "host": "fractal.wd1.myworkdayjobs.com",
+    "tenant": "fractal",
+    "site": "Careers",
+    "verified": true,
+    "note": "page verified: 31 roles (7 India, 24 eng)"
+  },
+  {
+    "name": "Cohesity",
+    "source": "workday",
+    "host": "cohesity.wd5.myworkdayjobs.com",
+    "tenant": "cohesity",
+    "site": "Cohesity_Careers",
+    "verified": true,
+    "note": "page verified: 40 roles (14 India, 22 eng)"
+  },
+  {
+    "name": "Ericsson",
+    "source": "eightfold",
+    "host": "jobs.ericsson.com",
+    "domain": "ericsson.com",
+    "verified": true,
+    "note": "page verified: 40 roles (40 India, 37 eng)"
+  },
+  {
+    "name": "UKG",
+    "source": "eightfold",
+    "host": "apply.ukg.com",
+    "domain": "ukg.com",
+    "verified": true,
+    "note": "page verified: 40 roles (40 India, 40 eng)"
+  },
+  {
+    "name": "Lam Research",
+    "source": "eightfold",
+    "host": "careers.lamresearch.com",
+    "domain": "lamresearch.com",
+    "verified": true,
+    "note": "page verified: 40 roles (39 India, 40 eng)"
+  },
+  {
+    "name": "Qlik",
+    "source": "eightfold",
+    "host": "careerhub.qlik.com",
+    "domain": "qlik.com",
+    "verified": true,
+    "note": "page verified: 2 roles (2 India, 2 eng)"
   }
 ]

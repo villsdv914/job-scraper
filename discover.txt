@@ -4,7 +4,6 @@ SAP Labs | https://jobs.sap.com/en/jobs/?team=Engineering&employment=Full-time&c
 IBM | https://www.ibm.com/in-en/careers/search?field_keyword_08[0]=Software%20Engineering&field_keyword_05[0]=India
 AMD | https://www.amd.com/en/corporate/careers.html
 Atlassian | https://www.atlassian.com/company/careers/all-jobs?team=Engineering&location=India
-Uber | https://jobs.uber.com/en/jobs/?countries=India&page=1&pagesize=10
 Tesco Technology | https://www.tesco.com/careers/en-IN/india
 Flipkart | https://www.flipkartcareers.com/jobslist
 Myntra
@@ -63,18 +62,14 @@ Yellow.ai | https://yellow.ai/career/
 Gupshup | https://www.gupshup.ai/careers
 Haptik | https://www.haptik.ai/careers
 Krutrim
-Fractal Analytics | https://careers.smartrecruiters.com/FractalAnalytics?oga=true
 Confluent | https://jobs.ashbyhq.com/confluent
 Nutanix | https://careers.nutanix.com/en/jobs/?country=India
-Cohesity | https://www.cohesity.com/careers/open-positions/
-Ericsson | https://jobs.ericsson.com/careers/search
 GitHub
 Dynatrace | https://www.dynatrace.com/careers/jobs/
 BMC Software | https://www.bmc.com/careers/careers.html?cid=social
 Rapid7 | https://careers.rapid7.com/careers-home
 Quick Heal | https://www.quickheal.com/jobs-careers-at-quick-heal
 Check Point | https://www.checkpoint.com/careers/
-UKG | https://apply.ukg.com/careers
 ADP | https://jobs.adp.com/en/locations/apac/india/
 Paychex
 SAP  | https://careers.sap.com/search/?createNewAlert=false&q=&locationsearch=&optionsFacetsDD_department=Software-Design+and+Development&optionsFacetsDD_customfield3=&optionsFacetsDD_country=IN
@@ -86,28 +81,21 @@ Dassault Systèmes | https://www.3ds.com/careers/jobs
 Siemens Digital Industries Software | https://jobs.sw.siemens.com/locations/ind/jobs/?vs=28
 Ansys | https://ansys.synopsys.com/en-in/careers
 MathWorks | https://in.mathworks.com/company/jobs/opportunities/search/
-Cadence | https://www.cadence.com/en_US/home/company/life-at-cadence/careers.html
 Synopsys | https://careers.synopsys.com/India
 Arm | https://careers.arm.com/
 MediaTek
-Lam Research | https://careers.lamresearch.com/careers?hl=en
 Schneider Electric | https://www.se.com/in/en/about-us/careers/overview/
-ABB | https://careers.abb/global/en/r-d-careers-india
 Siemens Healthineers | https://careers.siemens-healthineers.com/global/en/home
 Optum | https://www.optum.in/about/careers.html
 Oracle Health | https://careers.oracle.com/en/sites/jobsearch/jobs?hl=en-IN
-Travelport | https://www.travelport.com/careers
-Warner Bros. Discovery | https://careers.wbd.com/global/en
 Electronic Arts | https://www.ea.com/careers
 OpenText | https://careers.opentext.com/us/en/India
 Pegasystems | https://www.pega.com/about/careers/job-listings
 Informatica | https://www.salesforce.com/company/careers/jobs/?bc=OTH&location=India
 Teradata | https://careers.teradata.com/jobs
 SAS | https://www.sas.com/en_in/careers.html
-Qlik | https://careerhub.qlik.com/careers
 Cvent
 Cornerstone OnDemand | https://www.cornerstoneondemand.com/careers/
-Blue Yonder | https://careers.blueyonder.com/us/en/home
 GEP | https://geppeoplecentral.darwinbox.com/ms/candidatev2/main/careers/allJobs
 FarEye | https://fareye.com/about/careers
 Yubi | https://www.go-yubi.com/careers/

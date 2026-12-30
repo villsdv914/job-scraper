@@ -21,7 +21,7 @@ func matchTerm(text, term string) bool {
 	if t == "" {
 		return false
 	}
-	if len(t) <= 3 && isAlpha(t) {
+	if (len(t) <= 3 && isAlpha(t)) || t == "india" {
 		for _, w := range strings.FieldsFunc(s, func(r rune) bool { return !unicode.IsLetter(r) && !unicode.IsDigit(r) }) {
 			if w == t {
 				return true
