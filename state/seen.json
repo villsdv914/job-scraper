@@ -1,5 +1,10 @@
 {
  "seen": {
+  "ABB|JR00053294": {
+   "first": "2026-12-30",
+   "last": "2026-12-30",
+   "title": "R\u0026D Senior software engineer"
+  },
   "Adobe|R173801": {
    "first": "2026-12-24",
    "last": "2026-12-29",
@@ -29,6 +34,141 @@
    "first": "2026-12-24",
    "last": "2026-12-24",
    "title": "Senior Software Engineer I"
+  },
+  "Arm|100024340160": {
+   "first": "2026-12-30",
+   "last": "2026-12-30",
+   "title": "Senior Engineer - Physical design"
+  },
+  "Arm|100168579712": {
+   "first": "2026-12-30",
+   "last": "2026-12-30",
+   "title": "Senior Software Engineer - Jira Workflows and Automation"
+  },
+  "Arm|100747245584": {
+   "first": "2026-12-30",
+   "last": "2026-12-30",
+   "title": "Staff Engineer - PNR methodology"
+  },
+  "Arm|100747323856": {
+   "first": "2026-12-30",
+   "last": "2026-12-30",
+   "title": "Senior Engineer- Modelling"
+  },
+  "Arm|100792380384": {
+   "first": "2026-12-30",
+   "last": "2026-12-30",
+   "title": "Staff / Principal engineer -Multi-Die Advanced Tech PPA Methodology Automation"
+  },
+  "Arm|100795904976": {
+   "first": "2026-12-30",
+   "last": "2026-12-30",
+   "title": "Senior Engineer- memory compiler flow development"
+  },
+  "Arm|100929942032": {
+   "first": "2026-12-30",
+   "last": "2026-12-30",
+   "title": "Senior Engineer- STA"
+  },
+  "Arm|100980907456": {
+   "first": "2026-12-30",
+   "last": "2026-12-30",
+   "title": "Staff Software Engineer"
+  },
+  "Arm|103376705904": {
+   "first": "2026-12-30",
+   "last": "2026-12-30",
+   "title": "Staff/Principal Engineer – Emulation/FPGA"
+  },
+  "Arm|103411193824": {
+   "first": "2026-12-30",
+   "last": "2026-12-30",
+   "title": "Principal Engineer"
+  },
+  "Arm|103459497472": {
+   "first": "2026-12-30",
+   "last": "2026-12-30",
+   "title": "Staff Engineer- DFT"
+  },
+  "Arm|103677592928": {
+   "first": "2026-12-30",
+   "last": "2026-12-30",
+   "title": "Senior Engineer Physical Design - (DTCO)"
+  },
+  "Arm|103993763776": {
+   "first": "2026-12-30",
+   "last": "2026-12-30",
+   "title": "Principal Engineer - Modelling"
+  },
+  "Arm|104026572912": {
+   "first": "2026-12-30",
+   "last": "2026-12-30",
+   "title": "Senior Engineer-"
+  },
+  "Arm|104468020960": {
+   "first": "2026-12-30",
+   "last": "2026-12-30",
+   "title": "Senior Engineer"
+  },
+  "Arm|104589074304": {
+   "first": "2026-12-30",
+   "last": "2026-12-30",
+   "title": "Principal Engineer, SoC PnP Architect"
+  },
+  "Arm|104625757200": {
+   "first": "2026-12-30",
+   "last": "2026-12-30",
+   "title": "Staff Engineer"
+  },
+  "Arm|104628980240": {
+   "first": "2026-12-30",
+   "last": "2026-12-30",
+   "title": "Senior/Staff Engineer"
+  },
+  "Arm|104671184320": {
+   "first": "2026-12-30",
+   "last": "2026-12-30",
+   "title": "Staff Engineer - Standard Cell Design"
+  },
+  "Arm|104672717856": {
+   "first": "2026-12-30",
+   "last": "2026-12-30",
+   "title": "Senior Engineer"
+  },
+  "Arm|77745238304": {
+   "first": "2026-12-30",
+   "last": "2026-12-30",
+   "title": "Senior Software Engineer – Baseboard Management Controller"
+  },
+  "Arm|90747571072": {
+   "first": "2026-12-30",
+   "last": "2026-12-30",
+   "title": "Staff Software Engineer"
+  },
+  "Arm|94206086192": {
+   "first": "2026-12-30",
+   "last": "2026-12-30",
+   "title": "Staff Engineer"
+  },
+  "Arm|97771659312": {
+   "first": "2026-12-30",
+   "last": "2026-12-30",
+   "title": "Staff Engineer"
+  },
+  "Arm|97771663312": {
+   "first": "2026-12-30",
+   "last": "2026-12-30",
+   "title": "Senior Engineer"
+  },
+  "Arm|97925934304": {
+   "first": "2026-12-30",
+   "last": "2026-12-30",
+   "title": "Staff Engineer"
+  },
+  "Arm|99522007376": {
+   "first": "2026-12-30",
+   "last": "2026-12-30",
+   "title": "Senior Engineer"
   },
   "Bentley Systems|R369": {
    "first": "2026-12-24",
@@ -62,7 +202,7 @@
   },
   "Couchbase|4733833006": {
    "first": "2026-12-28",
-   "last": "2026-12-29",
+   "last": "2026-12-30",
    "title": " Sr Software Engineer II"
   },
   "CrowdStrike|R29236": {
@@ -97,7 +237,7 @@
   },
   "CyberArk|JR-025812": {
    "first": "2026-12-24",
-   "last": "2026-12-29",
+   "last": "2026-12-30",
    "title": "Sr. Staff Software Engineer (Prisma AIRS) - NetSec"
   },
   "CyberArk|JR-025841": {
@@ -199,6 +339,66 @@
    "first": "2026-12-24",
    "last": "2026-12-27",
    "title": "AI Engineer - Specialist"
+  },
+  "Ericsson|563121775247653": {
+   "first": "2026-12-30",
+   "last": "2026-12-30",
+   "title": "Senior Engineer- IP"
+  },
+  "Ericsson|563121775279878": {
+   "first": "2026-12-30",
+   "last": "2026-12-30",
+   "title": "Senior Engineer- Transmission"
+  },
+  "Ericsson|563121777163218": {
+   "first": "2026-12-30",
+   "last": "2026-12-30",
+   "title": "Senior Software Engineer"
+  },
+  "Ericsson|563121777445305": {
+   "first": "2026-12-30",
+   "last": "2026-12-30",
+   "title": "Senior Software Engineer - C"
+  },
+  "Ericsson|563121777559961": {
+   "first": "2026-12-30",
+   "last": "2026-12-30",
+   "title": "Senior Engineer - Transmission"
+  },
+  "Ericsson|563121777582668": {
+   "first": "2026-12-30",
+   "last": "2026-12-30",
+   "title": "Senior Software Engineer - Python"
+  },
+  "Ericsson|563121777620732": {
+   "first": "2026-12-30",
+   "last": "2026-12-30",
+   "title": "Senior Software Architect - IAM"
+  },
+  "Ericsson|563121777628826": {
+   "first": "2026-12-30",
+   "last": "2026-12-30",
+   "title": "Principal Engineer I"
+  },
+  "Ericsson|563121777629769": {
+   "first": "2026-12-30",
+   "last": "2026-12-30",
+   "title": "Senior Software Developer - Backend"
+  },
+  "Ericsson|563121777654062": {
+   "first": "2026-12-30",
+   "last": "2026-12-30",
+   "title": "Senior Software Architect - Backend"
+  },
+  "Ericsson|563121777764235": {
+   "first": "2026-12-30",
+   "last": "2026-12-30",
+   "title": "Senior Engineer/Specialist-Fixedline"
+  },
+  "Ericsson|563121777916534": {
+   "first": "2026-12-30",
+   "last": "2026-12-30",
+   "title": "Senior Engineer-Fixedline VIDEO"
   },
   "Experian|744000168216559": {
    "first": "2026-12-24",
@@ -320,6 +520,16 @@
    "last": "2026-12-24",
    "title": "Platform Engineer IV"
   },
+  "IBM|144270": {
+   "first": "2026-12-30",
+   "last": "2026-12-30",
+   "title": "Senior Software Developer, Z Security"
+  },
+  "IBM|144273": {
+   "first": "2026-12-30",
+   "last": "2026-12-30",
+   "title": "Senior Software Developer, Z Security"
+  },
   "JFrog|8512731": {
    "first": "2026-12-28",
    "last": "2026-12-29",
@@ -329,6 +539,11 @@
    "first": "2026-12-28",
    "last": "2026-12-29",
    "title": "Backend Engineer (Java)"
+  },
+  "LSEG|R0125212": {
+   "first": "2026-12-30",
+   "last": "2026-12-30",
+   "title": "AI Engineer"
   },
   "LSEG|R0125764": {
    "first": "2026-12-28",
@@ -352,7 +567,7 @@
   },
   "Manhattan Associates|17099": {
    "first": "2026-12-24",
-   "last": "2026-12-29",
+   "last": "2026-12-30",
    "title": "Senior Software Engineer - Java"
   },
   "Marvell|2603477": {
@@ -417,7 +632,7 @@
   },
   "NICE|5089484101": {
    "first": "2026-12-29",
-   "last": "2026-12-29",
+   "last": "2026-12-30",
    "title": "Senior Software Engineer, CX (.Net, AWS)"
   },
   "NVIDIA|JR2031872": {
@@ -432,12 +647,12 @@
   },
   "New Relic|5414835008": {
    "first": "2026-12-28",
-   "last": "2026-12-29",
+   "last": "2026-12-30",
    "title": "Senior Software Engineer - Networking"
   },
   "Nokia|39099": {
    "first": "2026-12-24",
-   "last": "2026-12-29",
+   "last": "2026-12-30",
    "title": "Senior Software Development Engineer"
   },
   "Okta|8505853": {
@@ -492,7 +707,7 @@
   },
   "PTC|JR112281": {
    "first": "2026-12-24",
-   "last": "2026-12-29",
+   "last": "2026-12-30",
    "title": "Senior Software Specialist"
   },
   "PTC|JR113379": {
@@ -507,7 +722,7 @@
   },
   "Palo Alto Networks|JR-025812": {
    "first": "2026-12-24",
-   "last": "2026-12-29",
+   "last": "2026-12-30",
    "title": "Sr. Staff Software Engineer (Prisma AIRS) - NetSec"
   },
   "Palo Alto Networks|JR-025841": {
@@ -532,7 +747,7 @@
   },
   "PayPal|R0137267": {
    "first": "2026-12-24",
-   "last": "2026-12-29",
+   "last": "2026-12-30",
    "title": "Senior Software Engineer-FullStack"
   },
   "PayPal|R0137278": {
@@ -552,7 +767,7 @@
   },
   "PayPal|R0138472": {
    "first": "2026-12-28",
-   "last": "2026-12-29",
+   "last": "2026-12-30",
    "title": "Senior Software Engineer"
   },
   "PayPal|R0138510": {
@@ -617,7 +832,7 @@
   },
   "PayPal|R0139729": {
    "first": "2026-12-29",
-   "last": "2026-12-29",
+   "last": "2026-12-30",
    "title": "Sr Software Engineer"
   },
   "Philips|589409": {
@@ -637,7 +852,7 @@
   },
   "PhonePe|1000000000009154": {
    "first": "2026-12-24",
-   "last": "2026-12-29",
+   "last": "2026-12-30",
    "title": "Software Engineer - Backend (5-7) YOE, Core"
   },
   "Postman|JR1000195": {
@@ -652,7 +867,7 @@
   },
   "Pure Storage|8210171": {
    "first": "2026-12-27",
-   "last": "2026-12-29",
+   "last": "2026-12-30",
    "title": "Member of Technical Staff, Kernel"
   },
   "Pure Storage|8440467": {
@@ -677,7 +892,7 @@
   },
   "S\u0026P Global|332953": {
    "first": "2026-12-24",
-   "last": "2026-12-29",
+   "last": "2026-12-30",
    "title": "Senior Fullstack Python Developer (AWS, Devops, Terraform, Cloud deployment)"
   },
   "S\u0026P Global|332960": {
@@ -750,6 +965,221 @@
    "last": "2026-12-25",
    "title": "Principal ML Engineer"
   },
+  "Synopsys|100672041248": {
+   "first": "2026-12-30",
+   "last": "2026-12-30",
+   "title": "Automotive Functional Safety Staff Engineer - Digital DesignWare IP"
+  },
+  "Synopsys|100721402208": {
+   "first": "2026-12-30",
+   "last": "2026-12-30",
+   "title": "Staff Engineer, Signal and Power Integrity"
+  },
+  "Synopsys|100768195936": {
+   "first": "2026-12-30",
+   "last": "2026-12-30",
+   "title": "R\u0026D Engineering, Staff Engineer"
+  },
+  "Synopsys|101344394848": {
+   "first": "2026-12-30",
+   "last": "2026-12-30",
+   "title": "Applications Engineering, Sr Staff Engineer (STA, Primetime)"
+  },
+  "Synopsys|101403651056": {
+   "first": "2026-12-30",
+   "last": "2026-12-30",
+   "title": "Applications Engineering, Sr Staff Engineer (Physical Design)"
+  },
+  "Synopsys|101661090880": {
+   "first": "2026-12-30",
+   "last": "2026-12-30",
+   "title": "Staff Engineer, SRAM Memory"
+  },
+  "Synopsys|101703888528": {
+   "first": "2026-12-30",
+   "last": "2026-12-30",
+   "title": "R\u0026D Engineering, Staff Engineer"
+  },
+  "Synopsys|101731559136": {
+   "first": "2026-12-30",
+   "last": "2026-12-30",
+   "title": "R\u0026D Engineer, Staff Engineer"
+  },
+  "Synopsys|101953613072": {
+   "first": "2026-12-30",
+   "last": "2026-12-30",
+   "title": "Staff Engineer, Physical Design"
+  },
+  "Synopsys|102771667664": {
+   "first": "2026-12-30",
+   "last": "2026-12-30",
+   "title": "RTL Design, Staff Engineer"
+  },
+  "Synopsys|102857902288": {
+   "first": "2026-12-30",
+   "last": "2026-12-30",
+   "title": "R\u0026D Engineering, Principal Engineer"
+  },
+  "Synopsys|103142961168": {
+   "first": "2026-12-30",
+   "last": "2026-12-30",
+   "title": "Applications Engineering, Staff Engineer STA Expert"
+  },
+  "Synopsys|103386829232": {
+   "first": "2026-12-30",
+   "last": "2026-12-30",
+   "title": "Staff Engineer, Embedded Memory Design"
+  },
+  "Synopsys|103414356720": {
+   "first": "2026-12-30",
+   "last": "2026-12-30",
+   "title": "Applications Engineering, Staff Engineer STA PrimeTime"
+  },
+  "Synopsys|103676080512": {
+   "first": "2026-12-30",
+   "last": "2026-12-30",
+   "title": "Applications Engineering, Staff Engineer Primetime"
+  },
+  "Synopsys|103676080544": {
+   "first": "2026-12-30",
+   "last": "2026-12-30",
+   "title": "Applications Engineering, Staff Engineering STA Primetime"
+  },
+  "Synopsys|103762997472": {
+   "first": "2026-12-30",
+   "last": "2026-12-30",
+   "title": "Sr Staff Engineer, Physical Design Solutions"
+  },
+  "Synopsys|103769022640": {
+   "first": "2026-12-30",
+   "last": "2026-12-30",
+   "title": "Staff Engineer - Physical Design"
+  },
+  "Synopsys|103769022656": {
+   "first": "2026-12-30",
+   "last": "2026-12-30",
+   "title": "Sr Staff Engineer – Static Timing Analysis (STA)"
+  },
+  "Synopsys|103769022720": {
+   "first": "2026-12-30",
+   "last": "2026-12-30",
+   "title": "Senior Engineer - DFT"
+  },
+  "Synopsys|103982863600": {
+   "first": "2026-12-30",
+   "last": "2026-12-30",
+   "title": "SOC Engineering, Sr Staff Engineer (STA)"
+  },
+  "Synopsys|104030897568": {
+   "first": "2026-12-30",
+   "last": "2026-12-30",
+   "title": "SOC Engineering Principal Engineer"
+  },
+  "Synopsys|104068139904": {
+   "first": "2026-12-30",
+   "last": "2026-12-30",
+   "title": "Sr Staff Engineer - Physical Design \u0026 Signoff (Synthesis to GDS2)"
+  },
+  "Synopsys|104168066256": {
+   "first": "2026-12-30",
+   "last": "2026-12-30",
+   "title": "SOC Engineering, Staff Engineer"
+  },
+  "Synopsys|104288540496": {
+   "first": "2026-12-30",
+   "last": "2026-12-30",
+   "title": "Staff/ Sr. Staff Engineer – CAD \u0026 Backend Design Methodology"
+  },
+  "Synopsys|104416589744": {
+   "first": "2026-12-30",
+   "last": "2026-12-30",
+   "title": "SOC Engineering, Principal Engineer (STA)"
+  },
+  "Synopsys|104586207312": {
+   "first": "2026-12-30",
+   "last": "2026-12-30",
+   "title": "Senior Staff Engineer (RTL, ZeBu Emulation, SoC Integration)"
+  },
+  "Synopsys|104627498128": {
+   "first": "2026-12-30",
+   "last": "2026-12-30",
+   "title": "Project Engineering Management, Sr Staff Engineer"
+  },
+  "Synopsys|104641514208": {
+   "first": "2026-12-30",
+   "last": "2026-12-30",
+   "title": "Senior Engineer, Memory Design"
+  },
+  "Synopsys|104874473520": {
+   "first": "2026-12-30",
+   "last": "2026-12-30",
+   "title": "R\u0026D Engineering, Staff Engineer"
+  },
+  "Synopsys|104956741728": {
+   "first": "2026-12-30",
+   "last": "2026-12-30",
+   "title": "Staff Engineer, Signal and Power Integrity HFSS"
+  },
+  "Synopsys|104956741760": {
+   "first": "2026-12-30",
+   "last": "2026-12-30",
+   "title": "Applications Engineering, Sr Staff Engineer STA PrimeTime"
+  },
+  "Synopsys|104962214448": {
+   "first": "2026-12-30",
+   "last": "2026-12-30",
+   "title": "Sr Software Engineer, EDA R\u0026D"
+  },
+  "Synopsys|104970110912": {
+   "first": "2026-12-30",
+   "last": "2026-12-30",
+   "title": "R\u0026D Engineering, Staff Engineer"
+  },
+  "Synopsys|104997777792": {
+   "first": "2026-12-30",
+   "last": "2026-12-30",
+   "title": "Applications Engineering, Sr Staff Engineer"
+  },
+  "Synopsys|104997777808": {
+   "first": "2026-12-30",
+   "last": "2026-12-30",
+   "title": "Applications Engineering, Sr Staff Engineer"
+  },
+  "Synopsys|105162268480": {
+   "first": "2026-12-30",
+   "last": "2026-12-30",
+   "title": "Staff Engineer, Hardware Emulation Transactors"
+  },
+  "Synopsys|105201525312": {
+   "first": "2026-12-30",
+   "last": "2026-12-30",
+   "title": "LPDDR IP Design Staff Engineer"
+  },
+  "Synopsys|93763201616": {
+   "first": "2026-12-30",
+   "last": "2026-12-30",
+   "title": "LPDDR IP Design Staff Engineer"
+  },
+  "Synopsys|94561854112": {
+   "first": "2026-12-30",
+   "last": "2026-12-30",
+   "title": "LPDDR IP Design Staff Engineer"
+  },
+  "Synopsys|99353319136": {
+   "first": "2026-12-30",
+   "last": "2026-12-30",
+   "title": "R\u0026D Engineering, Staff Engineer"
+  },
+  "Synopsys|99353319200": {
+   "first": "2026-12-30",
+   "last": "2026-12-30",
+   "title": "Staff Engineer - Memory Design"
+  },
+  "Synopsys|99497627248": {
+   "first": "2026-12-30",
+   "last": "2026-12-30",
+   "title": "R\u0026D Engineering, Sr Staff Engineer"
+  },
   "Target|R0000481265": {
    "first": "2026-12-24",
    "last": "2026-12-25",
@@ -757,8 +1187,48 @@
   },
   "Target|R0000483847": {
    "first": "2026-12-24",
-   "last": "2026-12-29",
+   "last": "2026-12-30",
    "title": "Principal Engineer - Target India"
+  },
+  "Tekion|fc8b32fd-7fa6-4a41-a7b8-85bcae2624bd": {
+   "first": "2026-12-30",
+   "last": "2026-12-30",
+   "title": "Lead Software Engineer - Backend"
+  },
+  "Tesco Technology|/en_GB/careers/JobDetail/Software-Development-Engineer-III/188284": {
+   "first": "2026-12-30",
+   "last": "2026-12-30",
+   "title": "Software Development Engineer III"
+  },
+  "Tesco Technology|/en_GB/careers/JobDetail/Software-Development-Engineer-III/208109": {
+   "first": "2026-12-30",
+   "last": "2026-12-30",
+   "title": "Software Development Engineer III"
+  },
+  "Tesco Technology|/en_GB/careers/JobDetail/Software-Development-Engineer-III/220537": {
+   "first": "2026-12-30",
+   "last": "2026-12-30",
+   "title": "Software Development Engineer III"
+  },
+  "Tesco Technology|/en_GB/careers/JobDetail/Software-Development-Engineer-III/221851": {
+   "first": "2026-12-30",
+   "last": "2026-12-30",
+   "title": "Software Development Engineer III"
+  },
+  "Tesco Technology|/en_GB/careers/JobDetail/Software-Development-Engineer-III/222010": {
+   "first": "2026-12-30",
+   "last": "2026-12-30",
+   "title": "Software Development Engineer III"
+  },
+  "Tesco Technology|/en_GB/careers/JobDetail/Software-Development-Engineer-III/222358": {
+   "first": "2026-12-30",
+   "last": "2026-12-30",
+   "title": "Software Development Engineer III"
+  },
+  "Tesco Technology|/en_GB/careers/JobDetail/Software-Development-Engineer-III/223683": {
+   "first": "2026-12-30",
+   "last": "2026-12-30",
+   "title": "Software Development Engineer III"
   },
   "Thomson Reuters|Ann Arbor; Frisco; Eagan; New York": {
    "first": "2026-12-24",
@@ -840,6 +1310,41 @@
    "last": "2026-12-29",
    "title": "Senior Software Engineer, AI Dev Experience"
   },
+  "UKG|893397093760": {
+   "first": "2026-12-30",
+   "last": "2026-12-30",
+   "title": "Software Engineer III- Eng- .Net"
+  },
+  "UKG|893398258881": {
+   "first": "2026-12-30",
+   "last": "2026-12-30",
+   "title": "Staff Software Engineer- Eng - JAVA \u0026 AI - Product Engineering"
+  },
+  "UKG|893399035460": {
+   "first": "2026-12-30",
+   "last": "2026-12-30",
+   "title": "Staff Software Engineer- Eng"
+  },
+  "UKG|893399093285": {
+   "first": "2026-12-30",
+   "last": "2026-12-30",
+   "title": "Software Engineer III- Eng"
+  },
+  "UKG|893399093479": {
+   "first": "2026-12-30",
+   "last": "2026-12-30",
+   "title": "Software Engineer III- Eng"
+  },
+  "UKG|893399094413": {
+   "first": "2026-12-30",
+   "last": "2026-12-30",
+   "title": "Sr. Staff Software Engineer- Java+AI"
+  },
+  "UKG|893399314103": {
+   "first": "2026-12-30",
+   "last": "2026-12-30",
+   "title": "Staff Software Engineer- Eng"
+  },
   "UiPath|d92b3650-7d2b-44f2-927e-e288499ae95b": {
    "first": "2026-12-28",
    "last": "2026-12-28",
@@ -882,7 +1387,7 @@
   },
   "Visa|REF091962W": {
    "first": "2026-12-28",
-   "last": "2026-12-29",
+   "last": "2026-12-30",
    "title": "Sr. Software Engineer (3+ years, Golang, Event Driven)"
   },
   "Western Digital|744000168678599": {
@@ -900,6 +1405,111 @@
    "last": "2026-12-29",
    "title": "Sr AI Engineer - Evisort AI"
   },
+  "Yubi|66789000016612888": {
+   "first": "2026-12-30",
+   "last": "2026-12-30",
+   "title": "ML Engineer"
+  },
+  "Yubi|66789000018343764": {
+   "first": "2026-12-30",
+   "last": "2026-12-30",
+   "title": "Senior Software Engineer"
+  },
+  "Yubi|66789000018375291": {
+   "first": "2026-12-30",
+   "last": "2026-12-30",
+   "title": "Lead Engineer"
+  },
+  "Yubi|66789000018694551": {
+   "first": "2026-12-30",
+   "last": "2026-12-30",
+   "title": "Senior Software Engineer (Backend)"
+  },
+  "Yubi|66789000018694586": {
+   "first": "2026-12-30",
+   "last": "2026-12-30",
+   "title": "Senior Software Engineer (Backend)"
+  },
+  "Yubi|66789000019405414": {
+   "first": "2026-12-30",
+   "last": "2026-12-30",
+   "title": "Lead Engineer"
+  },
+  "Yubi|66789000019876001": {
+   "first": "2026-12-30",
+   "last": "2026-12-30",
+   "title": "Lead Engineer ( Agentic AI)"
+  },
+  "Yubi|66789000020065172": {
+   "first": "2026-12-30",
+   "last": "2026-12-30",
+   "title": "Sr. Engineer - Backend"
+  },
+  "Yubi|66789000021885235": {
+   "first": "2026-12-30",
+   "last": "2026-12-30",
+   "title": "Lead Engineer"
+  },
+  "Yubi|66789000021885302": {
+   "first": "2026-12-30",
+   "last": "2026-12-30",
+   "title": "Lead Engineer"
+  },
+  "Yubi|66789000025344192": {
+   "first": "2026-12-30",
+   "last": "2026-12-30",
+   "title": "Lead Engineer"
+  },
+  "Yubi|66789000026385417": {
+   "first": "2026-12-30",
+   "last": "2026-12-30",
+   "title": "Lead Engineer - Agentic AI"
+  },
+  "Yubi|66789000027209692": {
+   "first": "2026-12-30",
+   "last": "2026-12-30",
+   "title": "Senior Software Engineer"
+  },
+  "Yubi|66789000027405339": {
+   "first": "2026-12-30",
+   "last": "2026-12-30",
+   "title": "Data Scientist -2 (LLM/GenAI)"
+  },
+  "Yubi|66789000029077708": {
+   "first": "2026-12-30",
+   "last": "2026-12-30",
+   "title": "Lead Engineer"
+  },
+  "Yubi|66789000030527206": {
+   "first": "2026-12-30",
+   "last": "2026-12-30",
+   "title": "Senior Software Engineer"
+  },
+  "Yubi|66789000030630643": {
+   "first": "2026-12-30",
+   "last": "2026-12-30",
+   "title": "Lead Engineer"
+  },
+  "Yubi|66789000033830797": {
+   "first": "2026-12-30",
+   "last": "2026-12-30",
+   "title": "Lead Engineer"
+  },
+  "Yubi|66789000033833990": {
+   "first": "2026-12-30",
+   "last": "2026-12-30",
+   "title": "Senior Software Engineer"
+  },
+  "Yubi|66789000034958778": {
+   "first": "2026-12-30",
+   "last": "2026-12-30",
+   "title": "Senior Software Engineer (Agentic AI)"
+  },
+  "Yubi|66789000036244845": {
+   "first": "2026-12-30",
+   "last": "2026-12-30",
+   "title": "Principal Engineer (Agentic AI)"
+  },
   "Zapier|b942f43e-6684-47f5-8caf-36af4cbfa7e8": {
    "first": "2026-12-24",
    "last": "2026-12-25",
@@ -907,7 +1517,7 @@
   },
   "athenahealth|R15676": {
    "first": "2026-12-29",
-   "last": "2026-12-29",
+   "last": "2026-12-30",
    "title": "Member of Technical Staff- Backend"
   }
  }
