@@ -43,6 +43,9 @@ var boardPatterns = []struct {
 	{"workable", regexp.MustCompile(`apply\.workable\.com/([A-Za-z0-9_-]+)`)},
 	{"rippling", regexp.MustCompile(`ats\.rippling\.com/([A-Za-z0-9_-]+)`)},
 	{"smartrecruiters", regexp.MustCompile(`(?:jobs|careers)\.smartrecruiters\.com/([A-Za-z0-9_-]+)`)},
+	{"kula", regexp.MustCompile(`careers\.kula\.ai/([a-z0-9-]+)`)},
+	{"keka", regexp.MustCompile(`https?://([a-z0-9-]+)\.keka\.com/careers`)},
+	{"trakstar", regexp.MustCompile(`https?://([a-z0-9-]+)\.hire\.trakstar\.com`)},
 	{"oracle", regexp.MustCompile(`https?://([a-z0-9.-]+\.oraclecloud\.com)/hcmUI/CandidateExperience/[a-z]{2}/sites/([A-Za-z0-9_]+)`)},
 	{"eightfold", regexp.MustCompile(`https?://([a-z0-9.-]+)/careers\?[^"']*domain=([a-z0-9.-]+)`)},
 }

@@ -20,6 +20,7 @@
       "sde iii",
       "sde-3",
       "software engineer iii",
+      "software development engineer iii",
       "member of technical staff",
       "backend",
       "platform engineer",
@@ -63,7 +64,11 @@
       "test",
       "support",
       "consultant",
-      "analyst"
+      "analyst",
+      "asic",
+      "analog",
+      "layout",
+      "verification"
     ],
     "location_include": [
       "india",

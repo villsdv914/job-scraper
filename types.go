@@ -5,13 +5,15 @@ import "time"
 // Company is one entry in companies.json.
 type Company struct {
 	Name     string `json:"name"`
-	Source   string `json:"source"`             // greenhouse, lever, ashby, workable, rippling, smartrecruiters, workday, amazon, eightfold, oracle
+	Source   string `json:"source"`             // greenhouse, lever, ashby, workable, rippling, smartrecruiters, workday, amazon, eightfold, oracle, kula, keka, zohorecruit, trakstar, freshteam, phenom, radancy, ibm, cards
 	Slug     string `json:"slug,omitempty"`     // board token / company id for greenhouse, lever, ashby, workable, rippling, smartrecruiters
 	Host     string `json:"host,omitempty"`     // workday: tenant.wdN.myworkdayjobs.com; eightfold/oracle: careers host
 	Tenant   string `json:"tenant,omitempty"`   // workday tenant
 	Site     string `json:"site,omitempty"`     // workday site, oracle siteNumber
 	Domain   string `json:"domain,omitempty"`   // eightfold domain param
 	Query    string `json:"query,omitempty"`    // search text for sources that need one (workday, amazon, eightfold, oracle)
+	URL      string `json:"url,omitempty"`      // cards: search page, with {page} or {offset}
+	Link     string `json:"link,omitempty"`     // cards: regexp for job link hrefs
 	Verified bool   `json:"verified,omitempty"` // true when the feed was confirmed to return jobs
 	Note     string `json:"note,omitempty"`
 }
@@ -24,6 +26,7 @@ type Job struct {
 	Location string
 	URL      string
 	Posted   string
+	Undated  bool // source gives no posting date; skip the age filter and rely on seen state
 }
 
 func (j Job) Key() string { return j.Company + "|" + j.ID }

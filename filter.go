@@ -57,7 +57,7 @@ func (f Filters) Keep(j Job) bool {
 
 // KeepAt reports whether a job passes the filters as of the given time.
 func (f Filters) KeepAt(j Job, now time.Time) bool {
-	if f.MaxAgeDays > 0 {
+	if f.MaxAgeDays > 0 && !j.Undated {
 		fresh, ok := isWithinMaxAge(j.Posted, now, f.MaxAgeDays)
 		if !ok {
 			if !f.KeepUnknownDate {

@@ -14,6 +14,15 @@ Most career sites sit on a hiring system with a public JSON feed, so no browser 
 | amazon | none |
 | eightfold | `host`, `domain` |
 | oracle | `host`, `site` (siteNumber, e.g. CX_45001) |
+| kula, keka, trakstar, freshteam | `slug` |
+| zohorecruit | `host` |
+| phenom | `host`, `site` (region/language from the careers URL, e.g. `us/en`) |
+| radancy | `host`, `site` (numeric organization id from a job URL) |
+| ibm | none |
+| cards | `url` (search page with `{page}` or `{offset}`), `link` (regexp for job links); for sites that list jobs as plain HTML |
+
+Some of these give no posting date. Those jobs skip the age filter and are mailed
+the first time they're seen.
 
 `companies.json` starts with 102 companies. Entries with `"verified": true` were
 confirmed to return jobs on Dec 24, 2026. The rest (mostly Workday tenants) are

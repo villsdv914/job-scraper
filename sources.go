@@ -98,6 +98,10 @@ func (f *Fetcher) do(req *http.Request, out any) error {
 		if resp.StatusCode != http.StatusOK {
 			return fmt.Errorf("HTTP %d from %s", resp.StatusCode, req.URL.Host)
 		}
+		if s, ok := out.(*string); ok {
+			*s = string(data)
+			return nil
+		}
 		if err := json.Unmarshal(data, out); err != nil {
 			return fmt.Errorf("bad JSON from %s: %w", req.URL.Host, err)
 		}
@@ -132,6 +136,24 @@ func (f *Fetcher) Fetch(ctx context.Context, c Company) ([]Job, error) {
 		return f.eightfold(ctx, c, q)
 	case "oracle":
 		return f.oracle(ctx, c, q)
+	case "kula":
+		return f.kula(ctx, c)
+	case "keka":
+		return f.keka(ctx, c)
+	case "zohorecruit":
+		return f.zohorecruit(ctx, c)
+	case "trakstar":
+		return f.trakstar(ctx, c)
+	case "freshteam":
+		return f.freshteam(ctx, c)
+	case "phenom":
+		return f.phenom(ctx, c, q)
+	case "radancy":
+		return f.radancy(ctx, c, q)
+	case "ibm":
+		return f.ibm(ctx, c, q)
+	case "cards":
+		return f.cards(ctx, c)
 	default:
 		return nil, fmt.Errorf("unsupported source %q", c.Source)
 	}

@@ -1437,5 +1437,188 @@
     "domain": "qlik.com",
     "verified": true,
     "note": "page verified: 2 roles (2 India, 2 eng)"
+  },
+  {
+    "name": "Cashfree Payments",
+    "source": "kula",
+    "slug": "cashfree",
+    "verified": true,
+    "note": "page verified: 44 roles (44 India, 18 eng)"
+  },
+  {
+    "name": "ACKO",
+    "source": "kula",
+    "slug": "acko",
+    "verified": true,
+    "note": "page verified: 24 roles (23 India, 0 eng)"
+  },
+  {
+    "name": "MoEngage",
+    "source": "kula",
+    "slug": "moengage",
+    "verified": true,
+    "note": "page verified: 31 roles (23 India, 11 eng)"
+  },
+  {
+    "name": "CleverTap",
+    "source": "kula",
+    "slug": "clevertap",
+    "verified": true,
+    "note": "page verified: 33 roles (14 India, 3 eng)"
+  },
+  {
+    "name": "Rocketlane",
+    "source": "kula",
+    "slug": "rocketlane",
+    "verified": true,
+    "note": "page verified: 35 roles (19 India, 13 eng)"
+  },
+  {
+    "name": "Wingify",
+    "source": "keka",
+    "slug": "wingify",
+    "verified": true,
+    "note": "page verified: 30 roles (19 India, 8 eng)"
+  },
+  {
+    "name": "Scrut Automation",
+    "source": "keka",
+    "slug": "scrut",
+    "verified": true,
+    "note": "page verified: 9 roles (9 India, 3 eng)"
+  },
+  {
+    "name": "WebEngage",
+    "source": "keka",
+    "slug": "webklipper",
+    "verified": true,
+    "note": "page verified: 32 roles (26 India, 2 eng)"
+  },
+  {
+    "name": "Yubi",
+    "source": "zohorecruit",
+    "host": "go-yubi.zohorecruit.in",
+    "verified": true,
+    "note": "page verified: 275 roles (247 India, 49 eng)"
+  },
+  {
+    "name": "Nucleus Software",
+    "source": "zohorecruit",
+    "host": "nucleussoftware.zohorecruit.in",
+    "verified": true,
+    "note": "page verified: 20 roles (6 India, 0 eng)"
+  },
+  {
+    "name": "Policybazaar",
+    "source": "trakstar",
+    "slug": "policybazaar",
+    "verified": true,
+    "note": "page verified: 1 roles (1 India, 0 eng)"
+  },
+  {
+    "name": "Dream11",
+    "source": "trakstar",
+    "slug": "dream11",
+    "verified": true,
+    "note": "page verified: 4 roles (4 India, 2 eng)"
+  },
+  {
+    "name": "Keka",
+    "source": "freshteam",
+    "slug": "keka",
+    "verified": true,
+    "note": "page verified: 5 roles (5 India, 0 eng)"
+  },
+  {
+    "name": "RateGain",
+    "source": "freshteam",
+    "slug": "rategain-talent",
+    "verified": true,
+    "note": "page verified: 17 roles (0 India, 3 eng)"
+  },
+  {
+    "name": "OpenText",
+    "source": "phenom",
+    "host": "careers.opentext.com",
+    "site": "us/en",
+    "verified": true,
+    "note": "page verified: 11 roles (11 India, 5 eng)"
+  },
+  {
+    "name": "Siemens Healthineers",
+    "source": "phenom",
+    "host": "careers.siemens-healthineers.com",
+    "site": "global/en",
+    "verified": true,
+    "note": "page verified: 56 roles (56 India, 41 eng)"
+  },
+  {
+    "name": "Arm",
+    "source": "radancy",
+    "host": "careers.arm.com",
+    "site": "33099",
+    "verified": true,
+    "note": "page verified: 86 roles (86 India, 84 eng)"
+  },
+  {
+    "name": "Synopsys",
+    "source": "radancy",
+    "host": "careers.synopsys.com",
+    "site": "44408",
+    "verified": true,
+    "note": "page verified: 200 roles (200 India, 188 eng)"
+  },
+  {
+    "name": "Moody's",
+    "source": "radancy",
+    "host": "careers.moodys.com",
+    "site": "49841",
+    "verified": true,
+    "note": "page verified: 27 roles (27 India, 17 eng)"
+  },
+  {
+    "name": "Check Point",
+    "source": "smartrecruiters",
+    "slug": "CheckPointSoftwareTechnologies2",
+    "verified": true,
+    "note": "page verified: 15 roles (15 India, 10 eng)"
+  },
+  {
+    "name": "IBM",
+    "source": "ibm",
+    "verified": true,
+    "note": "page verified: 200 roles (135 India, 83 eng)"
+  },
+  {
+    "name": "SAP",
+    "source": "cards",
+    "url": "https://jobs.sap.com/en/jobs/?country=India\u0026search=engineer\u0026page={page}",
+    "link": "^/en/jobs/\\d+/",
+    "verified": true,
+    "note": "page verified: 48 roles (48 India, 37 eng)"
+  },
+  {
+    "name": "ADP",
+    "source": "cards",
+    "url": "https://jobs.adp.com/en/jobs/?search=engineer\u0026pagesize=50\u0026page={page}\u0026mylocation=India\u0026radius=100\u0026rType=0",
+    "link": "^/en/jobs/[a-z0-9]+/[a-z]",
+    "verified": true,
+    "note": "page verified: 5 roles (5 India, 1 eng)"
+  },
+  {
+    "name": "Tesco Technology",
+    "source": "cards",
+    "url": "https://careers.tesco.com/en_GB/careers/SearchJobs/engineer?jobOffset={offset}",
+    "link": "^https://careers\\.tesco\\.com/[^?]*/JobDetail/",
+    "verified": true,
+    "note": "page verified: 37 roles (19 India, 37 eng)"
+  },
+  {
+    "name": "Electronic Arts",
+    "source": "cards",
+    "url": "https://jobs.ea.com/en_US/careers/SearchJobs/india?jobOffset={offset}",
+    "link": "^https://jobs\\.ea\\.com/en_US/[^?]*/JobDetail/",
+    "verified": true,
+    "note": "page verified: 2 roles (2 India, 0 eng)"
   }
 ]
