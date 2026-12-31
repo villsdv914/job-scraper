@@ -1,124 +1,22 @@
-Job watch: 48 new roles (Dec 31, 2:54 AM IST)
+Job watch: 4 new roles (Dec 31, 4:24 PM IST)
 
-== Amagi ==
-- Machine Learning Engineer | Bangalore
-  https://www.amagi.com/careers/open-roles#req-508
-- Platform Engineer II | Bangalore
-  https://www.amagi.com/careers/open-roles#req-270
-- Software Development Engineer III | Bangalore
-  https://www.amagi.com/careers/open-roles#req-434
+== Broadcom ==
+- Staff Software Engineer | IND-Bangalore-Kalyani Vista II | posted Posted Yesterday
+  https://broadcom.wd1.myworkdayjobs.com/en-US/External_Career/job/IND-Bangalore-Kalyani-Vista-II/Staff-Software-Engineer_R028472
 
-== Atlassian ==
-- Principal Backend Software Engineer | Bengaluru or Remote
-  https://www.atlassian.com/company/careers/details/25577
-- Senior Machine Learning Engineer - Responsible AI | Bengaluru or Remote
-  https://www.atlassian.com/company/careers/details/27643
+== IBS Software ==
+- Senior Engineer - NetSuite | India | posted 2026-12-31
+  https://fa-etbm-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/3078
 
-== BMC Software ==
-- Lead AI Engineer - 3 open roles | Pune, India
-  https://jobs.bmc.com/Careers/JobDetail/Lead-AI-Engineer-India/47804
+== Roku ==
+- Senior Software Engineer - DevOps Big Data | Bengaluru, India | posted 2026-12-31
+  https://www.weareroku.com/jobs/8484520?gh_jid=8484520
 
-== Dassault Systèmes ==
-- AI/ML Engineer | India, MH, Pune | posted 2026-12-24
-  https://www.3ds.com/careers/jobs/ai-ml-engineer-551530
-- Backend Engineer - C#.NET | India, MH, Pune | posted 2026-12-24
-  https://www.3ds.com/careers/jobs/backend-engineer-c-net-551241
-- Java-Spring Boot-Full Stack Cloud & AI Senior Engineer | India, MH, Pune | posted 2026-12-24
-  https://www.3ds.com/careers/jobs/java-spring-boot-full-stack-cloud-ai-senior-engineer-551301
-- Senior AI Engineer | India, MH, Pune | posted 2026-12-28
-  https://www.3ds.com/careers/jobs/senior-ai-engineer-551239
-- Senior Cloud Platform Engineer | India, MH, Pune | posted 2026-12-23
-  https://www.3ds.com/careers/jobs/senior-cloud-platform-engineer-551246
-- Senior Python Engineer | India, MH, Pune | posted 2026-12-29
-  https://www.3ds.com/careers/jobs/senior-python-engineer-551234
-- Senior Software Engineer – Cloud Automation & Data Engineering | India, MH, Pune | posted 2026-12-28
-  https://www.3ds.com/careers/jobs/senior-software-engineer-cloud-automation-data-engineering-551245
+== Synopsys ==
+- LPDDR IP Design Staff Engineer | Bengaluru, India
+  https://careers.synopsys.com/job/bengaluru/lpddr-ip-design-staff-engineer/44408/103805646128
 
-== Dell Technologies ==
-- Software Principal Engineer | Bengaluru, Karnataka, India | posted 2026-12-30
-  https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/careers/job/301736
-- Software Principal Engineer | Chennai, Tamil Nadu, India | posted 2026-12-30
-  https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/careers/job/301739
-
-== Dynatrace ==
-- Sr Collaboration & AI Platform Engineer (Slack) | Bengaluru, India
-  https://www.dynatrace.com/careers/jobs/1460783900/
-
-== MSCI ==
-- AI Engineer | Pune, India
-  https://careers.msci.com/job/technology/pune/ai-engineer/2026-5929
-
-== Optum ==
-- AI /ML Engineer | Hyderabad, Telangana, India
-  https://careers.unitedhealthgroup.com/job/hyderabad/ai-ml-engineer/34088/104451018768
-- AI or ML Engineer | Bengaluru, Karnataka, India
-  https://careers.unitedhealthgroup.com/job/bengaluru/ai-or-ml-engineer/34088/102446557264
-- AI/ML Engineer | Hyderabad, Telangana, India
-  https://careers.unitedhealthgroup.com/job/hyderabad/ai-ml-engineer/34088/98871265168
-- AI/ML Engineer | Hyderabad, Telangana, India
-  https://careers.unitedhealthgroup.com/job/hyderabad/ai-ml-engineer/34088/104617377712
-- Lead AI/ ML Engineer | Hyderabad, Telangana, India
-  https://careers.unitedhealthgroup.com/job/hyderabad/lead-ai-ml-engineer/34088/104320815376
-- Lead AI/ML Engineer | Bengaluru, Karnataka, India
-  https://careers.unitedhealthgroup.com/job/bengaluru/lead-ai-ml-engineer/34088/104906142528
-- Lead AI/ML Engineer | Hyderabad, Telangana, India
-  https://careers.unitedhealthgroup.com/job/hyderabad/lead-ai-ml-engineer/34088/103492333280
-- Lead AI/ML Engineer | Hyderabad, Telangana, India
-  https://careers.unitedhealthgroup.com/job/hyderabad/lead-ai-ml-engineer/34088/100049159344
-- Lead AI/ML Engineer | Bengaluru, Karnataka, India
-  https://careers.unitedhealthgroup.com/job/bengaluru/lead-ai-ml-engineer/34088/102865870784
-- Lead AI/ML Engineer - Databricks , Java | Bengaluru, Karnataka, India
-  https://careers.unitedhealthgroup.com/job/bengaluru/lead-ai-ml-engineer-databricks-java/34088/104107939168
-- Principal AI or ML Engineer | Hyderabad, Telangana, India
-  https://careers.unitedhealthgroup.com/job/hyderabad/principal-ai-or-ml-engineer/34088/102829678576
-- Senior AI/ML Engineer | Bengaluru, Karnataka, India
-  https://careers.unitedhealthgroup.com/job/bengaluru/senior-ai-ml-engineer/34088/104145366480
-- Senior AI/ML Engineer | Hyderabad, Telangana, India
-  https://careers.unitedhealthgroup.com/job/hyderabad/senior-ai-ml-engineer/34088/101895870576
-- Senior Software Engineer | Hyderabad, Telangana, India
-  https://careers.unitedhealthgroup.com/job/hyderabad/senior-software-engineer/34088/103359671664
-- Senior Software Engineer I | Hyderabad, Telangana, India
-  https://careers.unitedhealthgroup.com/job/hyderabad/senior-software-engineer-i/34088/105232306064
-- Senior Software Engineer I | Pune, Maharashtra, India
-  https://careers.unitedhealthgroup.com/job/pune/senior-software-engineer-i/34088/104068425520
-- Senior Software Engineer I (AI - Agent creation, Github, AIDLC, Java, Spark, Azure) | Hyderabad, Telangana, India
-  https://careers.unitedhealthgroup.com/job/hyderabad/senior-software-engineer-i-ai-agent-creation-github-aidlc-java-spark-azure/34088/104906142400
-- Senior Software Engineer I (AI Github, AIDLC, Java, Spark, Azure) | Hyderabad, Telangana, India
-  https://careers.unitedhealthgroup.com/job/hyderabad/senior-software-engineer-i-ai-github-aidlc-java-spark-azure/34088/104906142688
-- Senior Software Engineer II | Bengaluru, Karnataka, India
-  https://careers.unitedhealthgroup.com/job/bengaluru/senior-software-engineer-ii/34088/102267105104
-- Senior Software Engineering Lead | Hyderabad, Telangana, India
-  https://careers.unitedhealthgroup.com/job/hyderabad/senior-software-engineering-lead/34088/101419214560
-- Senior Software Engineering Lead | Hyderabad, Telangana, India
-  https://careers.unitedhealthgroup.com/job/hyderabad/senior-software-engineering-lead/34088/104113459936
-- Senior Software Engineering Lead - OIC, HCM , APIs | Hyderabad, Telangana, India
-  https://careers.unitedhealthgroup.com/job/hyderabad/senior-software-engineering-lead-oic-hcm-apis/34088/101333215808
-- Software Engineering Lead - React, Python, Cloud, Gen AI | Bengaluru, Karnataka, India
-  https://careers.unitedhealthgroup.com/job/bengaluru/software-engineering-lead-react-python-cloud-gen-ai/34088/102139055952
-- Software Engineering Lead - Springboot, Python, Kubernetes, Docker, Mongo DB | Hyderabad, Telangana, India
-  https://careers.unitedhealthgroup.com/job/hyderabad/software-engineering-lead-springboot-python-kubernetes-docker-mongo-db/34088/102009151632
-
-== Securonix ==
-- Full-Stack Engineer (Python & ReactJS) | Bangalore, Karnataka
-  https://securonix.bamboohr.com/careers/1949
-- Senior Software Engineer - Back-End & Agentic AI | Bangalore, Karnataka
-  https://securonix.bamboohr.com/careers/1948
-- Senior Software Engineer - ReactJS | Pune, Maharashtra
-  https://securonix.bamboohr.com/careers/1969
-- Senior Staff Software Engineer | Bangalore, Karnataka
-  https://securonix.bamboohr.com/careers/1902
-- Staff Software Engineer (Back-End & Agentic AI) | Bangalore, Karnataka
-  https://securonix.bamboohr.com/careers/1973
-
-== Tesco Technology ==
-- Software Development Engineer III | Tesco India
-  https://careers.tesco.com/en_GB/careers/JobDetail/Software-Development-Engineer-III/202966
-
-== Visa ==
-- SW Engineer (Python, Kafka, GenAI; Exp: 6 months-24 months only) | IN - Bengaluru, India | posted Posted Today
-  https://visa.wd5.myworkdayjobs.com/en-US/Visa/job/IN---Bengaluru-India/SW-Engineer--Python--Kafka--GenAI--Exp--6-months-24-months-only-_REF091418W-1
-
-Checked 239 companies: 237 ok (20902 open roles read), 2 failed.
+Checked 239 companies: 237 ok (20819 open roles read), 2 failed.
 
 Failed sources (fix these entries in companies.json or run discover):
 - ADP (cards): HTTP 403 from jobs.adp.com
