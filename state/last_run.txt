@@ -1,22 +1,20 @@
-Job watch: 4 new roles (Dec 31, 4:24 PM IST)
+Job watch: 5 new roles (Jan 1, 2:55 AM IST)
 
-== Broadcom ==
-- Staff Software Engineer | IND-Bangalore-Kalyani Vista II | posted Posted Yesterday
-  https://broadcom.wd1.myworkdayjobs.com/en-US/External_Career/job/IND-Bangalore-Kalyani-Vista-II/Staff-Software-Engineer_R028472
+== Dell Technologies ==
+- Software Senior Principal Engineer - Networking | Chennai, Tamil Nadu, India | posted 2026-12-31
+  https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/careers/job/301754
+- Software Senior Principal Engineer - Networking | Bengaluru, Karnataka, India | posted 2026-12-31
+  https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/careers/job/301740
+- Software Senior Principal Engineer - Networking | Bengaluru, Karnataka, India | posted 2026-12-31
+  https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/careers/job/301750
 
-== IBS Software ==
-- Senior Engineer - NetSuite | India | posted 2026-12-31
-  https://fa-etbm-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/3078
+== FactSet ==
+- Senior Software Engineer (Python AI/ML)– AI-Powered Intelligent Document Processing | India, Hyderabad, DVS, SEZ-1 – Orion B4; FL 7,8,9,11 (Hyderabad - Divyasree 3) | posted Posted Today
+  https://factset.wd108.myworkdayjobs.com/en-US/FactSetCareers/job/India-Hyderabad-DVS-SEZ-1--Orion-B4-FL-78911-Hyderabad---Divyasree-3/Senior-Software-Engineer--Python-AI-ML---AI-Powered-Intelligent-Document-Processing_R34071-2
+- Software Engineer III (Python AI/ML)– AI-Powered Intelligent Document Processing | India, Hyderabad, DVS, SEZ-1 – Orion B4; FL 7,8,9,11 (Hyderabad - Divyasree 3) | posted Posted Today
+  https://factset.wd108.myworkdayjobs.com/en-US/FactSetCareers/job/India-Hyderabad-DVS-SEZ-1--Orion-B4-FL-78911-Hyderabad---Divyasree-3/Software-Engineer-III--Python-AI-ML---AI-Powered-Intelligent-Document-Processing_R34073
 
-== Roku ==
-- Senior Software Engineer - DevOps Big Data | Bengaluru, India | posted 2026-12-31
-  https://www.weareroku.com/jobs/8484520?gh_jid=8484520
-
-== Synopsys ==
-- LPDDR IP Design Staff Engineer | Bengaluru, India
-  https://careers.synopsys.com/job/bengaluru/lpddr-ip-design-staff-engineer/44408/103805646128
-
-Checked 239 companies: 237 ok (20819 open roles read), 2 failed.
+Checked 239 companies: 237 ok (20783 open roles read), 2 failed.
 
 Failed sources (fix these entries in companies.json or run discover):
 - ADP (cards): HTTP 403 from jobs.adp.com
